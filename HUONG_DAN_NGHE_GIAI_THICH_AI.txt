@@ -1,0 +1,33 @@
+TAT — CẬP NHẬT NGHE GIẢI THÍCH (20261129-voice2)
+
+1. Giải nén bản cập nhật gọn vào thư mục gốc GitHub Pages, ghi đè đúng đường dẫn.
+   Không xóa các file khác. Commit/push, đợi GitHub Pages cập nhật, Ctrl+F5.
+2. Mở /kiem-thu-giong-tat.html trên website HTTPS, bấm Nghe giải thích.
+   Thứ tự: Google Cloud nếu đã thiết lập -> giọng Việt tự nhiên trên thiết bị
+   -> AI Piper chạy tại thiết bị -> giọng Việt hệ thống (không eSpeak, Flite...).
+   Nếu dùng AI, lần đầu cần Internet và tải mô hình khoảng 63 MB, ngoài thư viện
+   và WebAssembly. Có thể mất vài phút. Mô hình được thư viện lưu OPFS nếu trình duyệt cho phép.
+   Những lần sau có thể tái sử dụng mô hình, nhưng thư viện/wasm có thể cần mạng.
+   Trình duyệt phải hỗ trợ WebAssembly, Web Worker, OPFS và Web Audio; ưu tiên Chrome/Edge mới.
+   Không cần Cloud API key hay triển khai backend để thử Piper. Không gửi nội dung
+   lời giải cho dịch vụ tổng hợp âm thanh khi dùng Piper. Các thư viện và mô hình
+   được tải qua Internet; nếu bị chặn, bộ đọc thử giọng Việt có sẵn trên thiết bị.
+3. Nếu vẫn lỗi: thử trình duyệt Chrome/Edge mới, kết nối Internet khác,
+   bật/cài giọng Vietnamese trong cài đặt hệ điều hành. Google Cloud là tùy chọn.
+   Nếu thiết bị không có giọng Việt và không thể tải/chạy mô hình thì không thể
+   phát âm thanh. Không phát giọng tiếng Anh hay âm ghép robot thay thế.
+4. Không đổi dữ liệu, lời giải, điểm, tài khoản, IPA hay âm thanh đề thi tiếng Anh.
+   Bản cập nhật chỉ sửa bộ đọc lời giải, 50 trang sử dụng chung và trang kiểm thử.
+
+Nguồn/ghi công:
+- @diffusionstudio/vits-web 1.0.3, MIT: https://github.com/diffusionstudio/vits-web
+- Piper VAIS-1000 tiếng Việt vi_VN-vais1000-medium:
+  https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium
+  Mô hình sử dụng bộ dữ liệu VAIS-1000, CC BY 4.0:
+  https://creativecommons.org/licenses/by/4.0/
+  https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD
+  Không sửa đổi trọng số. Giọng đọc này không phải Google.
+
+Kiểm thử: kịch bản điều phối/âm thanh Web Audio bằng dữ liệu WAV giả lập và
+các trường hợp lỗi, không phải kiểm thử chất lượng giọng AI thật. Môi trường
+kiểm thử không có kết nối CDN/Hugging Face, nên chưa xác minh tải và phát mô hình thật.
