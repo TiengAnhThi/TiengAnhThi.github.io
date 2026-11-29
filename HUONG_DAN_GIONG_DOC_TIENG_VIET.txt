@@ -1,0 +1,10 @@
+TAT — SỬA GIỌNG ĐỌC GIẢI THÍCH TIẾNG VIỆT
+
+Bản cập nhật chỉ sửa chức năng nghe giải thích.
+- Chọn giọng hệ thống có mã ngôn ngữ vi/vi-VN; không chọn giọng en.
+- Khi không có giọng Việt, dùng âm thanh eSpeak vi (giọng tổng hợp, không phải giọng người thật). Toàn bộ kho âm thanh mới được tạo với một giọng vi, tốc độ 135 từ/phút; ưu tiên 852 lời giải nguyên câu thường gặp, còn lại ghép cụm từ.
+- Từ tiếng Anh trong lời giải có thể được đọc theo giọng Việt; dùng chức năng IPA/nghe từ hiện có để nghe phát âm tiếng Anh chuẩn.
+- Không sử dụng API bên ngoài. Giữ nguyên nội dung câu hỏi, đáp án, lời giải hiển thị, Firebase, tài khoản và các chức năng khác.
+- Đã kiểm tra trình duyệt Chromium với giọng hệ thống giả lập chỉ có tiếng Anh và có tiếng Việt; phát/dừng/chuyển lời giải hoạt động. Chưa kiểm tra trên GitHub Pages hoặc nghe đánh giá chủ quan chất lượng âm thanh.
+
+Cài đặt: Giải nén bản CAP_NHAT vào thư mục gốc repository, ghi đè file trùng tên, commit và push. Không tải nguyên file ZIP lên website. Sau khi GitHub Pages triển khai, nhấn Ctrl+Shift+R. Thư mục assets/tat-review-audio cũ có thể giữ nguyên hoặc xóa sau khi xác nhận không còn dùng. Bản đầy đủ không chứa kho giọng cũ.

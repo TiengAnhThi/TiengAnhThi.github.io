@@ -108,7 +108,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function html(q,fallback,format){const t=concise(q,fallback);return `<div class="tat-review-voice"><p><b>Giải thích:</b> <span class="tat-review-voice-text">${format?format(t):esc(t)}</span></p><div class="tat-review-voice-controls"><button type="button" class="tat-review-voice-button" data-tat-explanation="${esc(t)}" aria-pressed="false">🔊 Nghe giải thích</button><span class="tat-review-voice-status" role="status" aria-live="polite"></span></div></div>`;}
 let active=null,utterance=null,serial=0,nativeTimer=0,source=null,context=null;
 const scriptUrl=typeof document!=='undefined'&&document.currentScript?.src;
-const audioBase=scriptUrl?new URL('tat-review-audio/',scriptUrl):null;
+const audioBase=scriptUrl?new URL('tat-review-audio-vi/',scriptUrl):null;
 let indexPromise=null;
 const packCache=new Map();
 function status(button,message){const el=button?.parentElement?.querySelector('.tat-review-voice-status');if(el)el.textContent=message;}
@@ -119,29 +119,29 @@ function stop(message=''){if(!active)return;const b=active;active=null;serial++;
 function finish(token,message){if(token!==serial||!active)return;const b=active;active=null;serial++;clearNative();clearSource();reset(b,message);}
 function speechText(t){return clean(t).replace(/(^|[\s“(])\/[^/\s<>]{1,20}\/(?=$|[\s.,;:!?“”)]|$)/g,'$1 (xem phiên âm trên màn hình) ').replace(/\s*\+\s*/g,' kết hợp với ').replace(/→/g,' thành ');}
 function getContext(){const AC=root.AudioContext||root.webkitAudioContext;if(!AC)throw Error('audio unsupported');if(!context||context.state==='closed')context=new AC();return context;}
-function getIndex(){if(!audioBase)return Promise.reject(Error('missing asset path'));if(!indexPromise)indexPromise=fetch(new URL('index.json?v=20261129-2',audioBase)).then(r=>{if(!r.ok)throw Error('audio index '+r.status);return r.json();}).then(d=>{if(!d.clips||!d.sampleRate)throw Error('invalid index');return d;}).catch(e=>{indexPromise=null;throw e;});return indexPromise;}
+function getIndex(){if(!audioBase)return Promise.reject(Error('missing asset path'));if(!indexPromise)indexPromise=fetch(new URL('index.json?v=20261129-vi3',audioBase)).then(r=>{if(!r.ok)throw Error('audio index '+r.status);return r.json();}).then(d=>{if(d.language!=='vi-VN'||!d.clips||!d.full||!d.sampleRate)throw Error('invalid index');return d;}).catch(e=>{indexPromise=null;throw e;});return indexPromise;}
 function getPack(id,ctx){if(packCache.has(id)){const p=packCache.get(id);packCache.delete(id);packCache.set(id,p);return p;}
- const p=fetch(new URL(String(id).padStart(4,'0')+'.mp3',audioBase)).then(r=>{if(!r.ok)throw Error('audio file '+r.status);return r.arrayBuffer();}).then(b=>ctx.decodeAudioData(b)).catch(e=>{if(packCache.get(id)===p)packCache.delete(id);throw e;});
+ const p=fetch(new URL(String(id).padStart(4,'0')+'.mp3?v=20261129-vi3',audioBase)).then(r=>{if(!r.ok)throw Error('audio file '+r.status);return r.arrayBuffer();}).then(b=>ctx.decodeAudioData(b)).catch(e=>{if(packCache.get(id)===p)packCache.delete(id);throw e;});
  packCache.set(id,p);while(packCache.size>4)packCache.delete(packCache.keys().next().value);return p;
 }
 function tokenize(text){return text.normalize('NFC').toLowerCase().match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*|[.!?;,:…]/gu)||[];}
-function plan(text,clips){const tokens=tokenize(text),out=[];const punct=/^[.!?;,:…]$/;const own=k=>Object.prototype.hasOwnProperty.call(clips,k);let i=0;
+function plan(text,clips,full){const normalized=text.normalize('NFC').toLowerCase();if(Object.prototype.hasOwnProperty.call(full,normalized))return [{clip:full[normalized]}];const tokens=tokenize(text),out=[];const punct=/^[.!?;,:…]$/;const own=k=>Object.prototype.hasOwnProperty.call(clips,k);let i=0;
  while(i<tokens.length){if(punct.test(tokens[i])){out.push({pause:/[.!?…]/.test(tokens[i])?.23:.12});i++;continue;}
   let end=i;while(end<tokens.length&&!punct.test(tokens[end])&&end-i<48)end++;
   let match=null;for(let j=end;j>i;j--){const k=tokens.slice(i,j).join(' ');if(own(k)){match=clips[k];i=j;break;}}
   if(match){out.push({clip:match});continue;}
-  // A new or unusual word can still be spelled using the included letter clips.
+  // Từ mới được đánh vần bằng các âm tiếng Việt tích hợp, không dùng giọng tiếng Anh.
   for(const c of tokens[i]){if(own(c))out.push({clip:clips[c]});else if(/[\p{L}\p{N}]/u.test(c))throw Error('unknown character');}i++;
  }
  return out;
 }
 async function fallback(button,text,token,ready){
- if(token!==serial||active!==button)return;clearNative();status(button,'Đang tải giọng đọc tiếng Việt của TAT…');
+ if(token!==serial||active!==button)return;clearNative();status(button,'Đang tải giọng tiếng Việt của TAT…');
  try{
   const ctx=getContext();await ready;if(token!==serial)return;
   if(ctx.state!=='running')await ctx.resume();
   const d=await getIndex();if(token!==serial)return;
-  const sequence=plan(text,d.clips);if(!sequence.some(x=>x.clip))throw Error('empty speech');
+  const sequence=plan(text,d.clips,d.full);if(!sequence.some(x=>x.clip))throw Error('empty speech');
   const groups=new Map();for(const x of sequence){if(!x.clip)continue;const id=x.clip[0];if(!groups.has(id))groups.set(id,[]);groups.get(id).push(x);}
   // Decode only the necessary files, then copy the relevant audio snippets.
   const jobs=[...groups];let next=0;
@@ -153,7 +153,7 @@ async function fallback(button,text,token,ready){
   for(const x of sequence){if(x.pcm){pcm.set(x.pcm,offset);offset+=x.pcm.length+gap;}else offset+=Math.round(rate*x.pause);}
   const s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);source=s;
   s.onended=()=>{if(token===serial&&source===s){source=null;try{s.disconnect();}catch(e){}finish(token,'Đã đọc xong.');}};
-  status(button,'Đang đọc lời giải (giọng TAT)…');s.start();
+  status(button,'Đang đọc tiếng Việt (giọng TAT)…');s.start();
  }catch(e){if(token===serial)finish(token,'Chưa tải được âm thanh TAT. Kiểm tra kết nối mạng hoặc tải lại trang rồi bấm nghe lại.');}
 }
 function speak(button){
@@ -167,8 +167,8 @@ function speak(button){
  const synth=root.speechSynthesis;let vi=[];try{vi=(synth?.getVoices()||[]).filter(v=>/^vi(?:[-_]|$)/i.test(v.lang));}catch(e){}
  if(!vi.length||typeof root.SpeechSynthesisUtterance!=='function'){fallback(button,text,token,ready);return;}
  try{
-  synth.cancel();const u=new root.SpeechSynthesisUtterance(text);u.lang='vi-VN';u.voice=vi.find(v=>v.localService)||vi[0];u.rate=.9;u.pitch=1;utterance=u;
-  status(button,'Đang đọc lời giải…');
+  synth.cancel();const u=new root.SpeechSynthesisUtterance(text);u.lang='vi-VN';u.voice=vi.find(v=>/^vi[-_]vn$/i.test(v.lang)&&v.default)||vi.find(v=>/^vi[-_]vn$/i.test(v.lang))||vi[0];u.rate=.85;u.pitch=1;utterance=u;
+  status(button,'Đang đọc tiếng Việt (giọng thiết bị)…');
   u.onstart=()=>{if(token===serial){clearTimeout(nativeTimer);nativeTimer=0;}};
   u.onend=()=>{if(token===serial&&utterance===u)finish(token,'Đã đọc xong.');};
   u.onerror=()=>{if(token===serial&&utterance===u)fallback(button,text,token,ready);};
