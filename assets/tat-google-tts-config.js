@@ -1,3 +1,3 @@
-// Để trống nếu chưa triển khai Google Cloud Text-to-Speech chính thức.
-// Chỉ điền URL HTTPS của backend TAT đã xác thực Firebase, không điền API key.
+// Dán URL HTTPS function tatGoogleTts đã triển khai. Không điền API key.
+// Để trống: dùng giọng Việt Google/Natural/Neural có trên trình duyệt.
 window.TATGoogleTTSConfig = Object.freeze({endpoint: ''});

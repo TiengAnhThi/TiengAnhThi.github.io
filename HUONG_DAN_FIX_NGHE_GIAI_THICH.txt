@@ -1,15 +1,9 @@
-TAT — FIX NGHE GIẢI THÍCH GOOGLE (2026-11-29)
+TAT — NGHE GIẢI THÍCH GIỌNG TỰ NHIÊN
 
-Bản cập nhật dùng chung cho 48 trang ôn tập (12 lớp x 4 cấp) và 2 trang thi thử lớp 3, lớp 6 (gồm chế độ 200 câu và câu gốc). Không thay đổi ngân hàng câu hỏi, đáp án, chấm điểm, tài khoản, IPA, hình ảnh, thời gian hay lượt thi.
+Phạm vi: 48 trang ôn tập (lớp 1–12, 4 cấp) và 2 trang thi thử cấp trường lớp 3/6 (cả 200 câu và bộ gốc). Không đổi câu hỏi, kết quả, lời giải hiển thị, tài khoản, câu nghe tiếng Anh hay IPA.
 
-Cài đặt: giải nén bản cập nhật gọn, chép các file đúng đường dẫn vào thư mục gốc repository TAT và ghi đè file trùng tên. Không xóa các file khác. Bản đầy đủ dùng để khôi phục toàn bộ website. Sau khi GitHub Pages cập nhật, nhấn Ctrl+F5. Giữ nguyên thư mục assets/tat-review-audio-vi (có sẵn trong bản đầy đủ người dùng gửi); bản cập nhật gọn không lặp lại thư mục này.
+Giọng ưu tiên: Google Cloud Neural2 (giọng nữ vi-VN-Neural2-A, yêu cầu triển khai backend riêng). Khi chưa bật Cloud hoặc Cloud lỗi, chỉ chọn giọng tiếng Việt có tên Google/Natural/Neural/Enhanced/Premium do trình duyệt cung cấp. Chất lượng giọng trình duyệt không được bảo đảm. Nếu không có, thông báo rõ thay vì dùng giọng eSpeak/ghép chữ/tiếng Anh. Nội dung lời giải được gửi nguyên đoạn trong một yêu cầu, không chia từ. Một số thuật ngữ tiếng Anh trong lời giải có thể được đọc theo giọng Việt; chức năng IPA và nghe tiếng Anh giữ nguyên.
 
-Cách hoạt động:
-- Ưu tiên giọng Google vi-VN của trình duyệt. Chờ danh sách giọng nạp; nếu lỗi hoặc không có giọng Google, thử Google Cloud chính thức nếu quản trị viên đã cấu hình.
-- Không gọi URL Google Dịch không chính thức đã gây lỗi. Nếu chưa cấu hình Google Cloud hoặc Google không phát được, tự chuyển sang giọng tiếng Việt của thiết bị, sau đó bộ MP3 tiếng Việt TAT có sẵn (eSpeak vi). Trạng thái nêu rõ giọng nào đang dùng. Giọng dự phòng không phải Google, có thể nghe kém tự nhiên.
-- Bấm lần nữa để dừng; khi nghe câu khác hoặc đóng kết quả, tự dừng câu cũ. Không báo đã đọc xong nếu phát thất bại. Không dùng giọng mặc định tiếng Anh.
-- Mở https://tienganhthi.github.io/kiem-thu-giong-tat.html sau khi upload để kiểm thử 3 lời giải mẫu. Trang này không đăng nhập nên không kiểm thử Google Cloud có xác thực; hãy kiểm tra Cloud trong bài thi thật sau khi cấu hình. Không mở file:// vì tải MP3 qua fetch có thể bị chặn.
+Cập nhật: giải nén bản CAP_NHAT tại thư mục gốc repository, ghi đè các file trùng; commit và push. Không tải nguyên ZIP lên website. Nếu đã cấu hình endpoint cũ, lưu lại URL trước khi ghi đè và cập nhật backend Neural2 rồi điền lại URL. Ctrl+F5 sau khi GitHub Pages hoàn tất. Bản đầy đủ đã bỏ kho audio eSpeak cũ; với bản cập nhật gọn, có thể xóa thư mục assets/tat-review-audio-vi/ cũ (không còn tham chiếu). Không xóa các thư mục âm thanh câu nghe và IPA.
 
-Kiểm thử: Chromium đã giải mã và phát MP3 TAT thực tế cho lời giải trong ảnh, kiểm tra dừng/chuyển câu, Google lỗi mạng (mô phỏng), chọn đúng giọng vi-VN (mô phỏng), lỗi tải tài nguyên. Chưa xác minh giọng Google thật hoặc triển khai Cloud vì môi trường không kết nối được Google và không có quyền dự án. Nếu cả tài nguyên dự phòng và giọng thiết bị đều không hoạt động, vẫn có thể báo lỗi âm thanh.
-
-Nếu muốn dùng Google trên mọi thiết bị kể cả khi Chrome không có giọng Google, cần triển khai backend Google Cloud TTS chính thức. File assets/tat-google-tts-config.js mặc định để trống endpoint. Gói backend tùy chọn có hướng dẫn riêng; có thể phát sinh phí, cần quản trị viên cấu hình. Không đưa khóa API vào website.
+Kiểm thử: mở /kiem-thu-giong-tat.html ở website sau khi cập nhật. Thử lời giải mẫu, dừng, chuyển lời giải. Để bảo đảm có giọng AI trên các máy không có giọng tốt, dùng gói backend TAT_GOOGLE_NEURAL2_BACKEND.zip; làm theo HUONG_DAN.txt trong gói. Cloud cần mạng, cấu hình dự án, có thể tính phí. Chưa xác minh âm thanh Google thật vì môi trường không có quyền truy cập dự án và không kết nối API. Không khẳng định tải bản frontend là đã có giọng Google AI trên mọi máy.

@@ -1,0 +1,9 @@
+TAT — NGHE GIẢI THÍCH GIỌNG TỰ NHIÊN
+
+Phạm vi: 48 trang ôn tập (lớp 1–12, 4 cấp) và 2 trang thi thử cấp trường lớp 3/6 (cả 200 câu và bộ gốc). Không đổi câu hỏi, kết quả, lời giải hiển thị, tài khoản, câu nghe tiếng Anh hay IPA.
+
+Giọng ưu tiên: Google Cloud Neural2 (giọng nữ vi-VN-Neural2-A, yêu cầu triển khai backend riêng). Khi chưa bật Cloud hoặc Cloud lỗi, chỉ chọn giọng tiếng Việt có tên Google/Natural/Neural/Enhanced/Premium do trình duyệt cung cấp. Chất lượng giọng trình duyệt không được bảo đảm. Nếu không có, thông báo rõ thay vì dùng giọng eSpeak/ghép chữ/tiếng Anh. Nội dung lời giải được gửi nguyên đoạn trong một yêu cầu, không chia từ. Một số thuật ngữ tiếng Anh trong lời giải có thể được đọc theo giọng Việt; chức năng IPA và nghe tiếng Anh giữ nguyên.
+
+Cập nhật: giải nén bản CAP_NHAT tại thư mục gốc repository, ghi đè các file trùng; commit và push. Không tải nguyên ZIP lên website. Nếu đã cấu hình endpoint cũ, lưu lại URL trước khi ghi đè và cập nhật backend Neural2 rồi điền lại URL. Ctrl+F5 sau khi GitHub Pages hoàn tất. Bản đầy đủ đã bỏ kho audio eSpeak cũ; với bản cập nhật gọn, có thể xóa thư mục assets/tat-review-audio-vi/ cũ (không còn tham chiếu). Không xóa các thư mục âm thanh câu nghe và IPA.
+
+Kiểm thử: mở /kiem-thu-giong-tat.html ở website sau khi cập nhật. Thử lời giải mẫu, dừng, chuyển lời giải. Để bảo đảm có giọng AI trên các máy không có giọng tốt, dùng gói backend TAT_GOOGLE_NEURAL2_BACKEND.zip; làm theo HUONG_DAN.txt trong gói. Cloud cần mạng, cấu hình dự án, có thể tính phí. Chưa xác minh âm thanh Google thật vì môi trường không có quyền truy cập dự án và không kết nối API. Không khẳng định tải bản frontend là đã có giọng Google AI trên mọi máy.
