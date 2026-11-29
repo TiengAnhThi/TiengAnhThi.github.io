@@ -1,1 +1,1 @@
-Hướng dẫn mới nhất: xem HUONG_DAN_NGHE_GIAI_THICH_AI.txt ở thư mục gốc.
+Chức năng nghe giải thích đã được bỏ. Xem HUONG_DAN_NGHE_GIAI_THICH_AI.txt.
