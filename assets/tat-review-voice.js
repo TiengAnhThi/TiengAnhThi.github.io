@@ -106,38 +106,81 @@ function concise(q,fallback=''){
 }
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function html(q,fallback,format){const t=concise(q,fallback);return `<div class="tat-review-voice"><p><b>Giải thích:</b> <span class="tat-review-voice-text">${format?format(t):esc(t)}</span></p><div class="tat-review-voice-controls"><button type="button" class="tat-review-voice-button" data-tat-explanation="${esc(t)}" aria-pressed="false">🔊 Nghe giải thích</button><span class="tat-review-voice-status" role="status" aria-live="polite"></span></div></div>`;}
-let active=null,utterance=null,serial=0;
+let active=null,utterance=null,serial=0,nativeTimer=0,source=null,context=null;
+const scriptUrl=typeof document!=='undefined'&&document.currentScript?.src;
+const audioBase=scriptUrl?new URL('tat-review-audio/',scriptUrl):null;
+let indexPromise=null;
+const packCache=new Map();
 function status(button,message){const el=button?.parentElement?.querySelector('.tat-review-voice-status');if(el)el.textContent=message;}
 function reset(button,message=''){if(!button)return;button.textContent='🔊 Nghe giải thích';button.setAttribute('aria-pressed','false');status(button,message);}
-function stop(message=''){if(!active)return;const b=active;active=null;utterance=null;serial++;try{root.speechSynthesis.cancel();}catch(e){}reset(b,message);}
+function clearNative(){clearTimeout(nativeTimer);nativeTimer=0;if(utterance){utterance.onend=null;utterance.onerror=null;utterance.onstart=null;utterance=null;try{root.speechSynthesis?.cancel();}catch(e){}}}
+function clearSource(){if(source){source.onended=null;try{source.stop();}catch(e){}try{source.disconnect();}catch(e){}source=null;}}
+function stop(message=''){if(!active)return;const b=active;active=null;serial++;clearNative();clearSource();reset(b,message);}
+function finish(token,message){if(token!==serial||!active)return;const b=active;active=null;serial++;clearNative();clearSource();reset(b,message);}
+function speechText(t){return clean(t).replace(/(^|[\s“(])\/[^/\s<>]{1,20}\/(?=$|[\s.,;:!?“”)]|$)/g,'$1 (xem phiên âm trên màn hình) ').replace(/\s*\+\s*/g,' kết hợp với ').replace(/→/g,' thành ');}
+function getContext(){const AC=root.AudioContext||root.webkitAudioContext;if(!AC)throw Error('audio unsupported');if(!context||context.state==='closed')context=new AC();return context;}
+function getIndex(){if(!audioBase)return Promise.reject(Error('missing asset path'));if(!indexPromise)indexPromise=fetch(new URL('index.json?v=20261129-2',audioBase)).then(r=>{if(!r.ok)throw Error('audio index '+r.status);return r.json();}).then(d=>{if(!d.clips||!d.sampleRate)throw Error('invalid index');return d;}).catch(e=>{indexPromise=null;throw e;});return indexPromise;}
+function getPack(id,ctx){if(packCache.has(id)){const p=packCache.get(id);packCache.delete(id);packCache.set(id,p);return p;}
+ const p=fetch(new URL(String(id).padStart(4,'0')+'.mp3',audioBase)).then(r=>{if(!r.ok)throw Error('audio file '+r.status);return r.arrayBuffer();}).then(b=>ctx.decodeAudioData(b)).catch(e=>{if(packCache.get(id)===p)packCache.delete(id);throw e;});
+ packCache.set(id,p);while(packCache.size>4)packCache.delete(packCache.keys().next().value);return p;
+}
+function tokenize(text){return text.normalize('NFC').toLowerCase().match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*|[.!?;,:…]/gu)||[];}
+function plan(text,clips){const tokens=tokenize(text),out=[];const punct=/^[.!?;,:…]$/;const own=k=>Object.prototype.hasOwnProperty.call(clips,k);let i=0;
+ while(i<tokens.length){if(punct.test(tokens[i])){out.push({pause:/[.!?…]/.test(tokens[i])?.23:.12});i++;continue;}
+  let end=i;while(end<tokens.length&&!punct.test(tokens[end])&&end-i<48)end++;
+  let match=null;for(let j=end;j>i;j--){const k=tokens.slice(i,j).join(' ');if(own(k)){match=clips[k];i=j;break;}}
+  if(match){out.push({clip:match});continue;}
+  // A new or unusual word can still be spelled using the included letter clips.
+  for(const c of tokens[i]){if(own(c))out.push({clip:clips[c]});else if(/[\p{L}\p{N}]/u.test(c))throw Error('unknown character');}i++;
+ }
+ return out;
+}
+async function fallback(button,text,token,ready){
+ if(token!==serial||active!==button)return;clearNative();status(button,'Đang tải giọng đọc tiếng Việt của TAT…');
+ try{
+  const ctx=getContext();await ready;if(token!==serial)return;
+  if(ctx.state!=='running')await ctx.resume();
+  const d=await getIndex();if(token!==serial)return;
+  const sequence=plan(text,d.clips);if(!sequence.some(x=>x.clip))throw Error('empty speech');
+  const groups=new Map();for(const x of sequence){if(!x.clip)continue;const id=x.clip[0];if(!groups.has(id))groups.set(id,[]);groups.get(id).push(x);}
+  // Decode only the necessary files, then copy the relevant audio snippets.
+  const jobs=[...groups];let next=0;
+  await Promise.all(Array.from({length:Math.min(3,jobs.length)},async()=>{while(next<jobs.length){const [id,items]=jobs[next++];if(token!==serial)return;const b=await getPack(id,ctx);if(token!==serial)return;const pcm=b.getChannelData(0),ratio=b.sampleRate/d.sampleRate;for(const x of items){const start=Math.round(x.clip[1]*ratio),length=Math.round(x.clip[2]*ratio);if(start+length>pcm.length+2)throw Error('invalid clip');x.pcm=pcm.slice(start,start+length);}}}));
+  if(token!==serial||active!==button)return;
+  const rate=ctx.sampleRate,gap=Math.round(rate*.025);let length=0;
+  for(const x of sequence)length+=x.pcm?x.pcm.length+gap:Math.round(rate*x.pause);
+  if(!length)throw Error('empty audio');const b=ctx.createBuffer(1,length,rate),pcm=b.getChannelData(0);let offset=0;
+  for(const x of sequence){if(x.pcm){pcm.set(x.pcm,offset);offset+=x.pcm.length+gap;}else offset+=Math.round(rate*x.pause);}
+  const s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);source=s;
+  s.onended=()=>{if(token===serial&&source===s){source=null;try{s.disconnect();}catch(e){}finish(token,'Đã đọc xong.');}};
+  status(button,'Đang đọc lời giải (giọng TAT)…');s.start();
+ }catch(e){if(token===serial)finish(token,'Chưa tải được âm thanh TAT. Kiểm tra kết nối mạng hoặc tải lại trang rồi bấm nghe lại.');}
+}
 function speak(button){
- if(active===button){stop('Đã dừng.');return;}
- stop();
- if(!root.speechSynthesis||typeof root.SpeechSynthesisUtterance!=='function'){status(button,'Trình duyệt chưa hỗ trợ đọc lời giải. Hãy dùng Chrome hoặc Edge.');return;}
- // Dừng âm thanh IPA hoặc audio đề nghe đang phát, nếu có.
+ if(active===button){stop('Đã dừng.');return;}stop();
+ const text=speechText(button.dataset.tatExplanation);if(!text)return;
  if(typeof root.tatStopWordSpeech==='function')root.tatStopWordSpeech();
  if(typeof root.tatStopRestoredAudio==='function')root.tatStopRestoredAudio();
- const synth=root.speechSynthesis;
- const voices=synth.getVoices();const vi=voices.filter(v=>/^vi(?:[-_]|$)/i.test(v.lang));
- if(voices.length&&!vi.length){status(button,'Thiết bị chưa có giọng tiếng Việt. Hãy bật hoặc cài giọng tiếng Việt trong hệ thống/trình duyệt.');return;}
- const text=clean(button.dataset.tatExplanation).replace(/(^|[\s“(])\/[^/\s<>]{1,20}\/(?=$|[\s.,;:!?“”)]|$)/g,'$1 (xem phiên âm trên màn hình) ').replace(/\s*\+\s*/g,' kết hợp với ').replace(/→/g,' thành ');
- if(!text)return;
+ const token=++serial;active=button;button.textContent='⏹ Dừng đọc';button.setAttribute('aria-pressed','true');
+ // Unlock Web Audio on the actual click, including when native speech later fails.
+ let ready=Promise.resolve();try{const ctx=getContext();ready=ctx.resume().catch(()=>{});}catch(e){}
+ const synth=root.speechSynthesis;let vi=[];try{vi=(synth?.getVoices()||[]).filter(v=>/^vi(?:[-_]|$)/i.test(v.lang));}catch(e){}
+ if(!vi.length||typeof root.SpeechSynthesisUtterance!=='function'){fallback(button,text,token,ready);return;}
  try{
-  synth.cancel();const u=new root.SpeechSynthesisUtterance(text);u.lang='vi-VN';u.rate=0.9;u.pitch=1;
-  if(vi.length)u.voice=vi.find(v=>v.localService)||vi[0];
-  const token=++serial;active=button;utterance=u;
-  button.textContent='⏹ Dừng đọc';button.setAttribute('aria-pressed','true');status(button,'Đang đọc lời giải…');
-  u.onend=()=>{if(token!==serial)return;active=null;utterance=null;reset(button,'Đã đọc xong.');};
-  u.onerror=()=>{if(token!==serial)return;active=null;utterance=null;reset(button,'Không phát được giọng tiếng Việt. Kiểm tra cài đặt âm thanh và giọng đọc.');};
+  synth.cancel();const u=new root.SpeechSynthesisUtterance(text);u.lang='vi-VN';u.voice=vi.find(v=>v.localService)||vi[0];u.rate=.9;u.pitch=1;utterance=u;
+  status(button,'Đang đọc lời giải…');
+  u.onstart=()=>{if(token===serial){clearTimeout(nativeTimer);nativeTimer=0;}};
+  u.onend=()=>{if(token===serial&&utterance===u)finish(token,'Đã đọc xong.');};
+  u.onerror=()=>{if(token===serial&&utterance===u)fallback(button,text,token,ready);};
+  nativeTimer=setTimeout(()=>{if(token===serial&&utterance===u)fallback(button,text,token,ready);},4500);
   synth.speak(u);if(synth.paused)synth.resume();
- }catch(e){stop();status(button,'Không phát được lời giải.');}
+ }catch(e){fallback(button,text,token,ready);}
 }
 root.TATReviewVoice=Object.freeze({concise,html,stop});
 if(typeof document!=='undefined'){
  document.addEventListener('click',e=>{const b=e.target.closest?.('.tat-review-voice-button');if(!b)return;e.preventDefault();speak(b);});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
  root.addEventListener('pagehide',()=>stop());
- // Dừng khi kết quả bị ẩn hoặc bị thay thế (không kéo dài quyền xem kết quả).
  const init=()=>{const panel=document.getElementById('result');if(panel&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{if(active&&(!active.isConnected||panel.classList.contains('hidden')||active.closest('.hidden')))stop();}).observe(panel,{attributes:true,attributeFilter:['class'],childList:true,subtree:true});};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 }
