@@ -1,0 +1,5144 @@
+[
+  {
+    "imageIndex": 1,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132558.png",
+    "image": "mau-xa-199/anh-001.webp",
+    "originalQuestionNumber": 1,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-001",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The",
+        "little",
+        "boy is",
+        "three",
+        "years old."
+      ],
+      "answer": "The little boy is three years old.",
+      "explain": "Câu đúng: The little boy is three years old. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-001",
+      "sourceImage": "mau-xa-199/anh-001.webp",
+      "sourceIndex": 1,
+      "sourceQuestion": 1,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 2,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132626.png",
+    "image": "mau-xa-199/anh-002.webp",
+    "originalQuestionNumber": 2,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-002",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Let's",
+        "play",
+        "volleyball",
+        "in the gym."
+      ],
+      "answer": "Let's play volleyball in the gym.",
+      "explain": "Câu đúng: Let's play volleyball in the gym. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-002",
+      "sourceImage": "mau-xa-199/anh-002.webp",
+      "sourceIndex": 2,
+      "sourceQuestion": 2,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 3,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132656.png",
+    "image": "mau-xa-199/anh-003.webp",
+    "originalQuestionNumber": 3,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-003",
+    "question": {
+      "type": "picture",
+      "prompt": "Where is my ____? - It's on the floor.",
+      "options": [
+        "book",
+        "pencil",
+        "table",
+        "pencil case"
+      ],
+      "answer": 0,
+      "explain": "Quyển sách nằm trên sàn.",
+      "image": "hinh-xa3/goc-003.webp",
+      "bankId": "TAT-XA3-GOC-003",
+      "sourceImage": "mau-xa-199/anh-003.webp",
+      "sourceIndex": 3,
+      "sourceQuestion": 3,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 4,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132715.png",
+    "image": "mau-xa-199/anh-004.webp",
+    "originalQuestionNumber": 4,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-004",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "I like sw",
+      "after": " in the afternoon.",
+      "answer": "imming",
+      "missing": 6,
+      "explain": "Hình minh họa hoạt động swimming (bơi).",
+      "image": "hinh-xa3/goc-004.webp",
+      "bankId": "TAT-XA3-GOC-004",
+      "sourceImage": "mau-xa-199/anh-004.webp",
+      "sourceIndex": 4,
+      "sourceQuestion": 4,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 5,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132733.png",
+    "image": "mau-xa-199/anh-005.webp",
+    "originalQuestionNumber": 5,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-005",
+    "question": {
+      "type": "picture",
+      "prompt": "Where is the dog?",
+      "options": [
+        "It's behind the box.",
+        "It's next to the box.",
+        "It's in the box.",
+        "It's under the box."
+      ],
+      "answer": 2,
+      "explain": "Chó nằm trong hộp: in the box.",
+      "image": "hinh-xa3/goc-005.webp",
+      "bankId": "TAT-XA3-GOC-005",
+      "sourceImage": "mau-xa-199/anh-005.webp",
+      "sourceIndex": 5,
+      "sourceQuestion": 5,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 6,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132748.png",
+    "image": "mau-xa-199/anh-006.webp",
+    "originalQuestionNumber": 6,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-006",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Nam's",
+        "train",
+        "is",
+        "very",
+        "big."
+      ],
+      "answer": "Nam's train is very big.",
+      "explain": "Câu đúng: Nam's train is very big. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-006",
+      "sourceImage": "mau-xa-199/anh-006.webp",
+      "sourceIndex": 6,
+      "sourceQuestion": 6,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 7,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132800.png",
+    "image": "mau-xa-199/anh-007.webp",
+    "originalQuestionNumber": 6,
+    "status": "reference",
+    "reason": "Ảnh trùng câu số 6."
+  },
+  {
+    "imageIndex": 8,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132818.png",
+    "image": "mau-xa-199/anh-008.webp",
+    "originalQuestionNumber": 7,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-008",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Linh",
+        "is",
+        "my",
+        "new",
+        "friend."
+      ],
+      "answer": "Linh is my new friend.",
+      "explain": "Câu đúng: Linh is my new friend. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-008",
+      "sourceImage": "mau-xa-199/anh-008.webp",
+      "sourceIndex": 8,
+      "sourceQuestion": 7,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 9,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132836.png",
+    "image": "mau-xa-199/anh-009.webp",
+    "originalQuestionNumber": 8,
+    "status": "reconstructed_audio",
+    "bankId": "TAT-XA3-GOC-009",
+    "question": {
+      "type": "listen",
+      "prompt": "I play bad____on at break time.",
+      "answer": "mint",
+      "explain": "Lời nghe tái tạo: I play badminton at break time. Điền “mint”.",
+      "speech": "I play badminton at break time.",
+      "audioReconstructed": true,
+      "bankId": "TAT-XA3-GOC-009",
+      "sourceImage": "mau-xa-199/anh-009.webp",
+      "sourceIndex": 9,
+      "sourceQuestion": 8,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "reconstructed_audio",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 10,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132854.png",
+    "image": "mau-xa-199/anh-010.webp",
+    "originalQuestionNumber": 9,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-010",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "It's",
+        "a",
+        "black",
+        "desk."
+      ],
+      "answer": "It's a black desk.",
+      "explain": "Câu đúng: It's a black desk. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-010",
+      "sourceImage": "mau-xa-199/anh-010.webp",
+      "sourceIndex": 10,
+      "sourceQuestion": 9,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 11,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132913.png",
+    "image": "mau-xa-199/anh-011.webp",
+    "originalQuestionNumber": 10,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-011",
+    "question": {
+      "type": "choice",
+      "prompt": "Is it a ____? - No, it isn't. It's a large garden.",
+      "options": [
+        "large garden",
+        "small garden",
+        "big garden",
+        "garden small"
+      ],
+      "answer": 1,
+      "explain": "Large là lớn, trái nghĩa với small (nhỏ).",
+      "bankId": "TAT-XA3-GOC-011",
+      "sourceImage": "mau-xa-199/anh-011.webp",
+      "sourceIndex": 11,
+      "sourceQuestion": 10,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 12,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 132947.png",
+    "image": "mau-xa-199/anh-012.webp",
+    "originalQuestionNumber": 11,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-012",
+    "question": {
+      "type": "picture",
+      "prompt": "Where is the ball? - It's on ____.",
+      "options": [
+        "the slide",
+        "the chair",
+        "the grass",
+        "the car"
+      ],
+      "answer": 0,
+      "explain": "Quả bóng ở trên cầu trượt.",
+      "image": "hinh-xa3/goc-012.webp",
+      "bankId": "TAT-XA3-GOC-012",
+      "sourceImage": "mau-xa-199/anh-012.webp",
+      "sourceIndex": 12,
+      "sourceQuestion": 11,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 13,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133005.png",
+    "image": "mau-xa-199/anh-013.webp",
+    "originalQuestionNumber": 12,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-013",
+    "question": {
+      "type": "choice",
+      "prompt": "Is this our ____ room? - Yes, it is. There is a piano in this room.",
+      "options": [
+        "go",
+        "art",
+        "music",
+        "PE"
+      ],
+      "answer": 2,
+      "explain": "Piano là nhạc cụ, music room là phòng âm nhạc.",
+      "bankId": "TAT-XA3-GOC-013",
+      "sourceImage": "mau-xa-199/anh-013.webp",
+      "sourceIndex": 13,
+      "sourceQuestion": 12,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 14,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133021.png",
+    "image": "mau-xa-199/anh-014.webp",
+    "originalQuestionNumber": 13,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-014",
+    "question": {
+      "type": "choice",
+      "prompt": "BEHI__",
+      "options": [
+        "LD",
+        "N",
+        "M",
+        "ND"
+      ],
+      "answer": 3,
+      "explain": "BEHIND nghĩa là phía sau.",
+      "bankId": "TAT-XA3-GOC-014",
+      "sourceImage": "mau-xa-199/anh-014.webp",
+      "sourceIndex": 14,
+      "sourceQuestion": 13,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 15,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133039.png",
+    "image": "mau-xa-199/anh-015.webp",
+    "originalQuestionNumber": 14,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-015",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "What's",
+        "that?",
+        "- It's",
+        "a",
+        "hand."
+      ],
+      "answer": "What's that? - It's a hand.",
+      "explain": "Câu đúng: What's that? - It's a hand. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-015",
+      "sourceImage": "mau-xa-199/anh-015.webp",
+      "sourceIndex": 15,
+      "sourceQuestion": 14,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 16,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133059.png",
+    "image": "mau-xa-199/anh-016.webp",
+    "originalQuestionNumber": 15,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-016",
+    "question": {
+      "type": "knowledge",
+      "prompt": "A duck has two legs. Two ducks have ____.",
+      "options": [
+        "two legs",
+        "four legs",
+        "six legs",
+        "eight legs"
+      ],
+      "answer": 1,
+      "explain": "2 × 2 = 4 chân.",
+      "bankId": "TAT-XA3-GOC-016",
+      "sourceImage": "mau-xa-199/anh-016.webp",
+      "sourceIndex": 16,
+      "sourceQuestion": 15,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 17,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133114.png",
+    "image": "mau-xa-199/anh-017.webp",
+    "originalQuestionNumber": 16,
+    "status": "reference",
+    "reason": "Cả It's green và It's yellow đều trả lời đúng câu hỏi màu sắc; ảnh không có dữ kiện phân biệt."
+  },
+  {
+    "imageIndex": 18,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133129.png",
+    "image": "mau-xa-199/anh-018.webp",
+    "originalQuestionNumber": 17,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-018",
+    "question": {
+      "type": "picture",
+      "prompt": "What is this?",
+      "options": [
+        "Computer room",
+        "Vietnamese",
+        "Classroom",
+        "English"
+      ],
+      "answer": 1,
+      "explain": "Hình thể hiện các biểu tượng văn hóa Việt Nam.",
+      "image": "hinh-xa3/goc-018.webp",
+      "bankId": "TAT-XA3-GOC-018",
+      "sourceImage": "mau-xa-199/anh-018.webp",
+      "sourceIndex": 18,
+      "sourceQuestion": 17,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 19,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133232.png",
+    "image": "mau-xa-199/anh-019.webp",
+    "originalQuestionNumber": 18,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-019",
+    "question": {
+      "type": "sound_match",
+      "prompt": "Which word has the underlined part pronounced like the letter \"E\" in \"BED\"?",
+      "options": [
+        "teacher",
+        "ruler",
+        "bell",
+        "paper"
+      ],
+      "answer": 2,
+      "explain": "“bed” và “bell” có phần gạch chân phát âm /e/.",
+      "refWord": "bed",
+      "refUnderline": "e",
+      "refSound": "e",
+      "underline": [
+        "ea",
+        "e",
+        "e",
+        "e"
+      ],
+      "optionSounds": [
+        "iː",
+        "ə",
+        "e",
+        "ə"
+      ],
+      "bankId": "TAT-XA3-GOC-019",
+      "sourceImage": "mau-xa-199/anh-019.webp",
+      "sourceIndex": 19,
+      "sourceQuestion": 18,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 20,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133249.png",
+    "image": "mau-xa-199/anh-020.webp",
+    "originalQuestionNumber": 19,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-020",
+    "question": {
+      "type": "sound_match",
+      "prompt": "Which word has the underlined part pronounced like the letter \"U\" in \"BLUE\"?",
+      "options": [
+        "fun",
+        "run",
+        "bus",
+        "ruler"
+      ],
+      "answer": 3,
+      "explain": "“blue” và “ruler” có phần gạch chân phát âm /uː/.",
+      "refWord": "blue",
+      "refUnderline": "u",
+      "refSound": "uː",
+      "underline": [
+        "u",
+        "u",
+        "u",
+        "u"
+      ],
+      "optionSounds": [
+        "ʌ",
+        "ʌ",
+        "ʌ",
+        "uː"
+      ],
+      "bankId": "TAT-XA3-GOC-020",
+      "sourceImage": "mau-xa-199/anh-020.webp",
+      "sourceIndex": 20,
+      "sourceQuestion": 19,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 21,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133303.png",
+    "image": "mau-xa-199/anh-021.webp",
+    "originalQuestionNumber": 20,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-021",
+    "question": {
+      "type": "choice",
+      "prompt": "I ____ with my friends at break time.",
+      "options": [
+        "football",
+        "open",
+        "chat",
+        "swimming"
+      ],
+      "answer": 2,
+      "explain": "Chat with friends nghĩa là trò chuyện với bạn bè.",
+      "bankId": "TAT-XA3-GOC-021",
+      "sourceImage": "mau-xa-199/anh-021.webp",
+      "sourceIndex": 21,
+      "sourceQuestion": 20,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 22,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133320.png",
+    "image": "mau-xa-199/anh-022.webp",
+    "originalQuestionNumber": 21,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-022",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Ha",
+        "and Nga",
+        "like",
+        "singing."
+      ],
+      "answer": "Ha and Nga like singing.",
+      "explain": "Câu đúng: Ha and Nga like singing. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-022",
+      "sourceImage": "mau-xa-199/anh-022.webp",
+      "sourceIndex": 22,
+      "sourceQuestion": 21,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 23,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133335.png",
+    "image": "mau-xa-199/anh-023.webp",
+    "originalQuestionNumber": 22,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-023",
+    "question": {
+      "type": "picture",
+      "prompt": "My mother is a ____. She works in a hospital.",
+      "options": [
+        "teacher",
+        "doctor",
+        "nurse",
+        "farmer"
+      ],
+      "answer": 2,
+      "explain": "Hình minh họa y tá (nurse).",
+      "image": "hinh-xa3/goc-023.webp",
+      "bankId": "TAT-XA3-GOC-023",
+      "sourceImage": "mau-xa-199/anh-023.webp",
+      "sourceIndex": 23,
+      "sourceQuestion": 22,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 24,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133349.png",
+    "image": "mau-xa-199/anh-024.webp",
+    "originalQuestionNumber": 23,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-024",
+    "question": {
+      "type": "sound_match",
+      "prompt": "Which word has the underlined part pronounced like the letter \"A\" in \"NAME\"?",
+      "options": [
+        "bag",
+        "cat",
+        "mat",
+        "face"
+      ],
+      "answer": 3,
+      "explain": "“name” và “face” có phần gạch chân phát âm /eɪ/.",
+      "refWord": "name",
+      "refUnderline": "a",
+      "refSound": "eɪ",
+      "underline": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "optionSounds": [
+        "æ",
+        "æ",
+        "æ",
+        "eɪ"
+      ],
+      "bankId": "TAT-XA3-GOC-024",
+      "sourceImage": "mau-xa-199/anh-024.webp",
+      "sourceIndex": 24,
+      "sourceQuestion": 23,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 25,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133402.png",
+    "image": "mau-xa-199/anh-025.webp",
+    "originalQuestionNumber": 24,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-025",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "This",
+        "is",
+        "our",
+        "new",
+        "classmate."
+      ],
+      "answer": "This is our new classmate.",
+      "explain": "Câu đúng: This is our new classmate. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-025",
+      "sourceImage": "mau-xa-199/anh-025.webp",
+      "sourceIndex": 25,
+      "sourceQuestion": 24,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 26,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133415.png",
+    "image": "mau-xa-199/anh-026.webp",
+    "originalQuestionNumber": 25,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-026",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "These are",
+        "her",
+        "school",
+        "things."
+      ],
+      "answer": "These are her school things.",
+      "explain": "Câu đúng: These are her school things. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-026",
+      "sourceImage": "mau-xa-199/anh-026.webp",
+      "sourceIndex": 26,
+      "sourceQuestion": 25,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 27,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133427.png",
+    "image": "mau-xa-199/anh-027.webp",
+    "originalQuestionNumber": 26,
+    "status": "reference",
+    "reason": "Câu nghe The ____ is long; thiếu âm thanh để phân biệt table, ruler, book, pencil."
+  },
+  {
+    "imageIndex": 28,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133442.png",
+    "image": "mau-xa-199/anh-028.webp",
+    "originalQuestionNumber": 27,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-028",
+    "question": {
+      "type": "fill",
+      "prompt": "Ten, eleven, ____ve, thirteen...",
+      "answer": "twel",
+      "explain": "Số sau eleven là twelve.",
+      "bankId": "TAT-XA3-GOC-028",
+      "sourceImage": "mau-xa-199/anh-028.webp",
+      "sourceIndex": 28,
+      "sourceQuestion": 27,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 29,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133455.png",
+    "image": "mau-xa-199/anh-029.webp",
+    "originalQuestionNumber": 28,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-029",
+    "question": {
+      "type": "choice",
+      "prompt": "The ____ is Jane.",
+      "options": [
+        "boy",
+        "she",
+        "me",
+        "girl"
+      ],
+      "answer": 3,
+      "explain": "The girl is Jane: cô bé là Jane.",
+      "bankId": "TAT-XA3-GOC-029",
+      "sourceImage": "mau-xa-199/anh-029.webp",
+      "sourceIndex": 29,
+      "sourceQuestion": 28,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 30,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133513.png",
+    "image": "mau-xa-199/anh-030.webp",
+    "originalQuestionNumber": 29,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-030",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "May I",
+        "close",
+        "the door,",
+        "Ms. Hoa?"
+      ],
+      "answer": "May I close the door, Ms. Hoa?",
+      "explain": "Câu đúng: May I close the door, Ms. Hoa? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-030",
+      "sourceImage": "mau-xa-199/anh-030.webp",
+      "sourceIndex": 30,
+      "sourceQuestion": 29,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 31,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133531.png",
+    "image": "mau-xa-199/anh-031.webp",
+    "originalQuestionNumber": 30,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-031",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Open",
+        "your",
+        "mouth."
+      ],
+      "answer": "Open your mouth.",
+      "explain": "Câu đúng: Open your mouth. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-031",
+      "sourceImage": "mau-xa-199/anh-031.webp",
+      "sourceIndex": 31,
+      "sourceQuestion": 30,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 32,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133547.png",
+    "image": "mau-xa-199/anh-032.webp",
+    "originalQuestionNumber": 31,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-032",
+    "question": {
+      "type": "sentence_choice",
+      "prompt": "Choose the CORRECT sentence.",
+      "options": [
+        "How old are your brother?",
+        "How old do your brother?",
+        "How old is your brother?",
+        "How old is you brother?"
+      ],
+      "answer": 2,
+      "explain": "Your brother là số ít, dùng is.",
+      "bankId": "TAT-XA3-GOC-032",
+      "sourceImage": "mau-xa-199/anh-032.webp",
+      "sourceIndex": 32,
+      "sourceQuestion": 31,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 33,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133604.png",
+    "image": "mau-xa-199/anh-033.webp",
+    "originalQuestionNumber": 32,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-033",
+    "question": {
+      "type": "choice",
+      "prompt": "How old are you, Lien? - ____.",
+      "options": [
+        "I'm six years old",
+        "I'm fine",
+        "Yes, it is",
+        "No, it isn't"
+      ],
+      "answer": 0,
+      "explain": "How old hỏi tuổi; six years old là sáu tuổi.",
+      "bankId": "TAT-XA3-GOC-033",
+      "sourceImage": "mau-xa-199/anh-033.webp",
+      "sourceIndex": 33,
+      "sourceQuestion": 32,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 34,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133619.png",
+    "image": "mau-xa-199/anh-034.webp",
+    "originalQuestionNumber": 33,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-034",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "I don't",
+        "have a",
+        "bookcase",
+        "in",
+        "my bedroom."
+      ],
+      "answer": "I don't have a bookcase in my bedroom.",
+      "explain": "Câu đúng: I don't have a bookcase in my bedroom. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-034",
+      "sourceImage": "mau-xa-199/anh-034.webp",
+      "sourceIndex": 34,
+      "sourceQuestion": 33,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 35,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133648.png",
+    "image": "mau-xa-199/anh-035.webp",
+    "originalQuestionNumber": 34,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-035",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The",
+        "living",
+        "room",
+        "is",
+        "very large."
+      ],
+      "answer": "The living room is very large.",
+      "explain": "Câu đúng: The living room is very large. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-035",
+      "sourceImage": "mau-xa-199/anh-035.webp",
+      "sourceIndex": 35,
+      "sourceQuestion": 34,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 36,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133806.png",
+    "image": "mau-xa-199/anh-036.webp",
+    "originalQuestionNumber": 35,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-036",
+    "question": {
+      "type": "odd_one_out",
+      "prompt": "Choose the odd one out.",
+      "options": [
+        "table tennis",
+        "chair",
+        "board",
+        "table"
+      ],
+      "answer": 0,
+      "explain": "Table tennis là môn thể thao; còn lại là đồ vật.",
+      "bankId": "TAT-XA3-GOC-036",
+      "sourceImage": "mau-xa-199/anh-036.webp",
+      "sourceIndex": 36,
+      "sourceQuestion": 35,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 37,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133821.png",
+    "image": "mau-xa-199/anh-037.webp",
+    "originalQuestionNumber": 36,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-037",
+    "question": {
+      "type": "sound_match",
+      "prompt": "Which word has the underlined part pronounced like the letter \"O\" in \"OLD\"?",
+      "options": [
+        "Mother",
+        "Boy",
+        "Go",
+        "Who"
+      ],
+      "answer": 2,
+      "explain": "“old” và “Go” có phần gạch chân phát âm /əʊ/.",
+      "refWord": "old",
+      "refUnderline": "o",
+      "refSound": "əʊ",
+      "underline": [
+        "o",
+        "o",
+        "o",
+        "o"
+      ],
+      "optionSounds": [
+        "ʌ",
+        "ɔɪ",
+        "əʊ",
+        "uː"
+      ],
+      "bankId": "TAT-XA3-GOC-037",
+      "sourceImage": "mau-xa-199/anh-037.webp",
+      "sourceIndex": 37,
+      "sourceQuestion": 36,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 38,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133832.png",
+    "image": "mau-xa-199/anh-038.webp",
+    "originalQuestionNumber": 37,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-038",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "These",
+        "are",
+        "my",
+        "pens and",
+        "pencils."
+      ],
+      "answer": "These are my pens and pencils.",
+      "explain": "Câu đúng: These are my pens and pencils. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-038",
+      "sourceImage": "mau-xa-199/anh-038.webp",
+      "sourceIndex": 38,
+      "sourceQuestion": 37,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 39,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133844.png",
+    "image": "mau-xa-199/anh-039.webp",
+    "originalQuestionNumber": 38,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-039",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "We do",
+        "word puzzles",
+        "at break",
+        "time."
+      ],
+      "answer": "We do word puzzles at break time.",
+      "explain": "Câu đúng: We do word puzzles at break time. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-039",
+      "sourceImage": "mau-xa-199/anh-039.webp",
+      "sourceIndex": 39,
+      "sourceQuestion": 38,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 40,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133907.png",
+    "image": "mau-xa-199/anh-040.webp",
+    "originalQuestionNumber": 39,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-040",
+    "question": {
+      "type": "picture",
+      "prompt": "Her hobby is ____.",
+      "options": [
+        "swimming",
+        "singing",
+        "cooking",
+        "dancing"
+      ],
+      "answer": 0,
+      "explain": "Hình cho thấy các bạn đang bơi.",
+      "image": "hinh-xa3/goc-040.webp",
+      "bankId": "TAT-XA3-GOC-040",
+      "sourceImage": "mau-xa-199/anh-040.webp",
+      "sourceIndex": 40,
+      "sourceQuestion": 39,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 41,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133928.png",
+    "image": "mau-xa-199/anh-041.webp",
+    "originalQuestionNumber": 40,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-041",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "I have a book on my ",
+      "after": ".",
+      "answer": "bed",
+      "missing": 3,
+      "explain": "Quyển sách nằm trên giường.",
+      "image": "hinh-xa3/goc-041.webp",
+      "bankId": "TAT-XA3-GOC-041",
+      "sourceImage": "mau-xa-199/anh-041.webp",
+      "sourceIndex": 41,
+      "sourceQuestion": 40,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 42,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133941.png",
+    "image": "mau-xa-199/anh-042.webp",
+    "originalQuestionNumber": 41,
+    "status": "reference",
+    "reason": "Câu nghe hỏi màu cặp sách; không có âm thanh gốc."
+  },
+  {
+    "imageIndex": 43,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 133959.png",
+    "image": "mau-xa-199/anh-043.webp",
+    "originalQuestionNumber": 42,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-043",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The toys",
+        "are in",
+        "the blue",
+        "box."
+      ],
+      "answer": "The toys are in the blue box.",
+      "explain": "Câu đúng: The toys are in the blue box. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-043",
+      "sourceImage": "mau-xa-199/anh-043.webp",
+      "sourceIndex": 43,
+      "sourceQuestion": 42,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 44,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134012.png",
+    "image": "mau-xa-199/anh-044.webp",
+    "originalQuestionNumber": 43,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-044",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "My school",
+        "bag is",
+        "new",
+        "but small."
+      ],
+      "answer": "My school bag is new but small.",
+      "explain": "Câu đúng: My school bag is new but small. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-044",
+      "sourceImage": "mau-xa-199/anh-044.webp",
+      "sourceIndex": 44,
+      "sourceQuestion": 43,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 45,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134059.png",
+    "image": "mau-xa-199/anh-045.webp",
+    "originalQuestionNumber": 44,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-045",
+    "question": {
+      "type": "fill",
+      "prompt": "I go to bed __ 9:00 p.m.",
+      "answer": "at",
+      "explain": "Dùng at trước giờ cụ thể.",
+      "bankId": "TAT-XA3-GOC-045",
+      "sourceImage": "mau-xa-199/anh-045.webp",
+      "sourceIndex": 45,
+      "sourceQuestion": 44,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 46,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134111.png",
+    "image": "mau-xa-199/anh-046.webp",
+    "originalQuestionNumber": 45,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-046",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "The war",
+      "after": " is big.",
+      "answer": "drobe",
+      "missing": 5,
+      "explain": "Wardrobe là tủ quần áo.",
+      "image": "hinh-xa3/goc-046.webp",
+      "bankId": "TAT-XA3-GOC-046",
+      "sourceImage": "mau-xa-199/anh-046.webp",
+      "sourceIndex": 46,
+      "sourceQuestion": 45,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 47,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134128.png",
+    "image": "mau-xa-199/anh-047.webp",
+    "originalQuestionNumber": 46,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-047",
+    "question": {
+      "type": "sound_match",
+      "prompt": "Which word has the underlined part pronounced like the letter \"I\" in \"SIX\"?",
+      "options": [
+        "bike",
+        "sing",
+        "fine",
+        "nine"
+      ],
+      "answer": 1,
+      "explain": "“six” và “sing” có phần gạch chân phát âm /ɪ/.",
+      "refWord": "six",
+      "refUnderline": "i",
+      "refSound": "ɪ",
+      "underline": [
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "optionSounds": [
+        "aɪ",
+        "ɪ",
+        "aɪ",
+        "aɪ"
+      ],
+      "bankId": "TAT-XA3-GOC-047",
+      "sourceImage": "mau-xa-199/anh-047.webp",
+      "sourceIndex": 47,
+      "sourceQuestion": 46,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 48,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134141.png",
+    "image": "mau-xa-199/anh-048.webp",
+    "originalQuestionNumber": 47,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-048",
+    "question": {
+      "type": "knowledge",
+      "prompt": "If you subtract 36 from 85, what do you get?",
+      "options": [
+        "50",
+        "49",
+        "48",
+        "40"
+      ],
+      "answer": 1,
+      "explain": "85 − 36 = 49.",
+      "bankId": "TAT-XA3-GOC-048",
+      "sourceImage": "mau-xa-199/anh-048.webp",
+      "sourceIndex": 48,
+      "sourceQuestion": 47,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 49,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134158.png",
+    "image": "mau-xa-199/anh-049.webp",
+    "originalQuestionNumber": 48,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-049",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "The children play with te",
+      "after": " bears.",
+      "answer": "ddy",
+      "missing": 3,
+      "explain": "Teddy bears là gấu bông.",
+      "image": "hinh-xa3/goc-049.webp",
+      "bankId": "TAT-XA3-GOC-049",
+      "sourceImage": "mau-xa-199/anh-049.webp",
+      "sourceIndex": 49,
+      "sourceQuestion": 48,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 50,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134210.png",
+    "image": "mau-xa-199/anh-050.webp",
+    "originalQuestionNumber": 49,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-050",
+    "question": {
+      "type": "picture",
+      "prompt": "There is a ____ over there.",
+      "options": [
+        "pond",
+        "river",
+        "lake",
+        "mountain"
+      ],
+      "answer": 0,
+      "explain": "Hình vẽ ao nhỏ (pond).",
+      "image": "hinh-xa3/goc-050.webp",
+      "bankId": "TAT-XA3-GOC-050",
+      "sourceImage": "mau-xa-199/anh-050.webp",
+      "sourceIndex": 50,
+      "sourceQuestion": 49,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 51,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134227.png",
+    "image": "mau-xa-199/anh-051.webp",
+    "originalQuestionNumber": 50,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-051",
+    "question": {
+      "type": "choice",
+      "prompt": "GRAN__THER",
+      "options": [
+        "DMO",
+        "TFA",
+        "DMA",
+        "DFO"
+      ],
+      "answer": 0,
+      "explain": "GRANDMOTHER nghĩa là bà.",
+      "bankId": "TAT-XA3-GOC-051",
+      "sourceImage": "mau-xa-199/anh-051.webp",
+      "sourceIndex": 51,
+      "sourceQuestion": 50,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 52,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134242.png",
+    "image": "mau-xa-199/anh-052.webp",
+    "originalQuestionNumber": 51,
+    "status": "reconstructed_audio",
+    "bankId": "TAT-XA3-GOC-052",
+    "question": {
+      "type": "listen",
+      "prompt": "This is my __iend, Lisa.",
+      "answer": "fr",
+      "explain": "Lời nghe tái tạo: This is my friend, Lisa. Điền “fr”.",
+      "speech": "This is my friend, Lisa.",
+      "audioReconstructed": true,
+      "bankId": "TAT-XA3-GOC-052",
+      "sourceImage": "mau-xa-199/anh-052.webp",
+      "sourceIndex": 52,
+      "sourceQuestion": 51,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "reconstructed_audio",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 53,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134259.png",
+    "image": "mau-xa-199/anh-053.webp",
+    "originalQuestionNumber": 52,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-053",
+    "question": {
+      "type": "choice",
+      "prompt": "They have ____ eraser.",
+      "options": [
+        "five",
+        "a",
+        "four",
+        "an"
+      ],
+      "answer": 3,
+      "explain": "Eraser số ít bắt đầu bằng âm nguyên âm, dùng an.",
+      "bankId": "TAT-XA3-GOC-053",
+      "sourceImage": "mau-xa-199/anh-053.webp",
+      "sourceIndex": 53,
+      "sourceQuestion": 52,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 54,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134310.png",
+    "image": "mau-xa-199/anh-054.webp",
+    "originalQuestionNumber": 53,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-054",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The doll",
+        "is next",
+        "to the",
+        "red car."
+      ],
+      "answer": "The doll is next to the red car.",
+      "explain": "Câu đúng: The doll is next to the red car. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-054",
+      "sourceImage": "mau-xa-199/anh-054.webp",
+      "sourceIndex": 54,
+      "sourceQuestion": 53,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 55,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134322.png",
+    "image": "mau-xa-199/anh-055.webp",
+    "originalQuestionNumber": 54,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-055",
+    "question": {
+      "type": "fill",
+      "prompt": "That is Lucy'_ house. It's small.",
+      "answer": "s",
+      "explain": "Sở hữu cách: Lucy's house.",
+      "bankId": "TAT-XA3-GOC-055",
+      "sourceImage": "mau-xa-199/anh-055.webp",
+      "sourceIndex": 55,
+      "sourceQuestion": 54,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 56,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134338.png",
+    "image": "mau-xa-199/anh-056.webp",
+    "originalQuestionNumber": 55,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-056",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Let's play",
+        "basketball",
+        "in the",
+        "school gym."
+      ],
+      "answer": "Let's play basketball in the school gym.",
+      "explain": "Câu đúng: Let's play basketball in the school gym. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-056",
+      "sourceImage": "mau-xa-199/anh-056.webp",
+      "sourceIndex": 56,
+      "sourceQuestion": 55,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 57,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134347.png",
+    "image": "mau-xa-199/anh-057.webp",
+    "originalQuestionNumber": 56,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-057",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "We are",
+        "in",
+        "the computer",
+        "room",
+        "now."
+      ],
+      "answer": "We are in the computer room now.",
+      "explain": "Câu đúng: We are in the computer room now. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-057",
+      "sourceImage": "mau-xa-199/anh-057.webp",
+      "sourceIndex": 57,
+      "sourceQuestion": 56,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 58,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134400.png",
+    "image": "mau-xa-199/anh-058.webp",
+    "originalQuestionNumber": 57,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-058",
+    "question": {
+      "type": "choice",
+      "prompt": "Choose the letter(s) to make a correct word: F__LY",
+      "options": [
+        "EIA",
+        "ENW",
+        "AMI",
+        "OMI"
+      ],
+      "answer": 2,
+      "explain": "FAMILY nghĩa là gia đình.",
+      "bankId": "TAT-XA3-GOC-058",
+      "sourceImage": "mau-xa-199/anh-058.webp",
+      "sourceIndex": 58,
+      "sourceQuestion": 57,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 59,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134411.png",
+    "image": "mau-xa-199/anh-059.webp",
+    "originalQuestionNumber": 58,
+    "status": "reconstructed_audio",
+    "bankId": "TAT-XA3-GOC-059",
+    "question": {
+      "type": "listen",
+      "prompt": "His pencil case is orange and __llow.",
+      "answer": "ye",
+      "explain": "Lời nghe tái tạo: His pencil case is orange and yellow. Điền “ye”.",
+      "speech": "His pencil case is orange and yellow.",
+      "audioReconstructed": true,
+      "bankId": "TAT-XA3-GOC-059",
+      "sourceImage": "mau-xa-199/anh-059.webp",
+      "sourceIndex": 59,
+      "sourceQuestion": 58,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "reconstructed_audio",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 60,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134435.png",
+    "image": "mau-xa-199/anh-060.webp",
+    "originalQuestionNumber": 59,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-060",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "I",
+        "miss",
+        "my",
+        "old",
+        "friend Lizzie."
+      ],
+      "answer": "I miss my old friend Lizzie.",
+      "explain": "Câu đúng: I miss my old friend Lizzie. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-060",
+      "sourceImage": "mau-xa-199/anh-060.webp",
+      "sourceIndex": 60,
+      "sourceQuestion": 59,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 61,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134450.png",
+    "image": "mau-xa-199/anh-061.webp",
+    "originalQuestionNumber": 60,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-061",
+    "question": {
+      "type": "sentence_choice",
+      "prompt": "Choose the CORRECT sentence.",
+      "options": [
+        "Is there any crayons on the desk?",
+        "Are there any crayons on the desk?",
+        "Are there any crayons to the desk?",
+        "Are there any crayon on the desk?"
+      ],
+      "answer": 1,
+      "explain": "Crayons là số nhiều; dùng Are there any ... on the desk?",
+      "bankId": "TAT-XA3-GOC-061",
+      "sourceImage": "mau-xa-199/anh-061.webp",
+      "sourceIndex": 61,
+      "sourceQuestion": 60,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 62,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134501.png",
+    "image": "mau-xa-199/anh-062.webp",
+    "originalQuestionNumber": 61,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-062",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Does",
+        "Nam",
+        "like",
+        "bears?"
+      ],
+      "answer": "Does Nam like bears?",
+      "explain": "Câu đúng: Does Nam like bears? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-062",
+      "sourceImage": "mau-xa-199/anh-062.webp",
+      "sourceIndex": 62,
+      "sourceQuestion": 61,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 63,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134515.png",
+    "image": "mau-xa-199/anh-063.webp",
+    "originalQuestionNumber": 62,
+    "status": "reconstructed_audio",
+    "bankId": "TAT-XA3-GOC-063",
+    "question": {
+      "type": "listen",
+      "prompt": "Two pencil ___es are on the table.",
+      "answer": "cas",
+      "explain": "Lời nghe tái tạo: Two pencil cases are on the table. Điền “cas”.",
+      "speech": "Two pencil cases are on the table.",
+      "audioReconstructed": true,
+      "bankId": "TAT-XA3-GOC-063",
+      "sourceImage": "mau-xa-199/anh-063.webp",
+      "sourceIndex": 63,
+      "sourceQuestion": 62,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "reconstructed_audio",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 64,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134528.png",
+    "image": "mau-xa-199/anh-064.webp",
+    "originalQuestionNumber": 63,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-064",
+    "question": {
+      "type": "fill",
+      "prompt": "How old is Peter's grandmother? - ___ grandmother is seventy-five years old.",
+      "answer": "His",
+      "explain": "Peter là nam, dùng tính từ sở hữu his.",
+      "bankId": "TAT-XA3-GOC-064",
+      "sourceImage": "mau-xa-199/anh-064.webp",
+      "sourceIndex": 64,
+      "sourceQuestion": 63,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 65,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134540.png",
+    "image": "mau-xa-199/anh-065.webp",
+    "originalQuestionNumber": 64,
+    "status": "reference",
+    "reason": "Con trỏ che chữ cái cần hỏi; không thể xác định chắc chắn chữ cái gốc."
+  },
+  {
+    "imageIndex": 66,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134602.png",
+    "image": "mau-xa-199/anh-066.webp",
+    "originalQuestionNumber": 65,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-066",
+    "question": {
+      "type": "odd_one_out",
+      "prompt": "Choose the odd one out.",
+      "options": [
+        "classroom",
+        "gym",
+        "library",
+        "cinema"
+      ],
+      "answer": 3,
+      "explain": "Cinema là rạp chiếu phim; còn lại là địa điểm thường có ở trường.",
+      "bankId": "TAT-XA3-GOC-066",
+      "sourceImage": "mau-xa-199/anh-066.webp",
+      "sourceIndex": 66,
+      "sourceQuestion": 65,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 67,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134613.png",
+    "image": "mau-xa-199/anh-067.webp",
+    "originalQuestionNumber": 66,
+    "status": "reference",
+    "reason": "Câu nghe về nghề nghiệp của bố; không có âm thanh gốc."
+  },
+  {
+    "imageIndex": 68,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134624.png",
+    "image": "mau-xa-199/anh-068.webp",
+    "originalQuestionNumber": 67,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-068",
+    "question": {
+      "type": "choice",
+      "prompt": "Where is Huy? - ____.",
+      "options": [
+        "I am in the garden.",
+        "We are in the garden.",
+        "He is in the garden.",
+        "They are in the garden."
+      ],
+      "answer": 2,
+      "explain": "Huy là ngôi thứ ba số ít, dùng He is.",
+      "bankId": "TAT-XA3-GOC-068",
+      "sourceImage": "mau-xa-199/anh-068.webp",
+      "sourceIndex": 68,
+      "sourceQuestion": 67,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 69,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134635.png",
+    "image": "mau-xa-199/anh-069.webp",
+    "originalQuestionNumber": 68,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-069",
+    "question": {
+      "type": "picture",
+      "prompt": "He plays ____ with his friends in the afternoon.",
+      "options": [
+        "basketball",
+        "badminton",
+        "football",
+        "table tennis"
+      ],
+      "answer": 2,
+      "explain": "Các bạn đang đá bóng.",
+      "image": "hinh-xa3/goc-069.webp",
+      "bankId": "TAT-XA3-GOC-069",
+      "sourceImage": "mau-xa-199/anh-069.webp",
+      "sourceIndex": 69,
+      "sourceQuestion": 68,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 70,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134651.png",
+    "image": "mau-xa-199/anh-070.webp",
+    "originalQuestionNumber": 69,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-070",
+    "question": {
+      "type": "choice",
+      "prompt": "I'm fine, ____.",
+      "options": [
+        "thanks yous",
+        "thank",
+        "thanks you",
+        "thank you"
+      ],
+      "answer": 3,
+      "explain": "Cụm lịch sự đúng là thank you.",
+      "bankId": "TAT-XA3-GOC-070",
+      "sourceImage": "mau-xa-199/anh-070.webp",
+      "sourceIndex": 70,
+      "sourceQuestion": 69,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 71,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134705.png",
+    "image": "mau-xa-199/anh-071.webp",
+    "originalQuestionNumber": 70,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-071",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "The b",
+      "after": " is on the table.",
+      "answer": "ook",
+      "missing": 3,
+      "explain": "Hình có quyển sách trên bàn.",
+      "image": "hinh-xa3/goc-071.webp",
+      "bankId": "TAT-XA3-GOC-071",
+      "sourceImage": "mau-xa-199/anh-071.webp",
+      "sourceIndex": 71,
+      "sourceQuestion": 70,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 72,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134719.png",
+    "image": "mau-xa-199/anh-072.webp",
+    "originalQuestionNumber": 71,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-072",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "I sleep in my ",
+      "after": " at night.",
+      "answer": "bed",
+      "missing": 3,
+      "explain": "Hình cho thấy chiếc giường.",
+      "image": "hinh-xa3/goc-072.webp",
+      "bankId": "TAT-XA3-GOC-072",
+      "sourceImage": "mau-xa-199/anh-072.webp",
+      "sourceIndex": 72,
+      "sourceQuestion": 71,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 73,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134733.png",
+    "image": "mau-xa-199/anh-073.webp",
+    "originalQuestionNumber": 72,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-073",
+    "question": {
+      "type": "fill",
+      "prompt": "Are those your pencils __ pens?",
+      "answer": "or",
+      "explain": "Or dùng để hỏi lựa chọn giữa hai thứ.",
+      "bankId": "TAT-XA3-GOC-073",
+      "sourceImage": "mau-xa-199/anh-073.webp",
+      "sourceIndex": 73,
+      "sourceQuestion": 72,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 74,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134748.png",
+    "image": "mau-xa-199/anh-074.webp",
+    "originalQuestionNumber": 73,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-074",
+    "question": {
+      "type": "choice",
+      "prompt": "I can ____ Vietnamese.",
+      "options": [
+        "play",
+        "sit",
+        "stand",
+        "speak"
+      ],
+      "answer": 3,
+      "explain": "Speak Vietnamese nghĩa là nói tiếng Việt.",
+      "bankId": "TAT-XA3-GOC-074",
+      "sourceImage": "mau-xa-199/anh-074.webp",
+      "sourceIndex": 74,
+      "sourceQuestion": 73,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 75,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134800.png",
+    "image": "mau-xa-199/anh-075.webp",
+    "originalQuestionNumber": 74,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-075",
+    "question": {
+      "type": "odd_one_out",
+      "prompt": "Choose the odd one out.",
+      "options": [
+        "plane",
+        "train",
+        "ship",
+        "pencil"
+      ],
+      "answer": 3,
+      "explain": "Pencil là đồ dùng học tập; còn lại là phương tiện giao thông.",
+      "bankId": "TAT-XA3-GOC-075",
+      "sourceImage": "mau-xa-199/anh-075.webp",
+      "sourceIndex": 75,
+      "sourceQuestion": 74,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 76,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134811.png",
+    "image": "mau-xa-199/anh-076.webp",
+    "originalQuestionNumber": 75,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-076",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "I'm",
+        "Eddie. What",
+        "is",
+        "your",
+        "name?"
+      ],
+      "answer": "I'm Eddie. What is your name?",
+      "explain": "Câu đúng: I'm Eddie. What is your name? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-076",
+      "sourceImage": "mau-xa-199/anh-076.webp",
+      "sourceIndex": 76,
+      "sourceQuestion": 75,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 77,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134825.png",
+    "image": "mau-xa-199/anh-077.webp",
+    "originalQuestionNumber": 76,
+    "status": "reconstructed_audio",
+    "bankId": "TAT-XA3-GOC-077",
+    "question": {
+      "type": "listen",
+      "prompt": "______",
+      "answer": "lovely",
+      "explain": "Lời nghe tái tạo: lovely Điền “lovely”.",
+      "speech": "lovely",
+      "audioReconstructed": true,
+      "bankId": "TAT-XA3-GOC-077",
+      "sourceImage": "mau-xa-199/anh-077.webp",
+      "sourceIndex": 77,
+      "sourceQuestion": 76,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "reconstructed_audio",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 78,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134837.png",
+    "image": "mau-xa-199/anh-078.webp",
+    "originalQuestionNumber": 77,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-078",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Hi,",
+        "class.",
+        "Sit",
+        "down,",
+        "please."
+      ],
+      "answer": "Hi, class. Sit down, please.",
+      "explain": "Câu đúng: Hi, class. Sit down, please. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-078",
+      "sourceImage": "mau-xa-199/anh-078.webp",
+      "sourceIndex": 78,
+      "sourceQuestion": 77,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 79,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134850.png",
+    "image": "mau-xa-199/anh-079.webp",
+    "originalQuestionNumber": 78,
+    "status": "reference",
+    "reason": "Thẻ gốc dùng on the sky, không đúng cách diễn đạt chuẩn in the sky."
+  },
+  {
+    "imageIndex": 80,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134906.png",
+    "image": "mau-xa-199/anh-080.webp",
+    "originalQuestionNumber": 79,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-080",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "There is a ",
+      "after": " in the picture.",
+      "answer": "bird",
+      "missing": 4,
+      "explain": "Hình là con chim; ảnh gốc đã nhập một phần bi.",
+      "image": "hinh-xa3/goc-080.webp",
+      "bankId": "TAT-XA3-GOC-080",
+      "sourceImage": "mau-xa-199/anh-080.webp",
+      "sourceIndex": 80,
+      "sourceQuestion": 79,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 81,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134921.png",
+    "image": "mau-xa-199/anh-081.webp",
+    "originalQuestionNumber": 80,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-081",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "Look at her ",
+      "after": ". They are brown.",
+      "answer": "eyes",
+      "missing": 4,
+      "explain": "Hình là đôi mắt màu nâu; ảnh gốc đã nhập ye.",
+      "image": "hinh-xa3/goc-081.webp",
+      "bankId": "TAT-XA3-GOC-081",
+      "sourceImage": "mau-xa-199/anh-081.webp",
+      "sourceIndex": 81,
+      "sourceQuestion": 80,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 82,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134932.png",
+    "image": "mau-xa-199/anh-082.webp",
+    "originalQuestionNumber": 81,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-082",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "He",
+        "is",
+        "Clive."
+      ],
+      "answer": "He is Clive.",
+      "explain": "Câu đúng: He is Clive. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-082",
+      "sourceImage": "mau-xa-199/anh-082.webp",
+      "sourceIndex": 82,
+      "sourceQuestion": 81,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 83,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 134948.png",
+    "image": "mau-xa-199/anh-083.webp",
+    "originalQuestionNumber": 82,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-083",
+    "question": {
+      "type": "choice",
+      "prompt": "His hobby ____ swimming in the pool.",
+      "options": [
+        "do",
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1,
+      "explain": "His hobby số ít, dùng is.",
+      "bankId": "TAT-XA3-GOC-083",
+      "sourceImage": "mau-xa-199/anh-083.webp",
+      "sourceIndex": 83,
+      "sourceQuestion": 82,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 84,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135008.png",
+    "image": "mau-xa-199/anh-084.webp",
+    "originalQuestionNumber": 83,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-084",
+    "question": {
+      "type": "fill",
+      "prompt": "There are thirty d__s this month.",
+      "answer": "ay",
+      "explain": "Days nghĩa là các ngày.",
+      "bankId": "TAT-XA3-GOC-084",
+      "sourceImage": "mau-xa-199/anh-084.webp",
+      "sourceIndex": 84,
+      "sourceQuestion": 83,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 85,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135025.png",
+    "image": "mau-xa-199/anh-085.webp",
+    "originalQuestionNumber": 84,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-085",
+    "question": {
+      "type": "picture",
+      "prompt": "There are ____ in the kitchen.",
+      "options": [
+        "four chairs",
+        "three chairs",
+        "six chairs",
+        "five chairs"
+      ],
+      "answer": 0,
+      "explain": "Có bốn chiếc ghế quanh bàn.",
+      "image": "hinh-xa3/goc-085.webp",
+      "bankId": "TAT-XA3-GOC-085",
+      "sourceImage": "mau-xa-199/anh-085.webp",
+      "sourceIndex": 85,
+      "sourceQuestion": 84,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 86,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135121.png",
+    "image": "mau-xa-199/anh-086.webp",
+    "originalQuestionNumber": 85,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-086",
+    "question": {
+      "type": "fill",
+      "prompt": "Unscramble this word: OLDL --> ____",
+      "answer": "doll",
+      "explain": "Sắp xếp O, L, D, L thành DOLL (búp bê).",
+      "bankId": "TAT-XA3-GOC-086",
+      "sourceImage": "mau-xa-199/anh-086.webp",
+      "sourceIndex": 86,
+      "sourceQuestion": 85,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 87,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135134.png",
+    "image": "mau-xa-199/anh-087.webp",
+    "originalQuestionNumber": 86,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-087",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "These",
+        "are",
+        "long",
+        "pencils."
+      ],
+      "answer": "These are long pencils.",
+      "explain": "Câu đúng: These are long pencils. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-087",
+      "sourceImage": "mau-xa-199/anh-087.webp",
+      "sourceIndex": 87,
+      "sourceQuestion": 86,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 88,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135148.png",
+    "image": "mau-xa-199/anh-088.webp",
+    "originalQuestionNumber": 87,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-088",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "How",
+        "old",
+        "is",
+        "your",
+        "English teacher?"
+      ],
+      "answer": "How old is your English teacher?",
+      "explain": "Câu đúng: How old is your English teacher? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-088",
+      "sourceImage": "mau-xa-199/anh-088.webp",
+      "sourceIndex": 88,
+      "sourceQuestion": 87,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 89,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135201.png",
+    "image": "mau-xa-199/anh-089.webp",
+    "originalQuestionNumber": 88,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-089",
+    "question": {
+      "type": "choice",
+      "prompt": "There are twenty ____ in the classroom.",
+      "options": [
+        "boys",
+        "friend",
+        "girl",
+        "pupil"
+      ],
+      "answer": 0,
+      "explain": "Twenty đi với danh từ số nhiều boys.",
+      "bankId": "TAT-XA3-GOC-089",
+      "sourceImage": "mau-xa-199/anh-089.webp",
+      "sourceIndex": 89,
+      "sourceQuestion": 88,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 90,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135215.png",
+    "image": "mau-xa-199/anh-090.webp",
+    "originalQuestionNumber": 89,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-090",
+    "question": {
+      "type": "odd_one_out",
+      "prompt": "Choose the odd one out.",
+      "options": [
+        "playground",
+        "classroom",
+        "library",
+        "art"
+      ],
+      "answer": 3,
+      "explain": "Art là môn học, còn lại là địa điểm.",
+      "bankId": "TAT-XA3-GOC-090",
+      "sourceImage": "mau-xa-199/anh-090.webp",
+      "sourceIndex": 90,
+      "sourceQuestion": 89,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 91,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135227.png",
+    "image": "mau-xa-199/anh-091.webp",
+    "originalQuestionNumber": 90,
+    "status": "reference",
+    "reason": "Câu nghe chỉ có phần cuối g, không đủ dữ kiện để biết từ."
+  },
+  {
+    "imageIndex": 92,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135242.png",
+    "image": "mau-xa-199/anh-092.webp",
+    "originalQuestionNumber": 91,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-092",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "She",
+        "is",
+        "ten",
+        "years",
+        "old."
+      ],
+      "answer": "She is ten years old.",
+      "explain": "Câu đúng: She is ten years old. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-092",
+      "sourceImage": "mau-xa-199/anh-092.webp",
+      "sourceIndex": 92,
+      "sourceQuestion": 91,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 93,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135255.png",
+    "image": "mau-xa-199/anh-093.webp",
+    "originalQuestionNumber": 92,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-093",
+    "question": {
+      "type": "sound_match",
+      "prompt": "Which word has the underlined part pronounced like the letter \"I\" in \"FISH\"?",
+      "options": [
+        "nine",
+        "fine",
+        "this",
+        "kite"
+      ],
+      "answer": 2,
+      "explain": "“fish” và “this” có phần gạch chân phát âm /ɪ/.",
+      "refWord": "fish",
+      "refUnderline": "i",
+      "refSound": "ɪ",
+      "underline": [
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "optionSounds": [
+        "aɪ",
+        "aɪ",
+        "ɪ",
+        "aɪ"
+      ],
+      "bankId": "TAT-XA3-GOC-093",
+      "sourceImage": "mau-xa-199/anh-093.webp",
+      "sourceIndex": 93,
+      "sourceQuestion": 92,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 94,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135307.png",
+    "image": "mau-xa-199/anh-094.webp",
+    "originalQuestionNumber": 93,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-094",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Ask",
+        "and",
+        "answer."
+      ],
+      "answer": "Ask and answer.",
+      "explain": "Câu đúng: Ask and answer. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-094",
+      "sourceImage": "mau-xa-199/anh-094.webp",
+      "sourceIndex": 94,
+      "sourceQuestion": 93,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 95,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135322.png",
+    "image": "mau-xa-199/anh-095.webp",
+    "originalQuestionNumber": 94,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-095",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "I have a y",
+      "after": " lamp next to my bed.",
+      "answer": "ellow",
+      "missing": 5,
+      "explain": "Đèn màu vàng: yellow.",
+      "image": "hinh-xa3/goc-095.webp",
+      "bankId": "TAT-XA3-GOC-095",
+      "sourceImage": "mau-xa-199/anh-095.webp",
+      "sourceIndex": 95,
+      "sourceQuestion": 94,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 96,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135335.png",
+    "image": "mau-xa-199/anh-096.webp",
+    "originalQuestionNumber": 95,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-096",
+    "question": {
+      "type": "fill",
+      "prompt": "The number that comes _____ 99 is 100.",
+      "answer": "after",
+      "explain": "100 đứng sau 99, dùng after.",
+      "bankId": "TAT-XA3-GOC-096",
+      "sourceImage": "mau-xa-199/anh-096.webp",
+      "sourceIndex": 96,
+      "sourceQuestion": 95,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 97,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135348.png",
+    "image": "mau-xa-199/anh-097.webp",
+    "originalQuestionNumber": 96,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-097",
+    "question": {
+      "type": "incorrect_sentence",
+      "prompt": "Choose the INCORRECT sentence.",
+      "options": [
+        "I have a pink dress.",
+        "They're in the bedroom.",
+        "My classroom are very nice.",
+        "Open your books, please!"
+      ],
+      "answer": 2,
+      "explain": "My classroom số ít, sửa are thành is.",
+      "bankId": "TAT-XA3-GOC-097",
+      "sourceImage": "mau-xa-199/anh-097.webp",
+      "sourceIndex": 97,
+      "sourceQuestion": 96,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 98,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135359.png",
+    "image": "mau-xa-199/anh-098.webp",
+    "originalQuestionNumber": 97,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-098",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Please",
+        "colour",
+        "the tiger",
+        "in the picture",
+        "orange."
+      ],
+      "answer": "Please colour the tiger in the picture orange.",
+      "explain": "Câu đúng: Please colour the tiger in the picture orange. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-098",
+      "sourceImage": "mau-xa-199/anh-098.webp",
+      "sourceIndex": 98,
+      "sourceQuestion": 97,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 99,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135414.png",
+    "image": "mau-xa-199/anh-099.webp",
+    "originalQuestionNumber": 98,
+    "status": "reference",
+    "reason": "Ảnh có bàn tròn, không rõ desk hay table; đáp án a lamp và a desk có thể cùng đúng."
+  },
+  {
+    "imageIndex": 100,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135428.png",
+    "image": "mau-xa-199/anh-100.webp",
+    "originalQuestionNumber": 99,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-100",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Who",
+        "are",
+        "those",
+        "tall",
+        "boys?"
+      ],
+      "answer": "Who are those tall boys?",
+      "explain": "Câu đúng: Who are those tall boys? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-100",
+      "sourceImage": "mau-xa-199/anh-100.webp",
+      "sourceIndex": 100,
+      "sourceQuestion": 99,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 101,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-11-29 135441.png",
+    "image": "mau-xa-199/anh-101.webp",
+    "originalQuestionNumber": 100,
+    "status": "reference",
+    "reason": "Câu nghe Who is Jill? thiếu âm thanh."
+  },
+  {
+    "imageIndex": 102,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195654.png",
+    "image": "mau-xa-199/anh-102.webp",
+    "originalQuestionNumber": 101,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-102",
+    "question": {
+      "type": "fill",
+      "prompt": "Seven cows and three birds have thirty-____ legs.",
+      "answer": "four",
+      "explain": "7 × 4 + 3 × 2 = 34 chân.",
+      "bankId": "TAT-XA3-GOC-102",
+      "sourceImage": "mau-xa-199/anh-102.webp",
+      "sourceIndex": 102,
+      "sourceQuestion": 101,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 103,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195706.png",
+    "image": "mau-xa-199/anh-103.webp",
+    "originalQuestionNumber": 102,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-103",
+    "question": {
+      "type": "knowledge",
+      "prompt": "Which is a hobby?",
+      "options": [
+        "boring",
+        "exciting",
+        "interesting",
+        "dancing"
+      ],
+      "answer": 3,
+      "explain": "Dancing là hoạt động sở thích; các từ còn lại là tính từ.",
+      "bankId": "TAT-XA3-GOC-103",
+      "sourceImage": "mau-xa-199/anh-103.webp",
+      "sourceIndex": 103,
+      "sourceQuestion": 102,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 104,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195716.png",
+    "image": "mau-xa-199/anh-104.webp",
+    "originalQuestionNumber": 103,
+    "status": "reference",
+    "reason": "Câu nghe chỉ hiện bas, không đủ dữ kiện xác định từ đầy đủ."
+  },
+  {
+    "imageIndex": 105,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195739.png",
+    "image": "mau-xa-199/anh-105.webp",
+    "originalQuestionNumber": 104,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-105",
+    "question": {
+      "type": "picture",
+      "prompt": "Let's go to the ____!",
+      "options": [
+        "playground",
+        "art room",
+        "gym",
+        "computer room"
+      ],
+      "answer": 0,
+      "explain": "Hình sân chơi có cầu trượt.",
+      "image": "hinh-xa3/goc-105.webp",
+      "bankId": "TAT-XA3-GOC-105",
+      "sourceImage": "mau-xa-199/anh-105.webp",
+      "sourceIndex": 105,
+      "sourceQuestion": 104,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 106,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195747.png",
+    "image": "mau-xa-199/anh-106.webp",
+    "originalQuestionNumber": 105,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-106",
+    "question": {
+      "type": "choice",
+      "prompt": "What ____ on the table? - ____ a big red ball.",
+      "options": [
+        "are - They're",
+        "is - It's",
+        "is - They're",
+        "are - it's"
+      ],
+      "answer": 1,
+      "explain": "A big red ball số ít, dùng is và It's.",
+      "bankId": "TAT-XA3-GOC-106",
+      "sourceImage": "mau-xa-199/anh-106.webp",
+      "sourceIndex": 106,
+      "sourceQuestion": 105,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 107,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195755.png",
+    "image": "mau-xa-199/anh-107.webp",
+    "originalQuestionNumber": 106,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-107",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The girl",
+        "in",
+        "the brown sweater",
+        "is",
+        "my cousin."
+      ],
+      "answer": "The girl in the brown sweater is my cousin.",
+      "explain": "Câu đúng: The girl in the brown sweater is my cousin. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-107",
+      "sourceImage": "mau-xa-199/anh-107.webp",
+      "sourceIndex": 107,
+      "sourceQuestion": 106,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 108,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195803.png",
+    "image": "mau-xa-199/anh-108.webp",
+    "originalQuestionNumber": 107,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-108",
+    "question": {
+      "type": "fill",
+      "prompt": "What's your hobby? - I l_ke skating.",
+      "answer": "i",
+      "explain": "Like nghĩa là thích.",
+      "bankId": "TAT-XA3-GOC-108",
+      "sourceImage": "mau-xa-199/anh-108.webp",
+      "sourceIndex": 108,
+      "sourceQuestion": 107,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 109,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195812.png",
+    "image": "mau-xa-199/anh-109.webp",
+    "originalQuestionNumber": 108,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-109",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "This is a hams",
+      "after": ". It's very cute.",
+      "answer": "ter",
+      "missing": 3,
+      "explain": "Hamster là chuột hamster.",
+      "image": "hinh-xa3/goc-109.webp",
+      "bankId": "TAT-XA3-GOC-109",
+      "sourceImage": "mau-xa-199/anh-109.webp",
+      "sourceIndex": 109,
+      "sourceQuestion": 108,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 110,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195820.png",
+    "image": "mau-xa-199/anh-110.webp",
+    "originalQuestionNumber": 109,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-110",
+    "question": {
+      "type": "picture",
+      "prompt": "Look at the picture and choose the CORRECT answer.",
+      "options": [
+        "Two boys play chess.",
+        "Two girls play table tennis.",
+        "There are nine children in the picture.",
+        "There are four girls in the picture."
+      ],
+      "answer": 0,
+      "explain": "Hai bạn nam đang chơi cờ.",
+      "image": "hinh-xa3/goc-110.webp",
+      "bankId": "TAT-XA3-GOC-110",
+      "sourceImage": "mau-xa-199/anh-110.webp",
+      "sourceIndex": 110,
+      "sourceQuestion": 109,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 111,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195831.png",
+    "image": "mau-xa-199/anh-111.webp",
+    "originalQuestionNumber": 110,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-111",
+    "question": {
+      "type": "choice",
+      "prompt": "Can you see Lily? - She is ____ her sister.",
+      "options": [
+        "after",
+        "front",
+        "in",
+        "behind"
+      ],
+      "answer": 3,
+      "explain": "Behind nghĩa là phía sau; front cần in front of.",
+      "bankId": "TAT-XA3-GOC-111",
+      "sourceImage": "mau-xa-199/anh-111.webp",
+      "sourceIndex": 111,
+      "sourceQuestion": 110,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 112,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195839.png",
+    "image": "mau-xa-199/anh-112.webp",
+    "originalQuestionNumber": 111,
+    "status": "reference",
+    "reason": "Câu nghe I am a ____; thiếu âm thanh gốc."
+  },
+  {
+    "imageIndex": 113,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195849.png",
+    "image": "mau-xa-199/anh-113.webp",
+    "originalQuestionNumber": 112,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-113",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "What",
+        "colour is",
+        "the tail",
+        "of this",
+        "paper",
+        "lion?"
+      ],
+      "answer": "What colour is the tail of this paper lion?",
+      "explain": "Câu đúng: What colour is the tail of this paper lion? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-113",
+      "sourceImage": "mau-xa-199/anh-113.webp",
+      "sourceIndex": 113,
+      "sourceQuestion": 112,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 114,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195900.png",
+    "image": "mau-xa-199/anh-114.webp",
+    "originalQuestionNumber": 113,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-114",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "I play",
+        "with my",
+        "teddy bear",
+        "and my",
+        "doll."
+      ],
+      "answer": "I play with my teddy bear and my doll.",
+      "explain": "Câu đúng: I play with my teddy bear and my doll. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-114",
+      "sourceImage": "mau-xa-199/anh-114.webp",
+      "sourceIndex": 114,
+      "sourceQuestion": 113,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 115,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195918.png",
+    "image": "mau-xa-199/anh-115.webp",
+    "originalQuestionNumber": 114,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-115",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Is your",
+        "toy car",
+        "green? - No,",
+        "my toy car",
+        "is yellow."
+      ],
+      "answer": "Is your toy car green? - No, my toy car is yellow.",
+      "explain": "Câu đúng: Is your toy car green? - No, my toy car is yellow. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-115",
+      "sourceImage": "mau-xa-199/anh-115.webp",
+      "sourceIndex": 115,
+      "sourceQuestion": 114,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 116,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195928.png",
+    "image": "mau-xa-199/anh-116.webp",
+    "originalQuestionNumber": 115,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-116",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "The girl is u",
+      "after": " the tree.",
+      "answer": "nder",
+      "missing": 4,
+      "explain": "Cô bé ở dưới cây: under.",
+      "image": "hinh-xa3/goc-116.webp",
+      "bankId": "TAT-XA3-GOC-116",
+      "sourceImage": "mau-xa-199/anh-116.webp",
+      "sourceIndex": 116,
+      "sourceQuestion": 115,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 117,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195941.png",
+    "image": "mau-xa-199/anh-117.webp",
+    "originalQuestionNumber": 116,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-117",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "He does word pu",
+      "after": "s at break time.",
+      "answer": "zzle",
+      "missing": 4,
+      "explain": "Word puzzles là trò giải đố chữ; ảnh gốc đã nhập z.",
+      "image": "hinh-xa3/goc-117.webp",
+      "bankId": "TAT-XA3-GOC-117",
+      "sourceImage": "mau-xa-199/anh-117.webp",
+      "sourceIndex": 117,
+      "sourceQuestion": 116,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 118,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 195950.png",
+    "image": "mau-xa-199/anh-118.webp",
+    "originalQuestionNumber": 117,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-118",
+    "question": {
+      "type": "choice",
+      "prompt": "These are his ____. They're ____.",
+      "options": [
+        "new - red",
+        "pencils - bags",
+        "old - pink",
+        "rulers - green"
+      ],
+      "answer": 3,
+      "explain": "Sau his cần danh từ; rulers là thước, green là màu xanh lá.",
+      "bankId": "TAT-XA3-GOC-118",
+      "sourceImage": "mau-xa-199/anh-118.webp",
+      "sourceIndex": 118,
+      "sourceQuestion": 117,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 119,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200003.png",
+    "image": "mau-xa-199/anh-119.webp",
+    "originalQuestionNumber": 118,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-119",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "On",
+        "my sister's",
+        "desk,",
+        "there is",
+        "a computer."
+      ],
+      "answer": "On my sister's desk, there is a computer.",
+      "explain": "Câu đúng: On my sister's desk, there is a computer. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-119",
+      "sourceImage": "mau-xa-199/anh-119.webp",
+      "sourceIndex": 119,
+      "sourceQuestion": 118,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 120,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200012.png",
+    "image": "mau-xa-199/anh-120.webp",
+    "originalQuestionNumber": 119,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-120",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "What",
+        "colour",
+        "are",
+        "their",
+        "T-shirts",
+        "and jeans?"
+      ],
+      "answer": "What colour are their T-shirts and jeans?",
+      "explain": "Câu đúng: What colour are their T-shirts and jeans? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-120",
+      "sourceImage": "mau-xa-199/anh-120.webp",
+      "sourceIndex": 120,
+      "sourceQuestion": 119,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 121,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200024.png",
+    "image": "mau-xa-199/anh-121.webp",
+    "originalQuestionNumber": 120,
+    "status": "reference",
+    "reason": "Ảnh có bảy trẻ em; phương án C và D có thể cùng đúng (bốn bé gái, ba bé trai)."
+  },
+  {
+    "imageIndex": 122,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200036.png",
+    "image": "mau-xa-199/anh-122.webp",
+    "originalQuestionNumber": 121,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-122",
+    "question": {
+      "type": "knowledge",
+      "prompt": "Six plus seven equals ____.",
+      "options": [
+        "twelve",
+        "seventeen",
+        "fifteen",
+        "thirteen"
+      ],
+      "answer": 3,
+      "explain": "6 + 7 = 13 (thirteen).",
+      "bankId": "TAT-XA3-GOC-122",
+      "sourceImage": "mau-xa-199/anh-122.webp",
+      "sourceIndex": 122,
+      "sourceQuestion": 121,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 123,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200046.png",
+    "image": "mau-xa-199/anh-123.webp",
+    "originalQuestionNumber": 122,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-123",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "Yellow lea",
+      "after": " are in autumn.",
+      "answer": "ves",
+      "missing": 3,
+      "explain": "Số nhiều của leaf là leaves.",
+      "image": "hinh-xa3/goc-123.webp",
+      "bankId": "TAT-XA3-GOC-123",
+      "sourceImage": "mau-xa-199/anh-123.webp",
+      "sourceIndex": 123,
+      "sourceQuestion": 122,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 124,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200057.png",
+    "image": "mau-xa-199/anh-124.webp",
+    "originalQuestionNumber": 123,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-124",
+    "question": {
+      "type": "picture",
+      "prompt": "There is NOT ____ in the picture.",
+      "options": [
+        "a lamp",
+        "a sofa",
+        "a picture",
+        "a bed"
+      ],
+      "answer": 3,
+      "explain": "Có đèn, sofa, tranh; không có giường.",
+      "image": "hinh-xa3/goc-124.webp",
+      "bankId": "TAT-XA3-GOC-124",
+      "sourceImage": "mau-xa-199/anh-124.webp",
+      "sourceIndex": 124,
+      "sourceQuestion": 123,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 125,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200105.png",
+    "image": "mau-xa-199/anh-125.webp",
+    "originalQuestionNumber": 124,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-125",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "An",
+        "elephant",
+        "has",
+        "four",
+        "legs."
+      ],
+      "answer": "An elephant has four legs.",
+      "explain": "Câu đúng: An elephant has four legs. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-125",
+      "sourceImage": "mau-xa-199/anh-125.webp",
+      "sourceIndex": 125,
+      "sourceQuestion": 124,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 126,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200113.png",
+    "image": "mau-xa-199/anh-126.webp",
+    "originalQuestionNumber": 125,
+    "status": "reference",
+    "reason": "Câu nghe tên chú chó; không có âm thanh gốc."
+  },
+  {
+    "imageIndex": 127,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200122.png",
+    "image": "mau-xa-199/anh-127.webp",
+    "originalQuestionNumber": 126,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-127",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the incorrect word or phrase in the sentence.",
+      "options": [
+        "is",
+        "teachers",
+        "are",
+        "new"
+      ],
+      "answer": 0,
+      "explain": "These là số nhiều, sửa is thành are.",
+      "markedSentence": "Who [[is]] these? - They [[are]] my [[new]] [[teachers]].",
+      "bankId": "TAT-XA3-GOC-127",
+      "sourceImage": "mau-xa-199/anh-127.webp",
+      "sourceIndex": 127,
+      "sourceQuestion": 126,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 128,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200134.png",
+    "image": "mau-xa-199/anh-128.webp",
+    "originalQuestionNumber": 127,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-128",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "The rabbit is eating a c",
+      "after": ".",
+      "answer": "arrot",
+      "missing": 5,
+      "explain": "Con thỏ đang ăn cà rốt.",
+      "image": "hinh-xa3/goc-128.webp",
+      "bankId": "TAT-XA3-GOC-128",
+      "sourceImage": "mau-xa-199/anh-128.webp",
+      "sourceIndex": 128,
+      "sourceQuestion": 127,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 129,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200144.png",
+    "image": "mau-xa-199/anh-129.webp",
+    "originalQuestionNumber": 128,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-129",
+    "question": {
+      "type": "picture",
+      "prompt": "Look at the picture and choose the CORRECT answer.",
+      "options": [
+        "Tom has blue eyes.",
+        "Tom has black eyes.",
+        "Tom has red eyes.",
+        "Tom has brown eyes."
+      ],
+      "answer": 0,
+      "explain": "Mắt Tom màu xanh dương.",
+      "image": "hinh-xa3/goc-129.webp",
+      "bankId": "TAT-XA3-GOC-129",
+      "sourceImage": "mau-xa-199/anh-129.webp",
+      "sourceIndex": 129,
+      "sourceQuestion": 128,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 130,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200154.png",
+    "image": "mau-xa-199/anh-130.webp",
+    "originalQuestionNumber": 129,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-130",
+    "question": {
+      "type": "fill",
+      "prompt": "Jack and Jill play ta___ tennis at break time.",
+      "answer": "ble",
+      "explain": "Table tennis nghĩa là bóng bàn.",
+      "bankId": "TAT-XA3-GOC-130",
+      "sourceImage": "mau-xa-199/anh-130.webp",
+      "sourceIndex": 130,
+      "sourceQuestion": 129,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 131,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200202.png",
+    "image": "mau-xa-199/anh-131.webp",
+    "originalQuestionNumber": 130,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-131",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the incorrect word or phrase in the sentence.",
+      "options": [
+        "They",
+        "are",
+        "your",
+        "big"
+      ],
+      "answer": 3,
+      "explain": "What colour hỏi màu sắc, big chỉ kích thước.",
+      "markedSentence": "What colour [[are]] [[your]] chairs? - [[They]] are [[big]].",
+      "bankId": "TAT-XA3-GOC-131",
+      "sourceImage": "mau-xa-199/anh-131.webp",
+      "sourceIndex": 131,
+      "sourceQuestion": 130,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 132,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200212.png",
+    "image": "mau-xa-199/anh-132.webp",
+    "originalQuestionNumber": 131,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-132",
+    "question": {
+      "type": "knowledge",
+      "prompt": "How many legs does a frog have?",
+      "options": [
+        "two",
+        "eight",
+        "four",
+        "six"
+      ],
+      "answer": 2,
+      "explain": "Ếch trưởng thành có bốn chân.",
+      "bankId": "TAT-XA3-GOC-132",
+      "sourceImage": "mau-xa-199/anh-132.webp",
+      "sourceIndex": 132,
+      "sourceQuestion": 131,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 133,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200220.png",
+    "image": "mau-xa-199/anh-133.webp",
+    "originalQuestionNumber": 132,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-133",
+    "question": {
+      "type": "picture",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "There are two teddy bears.",
+        "There is a teddy bear on the desk.",
+        "There are two desks.",
+        "There is a teddy bear under the desk."
+      ],
+      "answer": 3,
+      "explain": "Gấu bông ở dưới bàn.",
+      "image": "hinh-xa3/goc-133.webp",
+      "bankId": "TAT-XA3-GOC-133",
+      "sourceImage": "mau-xa-199/anh-133.webp",
+      "sourceIndex": 133,
+      "sourceQuestion": 132,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 134,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200230.png",
+    "image": "mau-xa-199/anh-134.webp",
+    "originalQuestionNumber": 133,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-134",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Let's",
+        "play",
+        "badminton",
+        "at",
+        "break",
+        "time."
+      ],
+      "answer": "Let's play badminton at break time.",
+      "explain": "Câu đúng: Let's play badminton at break time. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-134",
+      "sourceImage": "mau-xa-199/anh-134.webp",
+      "sourceIndex": 134,
+      "sourceQuestion": 133,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 135,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200240.png",
+    "image": "mau-xa-199/anh-135.webp",
+    "originalQuestionNumber": 134,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-135",
+    "question": {
+      "type": "choice",
+      "prompt": "____ they play football ____ their friends after school?",
+      "options": [
+        "Do - with",
+        "Does - to",
+        "Do - at",
+        "Does - with"
+      ],
+      "answer": 0,
+      "explain": "They dùng Do; with their friends nghĩa là cùng bạn bè.",
+      "bankId": "TAT-XA3-GOC-135",
+      "sourceImage": "mau-xa-199/anh-135.webp",
+      "sourceIndex": 135,
+      "sourceQuestion": 134,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 136,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200249.png",
+    "image": "mau-xa-199/anh-136.webp",
+    "originalQuestionNumber": 135,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-136",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Give",
+        "me",
+        "my",
+        "rubber,",
+        "please."
+      ],
+      "answer": "Give me my rubber, please.",
+      "explain": "Câu đúng: Give me my rubber, please. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-136",
+      "sourceImage": "mau-xa-199/anh-136.webp",
+      "sourceIndex": 136,
+      "sourceQuestion": 135,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 137,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200257.png",
+    "image": "mau-xa-199/anh-137.webp",
+    "originalQuestionNumber": 136,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-137",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "What's",
+        "your",
+        "hobby?",
+        "- I like",
+        "walking."
+      ],
+      "answer": "What's your hobby? - I like walking.",
+      "explain": "Câu đúng: What's your hobby? - I like walking. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-137",
+      "sourceImage": "mau-xa-199/anh-137.webp",
+      "sourceIndex": 137,
+      "sourceQuestion": 136,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 138,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200307.png",
+    "image": "mau-xa-199/anh-138.webp",
+    "originalQuestionNumber": 137,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-138",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "We",
+        "read",
+        "books",
+        "in",
+        "the",
+        "library."
+      ],
+      "answer": "We read books in the library.",
+      "explain": "Câu đúng: We read books in the library. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-138",
+      "sourceImage": "mau-xa-199/anh-138.webp",
+      "sourceIndex": 138,
+      "sourceQuestion": 137,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 139,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200315.png",
+    "image": "mau-xa-199/anh-139.webp",
+    "originalQuestionNumber": 138,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-139",
+    "question": {
+      "type": "choice",
+      "prompt": "How many books ____ in the bookcase?",
+      "options": [
+        "there are",
+        "is there",
+        "there is",
+        "are there"
+      ],
+      "answer": 3,
+      "explain": "How many + danh từ số nhiều + are there?",
+      "bankId": "TAT-XA3-GOC-139",
+      "sourceImage": "mau-xa-199/anh-139.webp",
+      "sourceIndex": 139,
+      "sourceQuestion": 138,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 140,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200322.png",
+    "image": "mau-xa-199/anh-140.webp",
+    "originalQuestionNumber": 139,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-140",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the incorrect word or phrase in the sentence.",
+      "options": [
+        "He",
+        "is",
+        "my",
+        "in"
+      ],
+      "answer": 1,
+      "explain": "We đi với are, không dùng is.",
+      "markedSentence": "[[He]] is [[my]] best friend. We [[is]] [[in]] class 3A1.",
+      "bankId": "TAT-XA3-GOC-140",
+      "sourceImage": "mau-xa-199/anh-140.webp",
+      "sourceIndex": 140,
+      "sourceQuestion": 139,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 141,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200333.png",
+    "image": "mau-xa-199/anh-141.webp",
+    "originalQuestionNumber": 140,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-141",
+    "question": {
+      "type": "picture",
+      "prompt": "Look at the picture and choose the CORRECT answer.",
+      "options": [
+        "I can see two pizzas.",
+        "I can see two cakes.",
+        "I can see two ice creams.",
+        "I can see one candy."
+      ],
+      "answer": 2,
+      "explain": "Hình có hai que kem.",
+      "image": "hinh-xa3/goc-141.webp",
+      "bankId": "TAT-XA3-GOC-141",
+      "sourceImage": "mau-xa-199/anh-141.webp",
+      "sourceIndex": 141,
+      "sourceQuestion": 140,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 142,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200343.png",
+    "image": "mau-xa-199/anh-142.webp",
+    "originalQuestionNumber": 141,
+    "status": "reconstructed_audio",
+    "bankId": "TAT-XA3-GOC-142",
+    "question": {
+      "type": "listen",
+      "prompt": "The we_____ is nice here.",
+      "answer": "ather",
+      "explain": "Lời nghe tái tạo: The weather is nice here. Điền “ather”.",
+      "speech": "The weather is nice here.",
+      "audioReconstructed": true,
+      "bankId": "TAT-XA3-GOC-142",
+      "sourceImage": "mau-xa-199/anh-142.webp",
+      "sourceIndex": 142,
+      "sourceQuestion": 141,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "reconstructed_audio",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 143,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200353.png",
+    "image": "mau-xa-199/anh-143.webp",
+    "originalQuestionNumber": 142,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-143",
+    "question": {
+      "type": "fill",
+      "prompt": "Dong Nai Province is in the S___h of Viet Nam.",
+      "answer": "out",
+      "explain": "South nghĩa là miền Nam.",
+      "bankId": "TAT-XA3-GOC-143",
+      "sourceImage": "mau-xa-199/anh-143.webp",
+      "sourceIndex": 143,
+      "sourceQuestion": 142,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 144,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200401.png",
+    "image": "mau-xa-199/anh-144.webp",
+    "originalQuestionNumber": 143,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-144",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Tony is",
+        "a pupil",
+        "in class 3A",
+        "at Nguyen Trai",
+        "Primary School."
+      ],
+      "answer": "Tony is a pupil in class 3A at Nguyen Trai Primary School.",
+      "explain": "Câu đúng: Tony is a pupil in class 3A at Nguyen Trai Primary School. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-144",
+      "sourceImage": "mau-xa-199/anh-144.webp",
+      "sourceIndex": 144,
+      "sourceQuestion": 143,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 145,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200412.png",
+    "image": "mau-xa-199/anh-145.webp",
+    "originalQuestionNumber": 144,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-145",
+    "question": {
+      "type": "picture",
+      "prompt": "Look at the picture and choose the CORRECT answer.",
+      "options": [
+        "They are in the library.",
+        "They are in the classroom.",
+        "They are in the music room.",
+        "They are in the playground."
+      ],
+      "answer": 3,
+      "explain": "Các bạn đang ở sân chơi.",
+      "image": "hinh-xa3/goc-145.webp",
+      "bankId": "TAT-XA3-GOC-145",
+      "sourceImage": "mau-xa-199/anh-145.webp",
+      "sourceIndex": 145,
+      "sourceQuestion": 144,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 146,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200420.png",
+    "image": "mau-xa-199/anh-146.webp",
+    "originalQuestionNumber": 145,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-146",
+    "question": {
+      "type": "choice",
+      "prompt": "How is ____? - ____ is fine, thanks.",
+      "options": [
+        "you - I",
+        "Nga - She",
+        "they - We",
+        "she - Her"
+      ],
+      "answer": 1,
+      "explain": "Nga là ngôi thứ ba số ít, dùng is và She.",
+      "bankId": "TAT-XA3-GOC-146",
+      "sourceImage": "mau-xa-199/anh-146.webp",
+      "sourceIndex": 146,
+      "sourceQuestion": 145,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 147,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200430.png",
+    "image": "mau-xa-199/anh-147.webp",
+    "originalQuestionNumber": 146,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-147",
+    "question": {
+      "type": "knowledge",
+      "prompt": "What month comes before July?",
+      "options": [
+        "June",
+        "September",
+        "October",
+        "August"
+      ],
+      "answer": 0,
+      "explain": "June (tháng 6) đứng trước July (tháng 7).",
+      "bankId": "TAT-XA3-GOC-147",
+      "sourceImage": "mau-xa-199/anh-147.webp",
+      "sourceIndex": 147,
+      "sourceQuestion": 146,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 148,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200440.png",
+    "image": "mau-xa-199/anh-148.webp",
+    "originalQuestionNumber": 147,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-148",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "These are",
+        "his pencils",
+        "and those",
+        "are her",
+        "pencils."
+      ],
+      "answer": "These are his pencils and those are her pencils.",
+      "explain": "Câu đúng: These are his pencils and those are her pencils. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-148",
+      "sourceImage": "mau-xa-199/anh-148.webp",
+      "sourceIndex": 148,
+      "sourceQuestion": 147,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 149,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200452.png",
+    "image": "mau-xa-199/anh-149.webp",
+    "originalQuestionNumber": 148,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-149",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "This is",
+        "my",
+        "puppet.",
+        "I",
+        "play",
+        "with it."
+      ],
+      "answer": "This is my puppet. I play with it.",
+      "explain": "Câu đúng: This is my puppet. I play with it. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-149",
+      "sourceImage": "mau-xa-199/anh-149.webp",
+      "sourceIndex": 149,
+      "sourceQuestion": 148,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 150,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200507.png",
+    "image": "mau-xa-199/anh-150.webp",
+    "originalQuestionNumber": 149,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-150",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Look",
+        "at",
+        "these",
+        "computers.",
+        "They are",
+        "new."
+      ],
+      "answer": "Look at these computers. They are new.",
+      "explain": "Câu đúng: Look at these computers. They are new. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-150",
+      "sourceImage": "mau-xa-199/anh-150.webp",
+      "sourceIndex": 150,
+      "sourceQuestion": 149,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 151,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200519.png",
+    "image": "mau-xa-199/anh-151.webp",
+    "originalQuestionNumber": 150,
+    "status": "reference",
+    "reason": "Câu nghe Who are in the photo? thiếu âm thanh."
+  },
+  {
+    "imageIndex": 152,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200530.png",
+    "image": "mau-xa-199/anh-152.webp",
+    "originalQuestionNumber": 151,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-152",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Is",
+        "your",
+        "cat in",
+        "the garden",
+        "now?"
+      ],
+      "answer": "Is your cat in the garden now?",
+      "explain": "Câu đúng: Is your cat in the garden now? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-152",
+      "sourceImage": "mau-xa-199/anh-152.webp",
+      "sourceIndex": 152,
+      "sourceQuestion": 151,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 153,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200539.png",
+    "image": "mau-xa-199/anh-153.webp",
+    "originalQuestionNumber": 152,
+    "status": "adapted",
+    "bankId": "TAT-XA3-GOC-153",
+    "question": {
+      "type": "fill",
+      "prompt": "The name of a place you play sports at school (three letters): ___",
+      "answer": "gym",
+      "explain": "Gym là phòng tập thể thao; thêm gợi ý ba chữ cái theo độ dài ô gốc.",
+      "bankId": "TAT-XA3-GOC-153",
+      "sourceImage": "mau-xa-199/anh-153.webp",
+      "sourceIndex": 153,
+      "sourceQuestion": 152,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "adapted",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 154,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200547.png",
+    "image": "mau-xa-199/anh-154.webp",
+    "originalQuestionNumber": 153,
+    "status": "reference",
+    "reason": "Câu nghe chỉ thấy phần đã nhập wher; không có âm thanh để xác nhận."
+  },
+  {
+    "imageIndex": 155,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200556.png",
+    "image": "mau-xa-199/anh-155.webp",
+    "originalQuestionNumber": 154,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-155",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Look",
+        "at this",
+        "pencil.",
+        "It's",
+        "blue."
+      ],
+      "answer": "Look at this pencil. It's blue.",
+      "explain": "Câu đúng: Look at this pencil. It's blue. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-155",
+      "sourceImage": "mau-xa-199/anh-155.webp",
+      "sourceIndex": 155,
+      "sourceQuestion": 154,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 156,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200605.png",
+    "image": "mau-xa-199/anh-156.webp",
+    "originalQuestionNumber": 155,
+    "status": "reference",
+    "reason": "Any là đáp án thường gặp, nhưng some cũng có thể dùng trong câu hỏi với ngữ cảnh phù hợp."
+  },
+  {
+    "imageIndex": 157,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200612.png",
+    "image": "mau-xa-199/anh-157.webp",
+    "originalQuestionNumber": 156,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-157",
+    "question": {
+      "type": "fill",
+      "prompt": "Who is the you__ boy? - My brother.",
+      "answer": "ng",
+      "explain": "Young nghĩa là trẻ.",
+      "bankId": "TAT-XA3-GOC-157",
+      "sourceImage": "mau-xa-199/anh-157.webp",
+      "sourceIndex": 157,
+      "sourceQuestion": 156,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 158,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200621.png",
+    "image": "mau-xa-199/anh-158.webp",
+    "originalQuestionNumber": 157,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-158",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Is your",
+        "chair",
+        "old? - No, it",
+        "isn't. It's",
+        "new."
+      ],
+      "answer": "Is your chair old? - No, it isn't. It's new.",
+      "explain": "Câu đúng: Is your chair old? - No, it isn't. It's new. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-158",
+      "sourceImage": "mau-xa-199/anh-158.webp",
+      "sourceIndex": 158,
+      "sourceQuestion": 157,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 159,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200630.png",
+    "image": "mau-xa-199/anh-159.webp",
+    "originalQuestionNumber": 158,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-159",
+    "question": {
+      "type": "picture",
+      "prompt": "Look at the picture and choose the CORRECT answer.",
+      "options": [
+        "Touch your face.",
+        "Touch your ears.",
+        "Touch your hair.",
+        "Close your eyes."
+      ],
+      "answer": 1,
+      "explain": "Bạn gái chạm hai tai.",
+      "image": "hinh-xa3/goc-159.webp",
+      "bankId": "TAT-XA3-GOC-159",
+      "sourceImage": "mau-xa-199/anh-159.webp",
+      "sourceIndex": 159,
+      "sourceQuestion": 158,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 160,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200639.png",
+    "image": "mau-xa-199/anh-160.webp",
+    "originalQuestionNumber": 159,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-160",
+    "question": {
+      "type": "picture",
+      "prompt": "Lana has a pink shirt. What colour is her hair?",
+      "options": [
+        "It's yellow.",
+        "It's black.",
+        "It's brown.",
+        "It's red."
+      ],
+      "answer": 0,
+      "explain": "Bạn mặc áo hồng có tóc vàng.",
+      "image": "hinh-xa3/goc-160.webp",
+      "bankId": "TAT-XA3-GOC-160",
+      "sourceImage": "mau-xa-199/anh-160.webp",
+      "sourceIndex": 160,
+      "sourceQuestion": 159,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 161,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200655.png",
+    "image": "mau-xa-199/anh-161.webp",
+    "originalQuestionNumber": 160,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-161",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the incorrect word or phrase in the sentence.",
+      "options": [
+        "friends",
+        "are",
+        "play",
+        "They"
+      ],
+      "answer": 2,
+      "explain": "Sau like dùng playing hoặc to play; sửa play thành playing.",
+      "markedSentence": "Minh and Linh [[are]] my [[friends]]. [[They]] like [[play]] volleyball.",
+      "bankId": "TAT-XA3-GOC-161",
+      "sourceImage": "mau-xa-199/anh-161.webp",
+      "sourceIndex": 161,
+      "sourceQuestion": 160,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 162,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200707.png",
+    "image": "mau-xa-199/anh-162.webp",
+    "originalQuestionNumber": 161,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-162",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "I like table tennis. The ",
+      "after": " is white.",
+      "answer": "ball",
+      "missing": 4,
+      "explain": "Quả bóng bàn màu trắng.",
+      "image": "hinh-xa3/goc-162.webp",
+      "bankId": "TAT-XA3-GOC-162",
+      "sourceImage": "mau-xa-199/anh-162.webp",
+      "sourceIndex": 162,
+      "sourceQuestion": 161,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 163,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200716.png",
+    "image": "mau-xa-199/anh-163.webp",
+    "originalQuestionNumber": 162,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-163",
+    "question": {
+      "type": "choice",
+      "prompt": "What ____ your brother do at break time? - He ____ with his friends.",
+      "options": [
+        "does - chat",
+        "do - chat",
+        "does - chats",
+        "do - chats"
+      ],
+      "answer": 2,
+      "explain": "Your brother dùng does; He chats.",
+      "bankId": "TAT-XA3-GOC-163",
+      "sourceImage": "mau-xa-199/anh-163.webp",
+      "sourceIndex": 163,
+      "sourceQuestion": 162,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 164,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200729.png",
+    "image": "mau-xa-199/anh-164.webp",
+    "originalQuestionNumber": 163,
+    "status": "reference",
+    "reason": "Câu hỏi biểu tượng động vật quốc gia không xác định duy nhất giữa rồng và trâu nước."
+  },
+  {
+    "imageIndex": 165,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200743.png",
+    "image": "mau-xa-199/anh-165.webp",
+    "originalQuestionNumber": 164,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-165",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the incorrect word or phrase in the sentence.",
+      "options": [
+        "My",
+        "case",
+        "is",
+        "and"
+      ],
+      "answer": 2,
+      "explain": "Hai đồ vật nối bằng and là chủ ngữ số nhiều, dùng are.",
+      "markedSentence": "[[My]] pencil [[case]] and notebook [[is]] green [[and]] yellow.",
+      "bankId": "TAT-XA3-GOC-165",
+      "sourceImage": "mau-xa-199/anh-165.webp",
+      "sourceIndex": 165,
+      "sourceQuestion": 164,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 166,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200755.png",
+    "image": "mau-xa-199/anh-166.webp",
+    "originalQuestionNumber": 165,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-166",
+    "question": {
+      "type": "choice",
+      "prompt": "Write a question for the underlined part: I [do word puzzles].",
+      "options": [
+        "What colour are they?",
+        "May I come in?",
+        "What do you do at break time?",
+        "Do you have a ruler?"
+      ],
+      "answer": 2,
+      "explain": "Hỏi hoạt động bằng What do you do?",
+      "bankId": "TAT-XA3-GOC-166",
+      "sourceImage": "mau-xa-199/anh-166.webp",
+      "sourceIndex": 166,
+      "sourceQuestion": 165,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 167,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200808.png",
+    "image": "mau-xa-199/anh-167.webp",
+    "originalQuestionNumber": 166,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-167",
+    "question": {
+      "type": "choice",
+      "prompt": "Are there three frogs in the picture?",
+      "options": [
+        "Yes, there have.",
+        "No, there are.",
+        "Yes, there are.",
+        "No, there is."
+      ],
+      "answer": 2,
+      "explain": "Cấu trúc trả lời đúng là Yes, there are.",
+      "bankId": "TAT-XA3-GOC-167",
+      "sourceImage": "mau-xa-199/anh-167.webp",
+      "sourceIndex": 167,
+      "sourceQuestion": 166,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 168,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200819.png",
+    "image": "mau-xa-199/anh-168.webp",
+    "originalQuestionNumber": 167,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-168",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "This",
+        "pink",
+        "ruler",
+        "is for",
+        "you, Hoang."
+      ],
+      "answer": "This pink ruler is for you, Hoang.",
+      "explain": "Câu đúng: This pink ruler is for you, Hoang. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-168",
+      "sourceImage": "mau-xa-199/anh-168.webp",
+      "sourceIndex": 168,
+      "sourceQuestion": 167,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 169,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200829.png",
+    "image": "mau-xa-199/anh-169.webp",
+    "originalQuestionNumber": 168,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-169",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "What",
+        "school",
+        "things",
+        "do",
+        "you",
+        "have?"
+      ],
+      "answer": "What school things do you have?",
+      "explain": "Câu đúng: What school things do you have? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-169",
+      "sourceImage": "mau-xa-199/anh-169.webp",
+      "sourceIndex": 169,
+      "sourceQuestion": 168,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 170,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200847.png",
+    "image": "mau-xa-199/anh-170.webp",
+    "originalQuestionNumber": 169,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-170",
+    "question": {
+      "type": "choice",
+      "prompt": "Write a question for the underlined part: This is [Mr. Long]. He is my teacher.",
+      "options": [
+        "Who's that?",
+        "What's that?",
+        "Who's this?",
+        "What's this?"
+      ],
+      "answer": 2,
+      "explain": "Hỏi người bằng Who; this tương ứng với This is.",
+      "bankId": "TAT-XA3-GOC-170",
+      "sourceImage": "mau-xa-199/anh-170.webp",
+      "sourceIndex": 170,
+      "sourceQuestion": 169,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 171,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200855.png",
+    "image": "mau-xa-199/anh-171.webp",
+    "originalQuestionNumber": 170,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-171",
+    "question": {
+      "type": "choice",
+      "prompt": "Where ____ the doll? - It's ____ front of the lamp.",
+      "options": [
+        "is - on",
+        "is - in",
+        "are - at",
+        "are - in"
+      ],
+      "answer": 1,
+      "explain": "The doll số ít dùng is; in front of nghĩa là phía trước.",
+      "bankId": "TAT-XA3-GOC-171",
+      "sourceImage": "mau-xa-199/anh-171.webp",
+      "sourceIndex": 171,
+      "sourceQuestion": 170,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 172,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200903.png",
+    "image": "mau-xa-199/anh-172.webp",
+    "originalQuestionNumber": 171,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-172",
+    "question": {
+      "type": "choice",
+      "prompt": "Write a question for the underlined part: It's [cooking].",
+      "options": [
+        "What are they?",
+        "Do you like cooking?",
+        "What's your hobby?",
+        "Who is it?"
+      ],
+      "answer": 2,
+      "explain": "Cooking là sở thích, hỏi What's your hobby?",
+      "bankId": "TAT-XA3-GOC-172",
+      "sourceImage": "mau-xa-199/anh-172.webp",
+      "sourceIndex": 172,
+      "sourceQuestion": 171,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 173,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200911.png",
+    "image": "mau-xa-199/anh-173.webp",
+    "originalQuestionNumber": 172,
+    "status": "reference",
+    "reason": "Câu nghe Where is Mai? thiếu âm thanh."
+  },
+  {
+    "imageIndex": 174,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200920.png",
+    "image": "mau-xa-199/anh-174.webp",
+    "originalQuestionNumber": 173,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-174",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Look",
+        "at",
+        "this ruler.",
+        "It's",
+        "pink."
+      ],
+      "answer": "Look at this ruler. It's pink.",
+      "explain": "Câu đúng: Look at this ruler. It's pink. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-174",
+      "sourceImage": "mau-xa-199/anh-174.webp",
+      "sourceIndex": 174,
+      "sourceQuestion": 173,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 175,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200933.png",
+    "image": "mau-xa-199/anh-175.webp",
+    "originalQuestionNumber": 174,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-175",
+    "question": {
+      "type": "fill",
+      "prompt": "Rainbows have _____ colours.",
+      "answer": "seven",
+      "explain": "Cầu vồng thường được mô tả có bảy màu.",
+      "bankId": "TAT-XA3-GOC-175",
+      "sourceImage": "mau-xa-199/anh-175.webp",
+      "sourceIndex": 175,
+      "sourceQuestion": 174,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 176,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200947.png",
+    "image": "mau-xa-199/anh-176.webp",
+    "originalQuestionNumber": 175,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-176",
+    "question": {
+      "type": "picture",
+      "prompt": "There is NOT ____ in the picture.",
+      "options": [
+        "a sofa",
+        "a window",
+        "a clock",
+        "a desk"
+      ],
+      "answer": 3,
+      "explain": "Có sofa, cửa sổ, đồng hồ; không có bàn học.",
+      "image": "hinh-xa3/goc-176.webp",
+      "bankId": "TAT-XA3-GOC-176",
+      "sourceImage": "mau-xa-199/anh-176.webp",
+      "sourceIndex": 176,
+      "sourceQuestion": 175,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 177,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 200959.png",
+    "image": "mau-xa-199/anh-177.webp",
+    "originalQuestionNumber": 176,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-177",
+    "question": {
+      "type": "fill",
+      "prompt": "The main character of \"Tam Cam\" is ___.",
+      "answer": "Tam",
+      "explain": "Tấm là nhân vật chính trong truyện Tấm Cám.",
+      "bankId": "TAT-XA3-GOC-177",
+      "sourceImage": "mau-xa-199/anh-177.webp",
+      "sourceIndex": 177,
+      "sourceQuestion": 176,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 178,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201020.png",
+    "image": "mau-xa-199/anh-178.webp",
+    "originalQuestionNumber": 177,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-178",
+    "question": {
+      "type": "picture_inline",
+      "prompt": "Complete the missing letters in the sentence.",
+      "before": "Let's c",
+      "after": "ur the picture.",
+      "answer": "olo",
+      "missing": 3,
+      "explain": "Colour the picture nghĩa là tô màu bức tranh.",
+      "image": "hinh-xa3/goc-178.webp",
+      "bankId": "TAT-XA3-GOC-178",
+      "sourceImage": "mau-xa-199/anh-178.webp",
+      "sourceIndex": 178,
+      "sourceQuestion": 177,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 179,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201029.png",
+    "image": "mau-xa-199/anh-179.webp",
+    "originalQuestionNumber": 178,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-179",
+    "question": {
+      "type": "sentence_choice",
+      "prompt": "Choose the CORRECT sentence.",
+      "options": [
+        "I likes playing table tennis with my brother after school.",
+        "I like plays table tennis with my brother after school.",
+        "I like playing table tennis with my brother after school.",
+        "I like play table tennis with my brother after school."
+      ],
+      "answer": 2,
+      "explain": "I like + V-ing: I like playing.",
+      "bankId": "TAT-XA3-GOC-179",
+      "sourceImage": "mau-xa-199/anh-179.webp",
+      "sourceIndex": 179,
+      "sourceQuestion": 178,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 180,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201038.png",
+    "image": "mau-xa-199/anh-180.webp",
+    "originalQuestionNumber": 179,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-180",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Do",
+        "you",
+        "have",
+        "a",
+        "long",
+        "dress?"
+      ],
+      "answer": "Do you have a long dress?",
+      "explain": "Câu đúng: Do you have a long dress? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-180",
+      "sourceImage": "mau-xa-199/anh-180.webp",
+      "sourceIndex": 180,
+      "sourceQuestion": 179,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 181,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201048.png",
+    "image": "mau-xa-199/anh-181.webp",
+    "originalQuestionNumber": 180,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-181",
+    "question": {
+      "type": "fill",
+      "prompt": "Eight + Seven = ____een",
+      "answer": "fift",
+      "explain": "8 + 7 = 15, fifteen; ảnh gốc đã nhập f.",
+      "bankId": "TAT-XA3-GOC-181",
+      "sourceImage": "mau-xa-199/anh-181.webp",
+      "sourceIndex": 181,
+      "sourceQuestion": 180,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 182,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201056.png",
+    "image": "mau-xa-199/anh-182.webp",
+    "originalQuestionNumber": 181,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-182",
+    "question": {
+      "type": "knowledge",
+      "prompt": "What animals lay eggs?",
+      "options": [
+        "Frogs and snakes",
+        "Crocodiles and monkeys",
+        "Tigers and spiders",
+        "Lions and frogs"
+      ],
+      "answer": 0,
+      "explain": "Ếch và rắn đẻ trứng (nhiều loài rắn đẻ trứng).",
+      "bankId": "TAT-XA3-GOC-182",
+      "sourceImage": "mau-xa-199/anh-182.webp",
+      "sourceIndex": 182,
+      "sourceQuestion": 181,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 183,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201106.png",
+    "image": "mau-xa-199/anh-183.webp",
+    "originalQuestionNumber": 182,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-183",
+    "question": {
+      "type": "fill",
+      "prompt": "Unscramble this word: FAERTHRANDG --> GR______HER",
+      "answer": "ANDFAT",
+      "explain": "GRANDFATHER nghĩa là ông.",
+      "bankId": "TAT-XA3-GOC-183",
+      "sourceImage": "mau-xa-199/anh-183.webp",
+      "sourceIndex": 183,
+      "sourceQuestion": 182,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 184,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201117.png",
+    "image": "mau-xa-199/anh-184.webp",
+    "originalQuestionNumber": 183,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-184",
+    "question": {
+      "type": "choice",
+      "prompt": "Make a question for the underlined word: My new bike is [in the garden].",
+      "options": [
+        "Who is your new bike?",
+        "What is your new bike?",
+        "Where is your new bike?",
+        "How is your new bike?"
+      ],
+      "answer": 2,
+      "explain": "In the garden chỉ nơi chốn, dùng Where.",
+      "bankId": "TAT-XA3-GOC-184",
+      "sourceImage": "mau-xa-199/anh-184.webp",
+      "sourceIndex": 184,
+      "sourceQuestion": 183,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 185,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201131.png",
+    "image": "mau-xa-199/anh-185.webp",
+    "originalQuestionNumber": 184,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-185",
+    "question": {
+      "type": "fill",
+      "prompt": "My little daughter is interested __ dancing.",
+      "answer": "in",
+      "explain": "Interested in + V-ing: quan tâm, thích hoạt động nào đó.",
+      "bankId": "TAT-XA3-GOC-185",
+      "sourceImage": "mau-xa-199/anh-185.webp",
+      "sourceIndex": 185,
+      "sourceQuestion": 184,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 186,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201139.png",
+    "image": "mau-xa-199/anh-186.webp",
+    "originalQuestionNumber": 185,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-186",
+    "question": {
+      "type": "choice",
+      "prompt": "Make a question for the underlined word: Lucy and Lily [chat with their friends] at break time.",
+      "options": [
+        "Do you like chatting with your friends at break time?",
+        "What does Lucy and Lily do at break time?",
+        "What do Lucy and Lily do at break time?",
+        "What do you do at break time?"
+      ],
+      "answer": 2,
+      "explain": "Lucy and Lily số nhiều dùng do; What hỏi hoạt động.",
+      "bankId": "TAT-XA3-GOC-186",
+      "sourceImage": "mau-xa-199/anh-186.webp",
+      "sourceIndex": 186,
+      "sourceQuestion": 185,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 187,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201147.png",
+    "image": "mau-xa-199/anh-187.webp",
+    "originalQuestionNumber": 186,
+    "status": "reference",
+    "reason": "Câu nghe Are you here with your pa...?, thiếu âm thanh để xác nhận phần còn thiếu."
+  },
+  {
+    "imageIndex": 188,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201157.png",
+    "image": "mau-xa-199/anh-188.webp",
+    "originalQuestionNumber": 187,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-188",
+    "question": {
+      "type": "choice",
+      "prompt": "____ on the bookcase? - No, they aren't on the bookcase.",
+      "options": [
+        "Is a red notebook",
+        "Are a red notebooks",
+        "Is two red notebooks",
+        "Are two red notebooks"
+      ],
+      "answer": 3,
+      "explain": "They và two red notebooks số nhiều, dùng Are.",
+      "bankId": "TAT-XA3-GOC-188",
+      "sourceImage": "mau-xa-199/anh-188.webp",
+      "sourceIndex": 188,
+      "sourceQuestion": 187,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 189,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201207.png",
+    "image": "mau-xa-199/anh-189.webp",
+    "originalQuestionNumber": 188,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-189",
+    "question": {
+      "type": "knowledge",
+      "prompt": "Minh has three apples. Thanh has six apples and seven oranges. Phuong has eight oranges. Thanh and Phuong have ____ oranges.",
+      "options": [
+        "thirteen",
+        "fifteen",
+        "nineteen",
+        "sixteen"
+      ],
+      "answer": 1,
+      "explain": "Chỉ cộng cam: 7 + 8 = 15.",
+      "bankId": "TAT-XA3-GOC-189",
+      "sourceImage": "mau-xa-199/anh-189.webp",
+      "sourceIndex": 189,
+      "sourceQuestion": 188,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 190,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201217.png",
+    "image": "mau-xa-199/anh-190.webp",
+    "originalQuestionNumber": 189,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-190",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Where are your",
+        "mom and",
+        "dad? - They",
+        "are in",
+        "the living room."
+      ],
+      "answer": "Where are your mom and dad? - They are in the living room.",
+      "explain": "Câu đúng: Where are your mom and dad? - They are in the living room. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-190",
+      "sourceImage": "mau-xa-199/anh-190.webp",
+      "sourceIndex": 190,
+      "sourceQuestion": 189,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 191,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201228.png",
+    "image": "mau-xa-199/anh-191.webp",
+    "originalQuestionNumber": 190,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-191",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "There are three",
+        "oranges",
+        "on the",
+        "desk and",
+        "two apples",
+        "in the fridge."
+      ],
+      "answer": "There are three oranges on the desk and two apples in the fridge.",
+      "explain": "Câu đúng: There are three oranges on the desk and two apples in the fridge. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-191",
+      "sourceImage": "mau-xa-199/anh-191.webp",
+      "sourceIndex": 191,
+      "sourceQuestion": 190,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 192,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201236.png",
+    "image": "mau-xa-199/anh-192.webp",
+    "originalQuestionNumber": 191,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-192",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "May",
+        "I",
+        "open",
+        "the book?",
+        "- No,",
+        "you can't."
+      ],
+      "answer": "May I open the book? - No, you can't.",
+      "explain": "Câu đúng: May I open the book? - No, you can't. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-192",
+      "sourceImage": "mau-xa-199/anh-192.webp",
+      "sourceIndex": 192,
+      "sourceQuestion": 191,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 193,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201257.png",
+    "image": "mau-xa-199/anh-193.webp",
+    "originalQuestionNumber": 192,
+    "status": "reference",
+    "reason": "Câu nghe What are in her room? thiếu âm thanh gốc."
+  },
+  {
+    "imageIndex": 194,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201309.png",
+    "image": "mau-xa-199/anh-194.webp",
+    "originalQuestionNumber": 193,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-194",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "This",
+        "is",
+        "my",
+        "notebook. It's",
+        "blue."
+      ],
+      "answer": "This is my notebook. It's blue.",
+      "explain": "Câu đúng: This is my notebook. It's blue. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-194",
+      "sourceImage": "mau-xa-199/anh-194.webp",
+      "sourceIndex": 194,
+      "sourceQuestion": 193,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 195,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201318.png",
+    "image": "mau-xa-199/anh-195.webp",
+    "originalQuestionNumber": 194,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-195",
+    "question": {
+      "type": "knowledge",
+      "prompt": "What animals have no legs?",
+      "options": [
+        "Whales and giraffes",
+        "Dolphins and parrots",
+        "Snakes and dolphins",
+        "Peacocks and snakes"
+      ],
+      "answer": 2,
+      "explain": "Rắn và cá heo không có chân.",
+      "bankId": "TAT-XA3-GOC-195",
+      "sourceImage": "mau-xa-199/anh-195.webp",
+      "sourceIndex": 195,
+      "sourceQuestion": 194,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 196,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201327.png",
+    "image": "mau-xa-199/anh-196.webp",
+    "originalQuestionNumber": 195,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-196",
+    "question": {
+      "type": "choice",
+      "prompt": "There are ____ in the garden.",
+      "options": [
+        "two cats and two dogs",
+        "a cats and two dogs",
+        "two cats and a dogs",
+        "a cat and a dogs"
+      ],
+      "answer": 0,
+      "explain": "Two đi với danh từ số nhiều cats, dogs; a đi với số ít.",
+      "bankId": "TAT-XA3-GOC-196",
+      "sourceImage": "mau-xa-199/anh-196.webp",
+      "sourceIndex": 196,
+      "sourceQuestion": 195,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 197,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201337.png",
+    "image": "mau-xa-199/anh-197.webp",
+    "originalQuestionNumber": 196,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-197",
+    "question": {
+      "type": "fill",
+      "prompt": "The opposite of NEAR is ___.",
+      "answer": "far",
+      "explain": "Near là gần, far là xa.",
+      "bankId": "TAT-XA3-GOC-197",
+      "sourceImage": "mau-xa-199/anh-197.webp",
+      "sourceIndex": 197,
+      "sourceQuestion": 196,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 198,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201348.png",
+    "image": "mau-xa-199/anh-198.webp",
+    "originalQuestionNumber": 197,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-198",
+    "question": {
+      "type": "picture",
+      "prompt": "Fansipan Mountain is in ____ province.",
+      "options": [
+        "Cao Bang",
+        "Ha Giang",
+        "Son La",
+        "Lao Cai"
+      ],
+      "answer": 3,
+      "explain": "Đỉnh Fansipan nằm trên ranh giới Lào Cai và Lai Châu; trong các lựa chọn chỉ Lào Cai phù hợp.",
+      "image": "hinh-xa3/goc-198.webp",
+      "bankId": "TAT-XA3-GOC-198",
+      "sourceImage": "mau-xa-199/anh-198.webp",
+      "sourceIndex": 198,
+      "sourceQuestion": 197,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  },
+  {
+    "imageIndex": 199,
+    "file": "thi thu ioe cap xa lop 3/Annotation 2026-12-01 201357.png",
+    "image": "mau-xa-199/anh-199.webp",
+    "originalQuestionNumber": 198,
+    "status": "transcribed",
+    "bankId": "TAT-XA3-GOC-199",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "May",
+        "I",
+        "come",
+        "in and",
+        "sit",
+        "down?"
+      ],
+      "answer": "May I come in and sit down?",
+      "explain": "Câu đúng: May I come in and sit down? Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "bankId": "TAT-XA3-GOC-199",
+      "sourceImage": "mau-xa-199/anh-199.webp",
+      "sourceIndex": 199,
+      "sourceQuestion": 198,
+      "origin": "TAT chuyển từ ảnh mẫu cấp xã/phường lớp 3",
+      "sourceStatus": "transcribed",
+      "grade": 3,
+      "examLevel": "cap-xa-phuong"
+    }
+  }
+]

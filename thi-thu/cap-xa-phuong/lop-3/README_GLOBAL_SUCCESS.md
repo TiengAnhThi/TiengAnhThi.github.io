@@ -1,10 +1,9 @@
-# TAT – Lớp 3 – Cấp xã/phường
+# TAT – Ôn tập cấp xã/phường lớp 3
 
-- 35 kiểu câu hỏi, 2.000 câu tự biên soạn theo **chủ đề** tiếng Anh Global Success – Kết nối tri thức với cuộc sống.
-- Mỗi lượt 200 câu ngẫu nhiên, thời gian 30 phút.
-- Đây là tài liệu thực hành tham khảo, **không phải bài tập trích nguyên văn từ sách và không phải đề IOE chính thức**.
-- Các dạng nghe từ dùng Speech Synthesis của trình duyệt, các âm IPA sử dụng tài sản từ thư mục `/assets/ipa-audio/`.
-- Cấp độ khó được phân tầng sơ bộ theo vốn từ và độ dài bài đọc: trường → xã/phường → tỉnh → quốc gia; cần giáo viên duyệt từng câu.
-- Chủ đề tham khảo: Hello, Our names, Our friends, Our bodies, My hobbies, Our school, Classroom instructions, My school things, Colours, Break time activities, My family, Jobs, My house, My bedroom, At the dining table, My pets, Our toys, Playing and doing, Outdoor activities, At the zoo.
-- Ngân hàng dữ liệu chính là `questions-grade3-2000.json`. Những tệp dữ liệu cũ đang tồn tại được đồng bộ để tránh sai khác.
-- Dữ liệu nên được giáo viên rà soát trước khi dùng làm đánh giá chính thức.
+- Nguồn: 199 ảnh trong file `thi thu ioe cap xa lop 3.zip`.
+- 6.000 câu có thể làm và chấm điểm: 178 từ ảnh (171 chuyển nội dung, 6 lời nghe tái tạo bằng TTS, 1 thêm gợi ý số chữ cái), 5.822 câu mới theo chủ điểm và dạng bài.
+- 21 ảnh chỉ tham khảo; danh sách và lý do trong `question-bank-audit-xa3.json`. Ảnh gốc được lưu đủ 199 dưới dạng WebP.
+- 24 dạng, 200 câu/lượt; giữ nguyên quota 24 câu nghe (8 mỗi dạng), thời gian, tài khoản, điểm, giới hạn ký tự và cách nộp đáp án.
+- `index.html` chứa ngân hàng hoạt động; hai tệp JSON có tên cũ được đồng bộ để không còn dữ liệu cũ.
+- `mau-xa-199.html` là trang đối chiếu ảnh; không phải một đề thi riêng.
+- Câu mới là các biến thể có kiểm tra cấu trúc và trùng lặp theo nội dung, không phải 5.822 câu được thẩm định thủ công bởi giáo viên.
