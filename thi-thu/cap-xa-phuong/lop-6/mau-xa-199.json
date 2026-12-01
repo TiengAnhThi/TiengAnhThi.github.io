@@ -1,0 +1,5180 @@
+[
+  {
+    "imageIndex": 1,
+    "file": "thi thu cap xa lop 6/.GFDXXGF.png",
+    "image": "mau-xa-199/anh-001.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-001",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "They are going",
+        "to the library",
+        "to find",
+        "information. They",
+        "are preparing",
+        "for their project."
+      ],
+      "answer": "They are going to the library to find information. They are preparing for their project.",
+      "explain": "Câu đúng: They are going to the library to find information. They are preparing for their project. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-001",
+      "sourceIndex": 1,
+      "sourceImage": "mau-xa-199/anh-001.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 2,
+    "file": "thi thu cap xa lop 6/.jgjcj.png",
+    "image": "mau-xa-199/anh-002.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-002",
+    "question": {
+      "type": "choice",
+      "prompt": "She ____ a document right now.",
+      "options": [
+        "type",
+        "is typing",
+        "typing",
+        "types"
+      ],
+      "answer": 1,
+      "explain": "Hiện tại tiếp diễn: is + V-ing.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-002",
+      "sourceIndex": 2,
+      "sourceImage": "mau-xa-199/anh-002.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 3,
+    "file": "thi thu cap xa lop 6/afsaffa.png",
+    "image": "mau-xa-199/anh-003.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-003",
+    "question": {
+      "type": "choice",
+      "prompt": "You should wear ____ to keep your hands warm.",
+      "options": [
+        "socks",
+        "shoes",
+        "gloves",
+        "a sweater"
+      ],
+      "answer": 2,
+      "explain": "Gloves: găng tay.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-003",
+      "sourceIndex": 3,
+      "sourceImage": "mau-xa-199/anh-003.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 4,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120216.png",
+    "image": "mau-xa-199/anh-004.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-004",
+    "question": {
+      "type": "choice",
+      "prompt": "She is learning how to ____ a bike.",
+      "options": [
+        "drive",
+        "go",
+        "ride",
+        "cycle"
+      ],
+      "answer": 2,
+      "explain": "Ride a bike: đi xe đạp.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-004",
+      "sourceIndex": 4,
+      "sourceImage": "mau-xa-199/anh-004.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 5,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120231.png",
+    "image": "mau-xa-199/anh-005.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-005",
+    "question": {
+      "type": "choice",
+      "prompt": "Choose the word whose main stress pattern is not the same as that of the others.",
+      "options": [
+        "friendly",
+        "talkative",
+        "confident",
+        "creative"
+      ],
+      "answer": 3,
+      "explain": "Creative nhấn âm hai; các từ còn lại nhấn âm một.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-005",
+      "sourceIndex": 5,
+      "sourceImage": "mau-xa-199/anh-005.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 6,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120242.png",
+    "image": "mau-xa-199/anh-006.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-006",
+    "question": {
+      "type": "choice",
+      "prompt": "Vietnam has ____ beautiful and peaceful beaches.",
+      "options": [
+        "little",
+        "lots",
+        "many",
+        "much"
+      ],
+      "answer": 2,
+      "explain": "Many + danh từ đếm được số nhiều.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-006",
+      "sourceIndex": 6,
+      "sourceImage": "mau-xa-199/anh-006.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 7,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120256.png",
+    "image": "mau-xa-199/anh-007.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-007",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "They often",
+        "study Maths",
+        "with",
+        "their classmates."
+      ],
+      "answer": "They often study Maths with their classmates.",
+      "explain": "Câu đúng: They often study Maths with their classmates. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-007",
+      "sourceIndex": 7,
+      "sourceImage": "mau-xa-199/anh-007.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 8,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120311.png",
+    "image": "mau-xa-199/anh-008.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-008",
+    "question": {
+      "type": "pronunciation",
+      "prompt": "Find the word which has a different sound in the part underlined.",
+      "options": [
+        "wide",
+        "exciting",
+        "terrible",
+        "quiet"
+      ],
+      "answer": 2,
+      "explain": "/ɪ/ khác /aɪ/.",
+      "underline": [
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-008",
+      "sourceIndex": 8,
+      "sourceImage": "mau-xa-199/anh-008.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 9,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120323.png",
+    "image": "mau-xa-199/anh-009.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-009",
+    "question": {
+      "type": "choice",
+      "prompt": "Viet Nam is a beautiful country, ____ it attracts many tourists.",
+      "options": [
+        "so",
+        "yet",
+        "because",
+        "but"
+      ],
+      "answer": 0,
+      "explain": "So chỉ kết quả.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-009",
+      "sourceIndex": 9,
+      "sourceImage": "mau-xa-199/anh-009.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 10,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120334.png",
+    "image": "mau-xa-199/anh-010.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-010",
+    "question": {
+      "type": "choice",
+      "prompt": "____ is your uncle going to stay here? - ____ about three days.",
+      "options": [
+        "How far - For",
+        "How long - For",
+        "How long - From",
+        "How long - At"
+      ],
+      "answer": 1,
+      "explain": "How long hỏi thời lượng; for + khoảng thời gian.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-010",
+      "sourceIndex": 10,
+      "sourceImage": "mau-xa-199/anh-010.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 11,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120349.png",
+    "image": "mau-xa-199/anh-011.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-011",
+    "question": {
+      "type": "choice",
+      "prompt": "Find the word that differs from the rest in the position of the main stress.",
+      "options": [
+        "funny",
+        "compass",
+        "talent",
+        "tonight"
+      ],
+      "answer": 3,
+      "explain": "Tonight nhấn âm hai.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-011",
+      "sourceIndex": 11,
+      "sourceImage": "mau-xa-199/anh-011.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 12,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120404.png",
+    "image": "mau-xa-199/anh-012.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-012",
+    "question": {
+      "type": "fill",
+      "prompt": "The boy is my friend. He is standing over there. → The boy ____ standing over there is my friend.",
+      "answer": "who is",
+      "explain": "Mệnh đề quan hệ who is.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-012",
+      "sourceIndex": 12,
+      "sourceImage": "mau-xa-199/anh-012.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 13,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120415.png",
+    "image": "mau-xa-199/anh-013.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-013",
+    "question": {
+      "type": "choice",
+      "prompt": "I'm reading books, ____ my brother is doing his homework.",
+      "options": [
+        "and",
+        "but",
+        "because",
+        "so"
+      ],
+      "answer": 0,
+      "explain": "And nối hai hoạt động đồng thời.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-013",
+      "sourceIndex": 13,
+      "sourceImage": "mau-xa-199/anh-013.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 14,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120448.png",
+    "image": "mau-xa-199/anh-014.png",
+    "status": "reconstructed_audio",
+    "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+    "bankId": "TAT-XA6-GOC-014",
+    "question": {
+      "type": "listen",
+      "prompt": "GY____TICS",
+      "answer": "mnas",
+      "explain": "Lời nghe: gymnastics Điền “mnas”.",
+      "speech": "gymnastics",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-014",
+      "sourceIndex": 14,
+      "sourceImage": "mau-xa-199/anh-014.png",
+      "sourceStatus": "reconstructed_audio",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+    }
+  },
+  {
+    "imageIndex": 15,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120504.png",
+    "image": "mau-xa-199/anh-015.png",
+    "status": "reconstructed_audio",
+    "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+    "bankId": "TAT-XA6-GOC-015",
+    "question": {
+      "type": "listen",
+      "prompt": "____KEEPER",
+      "answer": "goal",
+      "explain": "Lời nghe: goalkeeper Điền “goal”.",
+      "speech": "goalkeeper",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-015",
+      "sourceIndex": 15,
+      "sourceImage": "mau-xa-199/anh-015.png",
+      "sourceStatus": "reconstructed_audio",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+    }
+  },
+  {
+    "imageIndex": 16,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120520.png",
+    "image": "mau-xa-199/anh-016.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-016",
+    "question": {
+      "type": "choice",
+      "prompt": "You ____ spend much time watching TV.",
+      "options": [
+        "must",
+        "need",
+        "shouldn't",
+        "should"
+      ],
+      "answer": 2,
+      "explain": "Shouldn't dùng khuyên không nên.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-016",
+      "sourceIndex": 16,
+      "sourceImage": "mau-xa-199/anh-016.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 17,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120529.png",
+    "image": "mau-xa-199/anh-017.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-017",
+    "question": {
+      "type": "fill",
+      "prompt": "You should arrive at the airport two hours b____ the flight.",
+      "answer": "efore",
+      "explain": "Before: trước.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-017",
+      "sourceIndex": 17,
+      "sourceImage": "mau-xa-199/anh-017.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 18,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120550.png",
+    "image": "mau-xa-199/anh-018.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe đúng/sai về hoa và cây ngày Tết.",
+    "bankId": "TAT-XA6-GOC-018",
+    "question": {
+      "type": "listen_tf",
+      "prompt": "People decorate their homes with flowers and trees at Tet.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 0,
+      "explain": "Lời nghe: At Tet, families decorate their homes with flowers and trees. Đáp án: TRUE.",
+      "speech": "At Tet, families decorate their homes with flowers and trees.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-018",
+      "sourceIndex": 18,
+      "sourceImage": "mau-xa-199/anh-018.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe đúng/sai về hoa và cây ngày Tết."
+    }
+  },
+  {
+    "imageIndex": 19,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120559.png",
+    "image": "mau-xa-199/anh-019.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-019",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "On New",
+        "Year's Days,",
+        "we often",
+        "dress",
+        "beautifully."
+      ],
+      "answer": "On New Year's Days, we often dress beautifully.",
+      "explain": "Câu đúng: On New Year's Days, we often dress beautifully. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-019",
+      "sourceIndex": 19,
+      "sourceImage": "mau-xa-199/anh-019.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 20,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120609.png",
+    "image": "mau-xa-199/anh-020.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-020",
+    "question": {
+      "type": "choice",
+      "prompt": "____ some outdoor activities during Tet in my village.",
+      "options": [
+        "There are",
+        "There is",
+        "There do",
+        "There does"
+      ],
+      "answer": 0,
+      "explain": "There are + danh từ số nhiều.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-020",
+      "sourceIndex": 20,
+      "sourceImage": "mau-xa-199/anh-020.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 21,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120619.png",
+    "image": "mau-xa-199/anh-021.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-021",
+    "question": {
+      "type": "fill",
+      "prompt": "Can you help me wa____ the flowers in the garden?",
+      "answer": "ter",
+      "explain": "Water the flowers: tưới hoa.",
+      "sourceIllustration": "mau-xa-199/hinh-021.webp",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-021",
+      "sourceIndex": 21,
+      "sourceImage": "mau-xa-199/anh-021.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 22,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120628.png",
+    "image": "mau-xa-199/anh-022.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-022",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "We should",
+        "make",
+        "a",
+        "wish",
+        "at Tet."
+      ],
+      "answer": "We should make a wish at Tet.",
+      "explain": "Câu đúng: We should make a wish at Tet. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-022",
+      "sourceIndex": 22,
+      "sourceImage": "mau-xa-199/anh-022.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 23,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120641.png",
+    "image": "mau-xa-199/anh-023.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-023",
+    "question": {
+      "type": "choice",
+      "prompt": "Write the question for the underlined part: She [goes to watch fireworks] in the central square.",
+      "options": [
+        "What does she do in the central square?",
+        "How often does she watch fireworks?",
+        "Where does she watch fireworks?",
+        "Who does she watch fireworks with?"
+      ],
+      "answer": 0,
+      "explain": "What does she do hỏi hoạt động.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-023",
+      "sourceIndex": 23,
+      "sourceImage": "mau-xa-199/anh-023.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 24,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120710.png",
+    "image": "mau-xa-199/anh-024.png",
+    "status": "adapted",
+    "reason": "Ảnh trùng nội dung với ảnh 23.",
+    "bankId": "TAT-XA6-GOC-024",
+    "question": {
+      "type": "choice",
+      "prompt": "Write the question for the bracketed part: He [visits his grandparents] at Tet.",
+      "options": [
+        "What does he do at Tet?",
+        "Where does he live?",
+        "When is Tet?",
+        "Who visits him?"
+      ],
+      "answer": 0,
+      "explain": "What does he do hỏi hoạt động.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-024",
+      "sourceIndex": 24,
+      "sourceImage": "mau-xa-199/anh-024.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Ảnh trùng nội dung với ảnh 23."
+    }
+  },
+  {
+    "imageIndex": 25,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120720.png",
+    "image": "mau-xa-199/anh-025.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-025",
+    "question": {
+      "type": "fill",
+      "prompt": "Is your room big? - ____, it isn't.",
+      "answer": "No",
+      "explain": "No, it isn't là trả lời phủ định.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-025",
+      "sourceIndex": 25,
+      "sourceImage": "mau-xa-199/anh-025.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 26,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120728.png",
+    "image": "mau-xa-199/anh-026.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-026",
+    "question": {
+      "type": "fill",
+      "prompt": "First, second, third, f____, fifth.",
+      "answer": "ourth",
+      "explain": "Fourth: thứ tư.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-026",
+      "sourceIndex": 26,
+      "sourceImage": "mau-xa-199/anh-026.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 27,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120743.png",
+    "image": "mau-xa-199/anh-027.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-027",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "He is",
+        "sitting",
+        "on the bench",
+        "with",
+        "a book."
+      ],
+      "answer": "He is sitting on the bench with a book.",
+      "explain": "Câu đúng: He is sitting on the bench with a book. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-027",
+      "sourceIndex": 27,
+      "sourceImage": "mau-xa-199/anh-027.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 28,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120750.png",
+    "image": "mau-xa-199/anh-028.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-028",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "He",
+        "looks carefully",
+        "at",
+        "the space",
+        "station."
+      ],
+      "answer": "He looks carefully at the space station.",
+      "explain": "Câu đúng: He looks carefully at the space station. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-028",
+      "sourceIndex": 28,
+      "sourceImage": "mau-xa-199/anh-028.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 29,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120808.png",
+    "image": "mau-xa-199/anh-029.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-029",
+    "question": {
+      "type": "fill",
+      "prompt": "____ book is this? Is it Peter's?",
+      "answer": "Whose",
+      "explain": "Whose hỏi sở hữu.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-029",
+      "sourceIndex": 29,
+      "sourceImage": "mau-xa-199/anh-029.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 30,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120823.png",
+    "image": "mau-xa-199/anh-030.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-030",
+    "question": {
+      "type": "reading",
+      "prompt": "Which activity is NOT mentioned in the text that people can do in Nha Trang?",
+      "options": [
+        "playing",
+        "hiking",
+        "relaxing",
+        "swimming"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: Nha Trang is a famous beach city. The water is blue and the sand is white. Tourists swim, play, and relax there. It is a great place for holidays. Đáp án: hiking.",
+      "passage": "Nha Trang is a famous beach city. The water is blue and the sand is white. Tourists swim, play, and relax there. It is a great place for holidays.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-030",
+      "sourceIndex": 30,
+      "sourceImage": "mau-xa-199/anh-030.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 31,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120833.png",
+    "image": "mau-xa-199/anh-031.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-031",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Be quiet! The",
+        "baby is",
+        "sleeping",
+        "in the",
+        "next room."
+      ],
+      "answer": "Be quiet! The baby is sleeping in the next room.",
+      "explain": "Câu đúng: Be quiet! The baby is sleeping in the next room. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-031",
+      "sourceIndex": 31,
+      "sourceImage": "mau-xa-199/anh-031.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 32,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120846.png",
+    "image": "mau-xa-199/anh-032.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-032",
+    "question": {
+      "type": "fill",
+      "prompt": "Mui Ne is famous ____ sweeping sand dunes.",
+      "answer": "for",
+      "explain": "Be famous for: nổi tiếng về.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-032",
+      "sourceIndex": 32,
+      "sourceImage": "mau-xa-199/anh-032.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 33,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120915.png",
+    "image": "mau-xa-199/anh-033.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-033",
+    "question": {
+      "type": "choice",
+      "prompt": "I ____ at home now.",
+      "options": [
+        "am not wanting staying",
+        "don't want staying",
+        "am not wanting to stay",
+        "don't want to stay"
+      ],
+      "answer": 3,
+      "explain": "Want + to V, không dùng tiếp diễn ở đây.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-033",
+      "sourceIndex": 33,
+      "sourceImage": "mau-xa-199/anh-033.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 34,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120925.png",
+    "image": "mau-xa-199/anh-034.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-034",
+    "question": {
+      "type": "fill",
+      "prompt": "He wears his school uniform and a pair of glass____.",
+      "answer": "es",
+      "explain": "A pair of glasses: một cặp kính.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-034",
+      "sourceIndex": 34,
+      "sourceImage": "mau-xa-199/anh-034.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 35,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120941.png",
+    "image": "mau-xa-199/anh-035.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-035",
+    "question": {
+      "type": "fill",
+      "prompt": "He is feeding the fish in the p____ behind the house.",
+      "answer": "ond",
+      "explain": "Pond: ao.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-035",
+      "sourceIndex": 35,
+      "sourceImage": "mau-xa-199/anh-035.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 36,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121014.png",
+    "image": "mau-xa-199/anh-036.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-036",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The weather is",
+        "cool in",
+        "the morning",
+        "and quite",
+        "cold at night."
+      ],
+      "answer": "The weather is cool in the morning and quite cold at night.",
+      "explain": "Câu đúng: The weather is cool in the morning and quite cold at night. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-036",
+      "sourceIndex": 36,
+      "sourceImage": "mau-xa-199/anh-036.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 37,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121026.png",
+    "image": "mau-xa-199/anh-037.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-037",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "People eat 'Chung Cake' and sticky rice at Tet.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 0,
+      "explain": "Đối chiếu đoạn văn: A: What food do you eat at Tet? B: We eat 'Chung Cake' (Banh Chung) and sticky rice. A: Do you like it? B: Yes, it's very delicious and special. Đáp án: TRUE.",
+      "passage": "A: What food do you eat at Tet? B: We eat 'Chung Cake' (Banh Chung) and sticky rice. A: Do you like it? B: Yes, it's very delicious and special.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-037",
+      "sourceIndex": 37,
+      "sourceImage": "mau-xa-199/anh-037.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 38,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121037.png",
+    "image": "mau-xa-199/anh-038.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-038",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "You must have a valid card to use the equipment.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 0,
+      "explain": "Đối chiếu đoạn văn: GYM: Only members with a valid card may use the equipment. Please wear sports shoes at all times. Đáp án: TRUE.",
+      "passage": "GYM: Only members with a valid card may use the equipment. Please wear sports shoes at all times.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-038",
+      "sourceIndex": 38,
+      "sourceImage": "mau-xa-199/anh-038.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 39,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121045.png",
+    "image": "mau-xa-199/anh-039.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-039",
+    "question": {
+      "type": "pronunciation",
+      "prompt": "Find the word which has a different sound in the part underlined.",
+      "options": [
+        "breakfast",
+        "reading",
+        "eating",
+        "teacher"
+      ],
+      "answer": 0,
+      "explain": "Breakfast /e/, các từ còn lại /iː/.",
+      "underline": [
+        "ea",
+        "ea",
+        "ea",
+        "ea"
+      ],
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-039",
+      "sourceIndex": 39,
+      "sourceImage": "mau-xa-199/anh-039.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 40,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121054.png",
+    "image": "mau-xa-199/anh-040.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-040",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "What",
+        "are",
+        "you",
+        "doing",
+        "tonight, Quan?"
+      ],
+      "answer": "What are you doing tonight, Quan?",
+      "explain": "Câu đúng: What are you doing tonight, Quan? Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-040",
+      "sourceIndex": 40,
+      "sourceImage": "mau-xa-199/anh-040.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 41,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121112.png",
+    "image": "mau-xa-199/anh-041.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-041",
+    "question": {
+      "type": "fill",
+      "prompt": "He doesn't have a car, ____ he goes to work by bus.",
+      "answer": "so",
+      "explain": "So diễn tả kết quả.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-041",
+      "sourceIndex": 41,
+      "sourceImage": "mau-xa-199/anh-041.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 42,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121135.png",
+    "image": "mau-xa-199/anh-042.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-042",
+    "question": {
+      "type": "choice",
+      "prompt": "Which country is to the west of Viet Nam?",
+      "options": [
+        "Cambodia",
+        "Malaysia",
+        "Russia",
+        "China"
+      ],
+      "answer": 0,
+      "explain": "Campuchia giáp phía tây nam Việt Nam.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-042",
+      "sourceIndex": 42,
+      "sourceImage": "mau-xa-199/anh-042.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 43,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121144.png",
+    "image": "mau-xa-199/anh-043.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-043",
+    "question": {
+      "type": "fill",
+      "prompt": "The ch____ is the part of a person's face below the mouth.",
+      "answer": "in",
+      "explain": "Chin: cằm.",
+      "sourceIllustration": "mau-xa-199/hinh-043.webp",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-043",
+      "sourceIndex": 43,
+      "sourceImage": "mau-xa-199/anh-043.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 44,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121155.png",
+    "image": "mau-xa-199/anh-044.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-044",
+    "question": {
+      "type": "fill",
+      "prompt": "The football match ____ on VTV3 at 8 o'clock.",
+      "answer": "is",
+      "explain": "Be on: được phát sóng.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-044",
+      "sourceIndex": 44,
+      "sourceImage": "mau-xa-199/anh-044.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 45,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121220.png",
+    "image": "mau-xa-199/anh-045.png",
+    "status": "adapted",
+    "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+    "bankId": "TAT-XA6-GOC-045",
+    "question": {
+      "type": "choice",
+      "prompt": "She likes reading books, ____ she buys a lot of them to read.",
+      "options": [
+        "although",
+        "unless",
+        "or",
+        "so"
+      ],
+      "answer": 3,
+      "explain": "So nối nguyên nhân và kết quả.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-045",
+      "sourceIndex": 45,
+      "sourceImage": "mau-xa-199/anh-045.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+    }
+  },
+  {
+    "imageIndex": 46,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121230.png",
+    "image": "mau-xa-199/anh-046.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-046",
+    "question": {
+      "type": "fill",
+      "prompt": "We can write 2,195 in words as two thousand one hundred and ____ five.",
+      "answer": "ninety",
+      "explain": "95 là ninety-five.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-046",
+      "sourceIndex": 46,
+      "sourceImage": "mau-xa-199/anh-046.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 47,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121242.png",
+    "image": "mau-xa-199/anh-047.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-047",
+    "question": {
+      "type": "fill",
+      "prompt": "He often stays ____ late.",
+      "answer": "up",
+      "explain": "Stay up late: thức khuya.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-047",
+      "sourceIndex": 47,
+      "sourceImage": "mau-xa-199/anh-047.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 48,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121252.png",
+    "image": "mau-xa-199/anh-048.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-048",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "I'm",
+        "staying",
+        "in the centre",
+        "of Prague",
+        "with my cousin."
+      ],
+      "answer": "I'm staying in the centre of Prague with my cousin.",
+      "explain": "Câu đúng: I'm staying in the centre of Prague with my cousin. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-048",
+      "sourceIndex": 48,
+      "sourceImage": "mau-xa-199/anh-048.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 49,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121301.png",
+    "image": "mau-xa-199/anh-049.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-049",
+    "question": {
+      "type": "choice",
+      "prompt": "Write the question for the underlined part: It's [about 5 kilometres] from the park to the central museum.",
+      "options": [
+        "How far is it from the park to the central museum?",
+        "How long is it from the park to the central museum?",
+        "How much is it from the park to the central museum?",
+        "How often is it from the park to the central museum?"
+      ],
+      "answer": 0,
+      "explain": "How far hỏi khoảng cách.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-049",
+      "sourceIndex": 49,
+      "sourceImage": "mau-xa-199/anh-049.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 50,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121313.png",
+    "image": "mau-xa-199/anh-050.png",
+    "status": "reconstructed_audio",
+    "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+    "bankId": "TAT-XA6-GOC-050",
+    "question": {
+      "type": "listen",
+      "prompt": "SINGAPO____",
+      "answer": "re",
+      "explain": "Lời nghe: Singapore Điền “re”.",
+      "speech": "Singapore",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-050",
+      "sourceIndex": 50,
+      "sourceImage": "mau-xa-199/anh-050.png",
+      "sourceStatus": "reconstructed_audio",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+    }
+  },
+  {
+    "imageIndex": 51,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121323.png",
+    "image": "mau-xa-199/anh-051.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về chương trình TV yêu thích.",
+    "bankId": "TAT-XA6-GOC-051",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "My son watches his favourite ____ every day.",
+      "options": [
+        "movie",
+        "cartoon",
+        "programme",
+        "game show"
+      ],
+      "answer": 1,
+      "explain": "Lời nghe: My son watches his favourite cartoon every day. Đáp án: cartoon.",
+      "speech": "My son watches his favourite cartoon every day.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-051",
+      "sourceIndex": 51,
+      "sourceImage": "mau-xa-199/anh-051.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về chương trình TV yêu thích."
+    }
+  },
+  {
+    "imageIndex": 52,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121333.png",
+    "image": "mau-xa-199/anh-052.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-052",
+    "question": {
+      "type": "choice",
+      "prompt": "Anna and her friend ____ swimming in the afternoon.",
+      "options": [
+        "is going",
+        "go",
+        "goes",
+        "going"
+      ],
+      "answer": 1,
+      "explain": "Chủ ngữ số nhiều dùng go.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-052",
+      "sourceIndex": 52,
+      "sourceImage": "mau-xa-199/anh-052.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 53,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121343.png",
+    "image": "mau-xa-199/anh-053.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-053",
+    "question": {
+      "type": "choice",
+      "prompt": "Look! The cat ____ with the wool under the table.",
+      "options": [
+        "plays",
+        "playing",
+        "is playing",
+        "play"
+      ],
+      "answer": 2,
+      "explain": "Look! dùng hiện tại tiếp diễn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-053",
+      "sourceIndex": 53,
+      "sourceImage": "mau-xa-199/anh-053.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 54,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121353.png",
+    "image": "mau-xa-199/anh-054.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-054",
+    "question": {
+      "type": "fill",
+      "prompt": "The train is slow____ than the plane.",
+      "answer": "er",
+      "explain": "So sánh hơn slow → slower.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-054",
+      "sourceIndex": 54,
+      "sourceImage": "mau-xa-199/anh-054.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 55,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121402.png",
+    "image": "mau-xa-199/anh-055.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-055",
+    "question": {
+      "type": "fill",
+      "prompt": "The woman is my aunt. Her phone was stolen. → The woman ____ was stolen is my aunt.",
+      "answer": "whose phone",
+      "explain": "Whose chỉ sở hữu.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-055",
+      "sourceIndex": 55,
+      "sourceImage": "mau-xa-199/anh-055.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 56,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121416.png",
+    "image": "mau-xa-199/anh-056.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-056",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the part that needs correction in the following sentence.",
+      "options": [
+        "lives",
+        "parents",
+        "in",
+        "in the"
+      ],
+      "answer": 2,
+      "explain": "In his parents phải sửa thành with his parents.",
+      "markedSentence": "Minh lives in the city in his parents.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-056",
+      "sourceIndex": 56,
+      "sourceImage": "mau-xa-199/anh-056.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 57,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121426.png",
+    "image": "mau-xa-199/anh-057.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-057",
+    "question": {
+      "type": "fill",
+      "prompt": "It's possible that the teacher will come to the meeting. → The teacher ____ to the meeting.",
+      "answer": "may come",
+      "explain": "May diễn tả khả năng.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-057",
+      "sourceIndex": 57,
+      "sourceImage": "mau-xa-199/anh-057.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 58,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121451.png",
+    "image": "mau-xa-199/anh-058.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-058",
+    "question": {
+      "type": "pronunciation",
+      "prompt": "Find the word which has a different sound in the part underlined.",
+      "options": [
+        "basket",
+        "television",
+        "bed",
+        "pretty"
+      ],
+      "answer": 3,
+      "explain": "Pretty /ɪ/; các từ còn lại /e/.",
+      "underline": [
+        "e",
+        "e",
+        "e",
+        "e"
+      ],
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-058",
+      "sourceIndex": 58,
+      "sourceImage": "mau-xa-199/anh-058.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 59,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121501.png",
+    "image": "mau-xa-199/anh-059.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-059",
+    "question": {
+      "type": "reading",
+      "prompt": "How is the weather in Sa Pa described in the text?",
+      "options": [
+        "cool",
+        "warm",
+        "cold",
+        "foggy"
+      ],
+      "answer": 0,
+      "explain": "Đối chiếu đoạn văn: Sa Pa has many rice fields on the hills. The weather is cool. People can see clouds on the mountains. Many foreign visitors love Sa Pa. Đáp án: cool.",
+      "passage": "Sa Pa has many rice fields on the hills. The weather is cool. People can see clouds on the mountains. Many foreign visitors love Sa Pa.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-059",
+      "sourceIndex": 59,
+      "sourceImage": "mau-xa-199/anh-059.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 60,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121512.png",
+    "image": "mau-xa-199/anh-060.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-060",
+    "question": {
+      "type": "choice",
+      "prompt": "London is the capital city of ____.",
+      "options": [
+        "England",
+        "Laos",
+        "Thailand",
+        "China"
+      ],
+      "answer": 0,
+      "explain": "London là thủ đô của England.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-060",
+      "sourceIndex": 60,
+      "sourceImage": "mau-xa-199/anh-060.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 61,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121521.png",
+    "image": "mau-xa-199/anh-061.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-061",
+    "question": {
+      "type": "choice",
+      "prompt": "You're ____ third person to ask me that.",
+      "options": [
+        "an",
+        "the",
+        "no article",
+        "a"
+      ],
+      "answer": 1,
+      "explain": "The + số thứ tự.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-061",
+      "sourceIndex": 61,
+      "sourceImage": "mau-xa-199/anh-061.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 62,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121529.png",
+    "image": "mau-xa-199/anh-062.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-062",
+    "question": {
+      "type": "choice",
+      "prompt": "The flowers bloom beautifully ____ spring.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "answer": 1,
+      "explain": "In + mùa.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-062",
+      "sourceIndex": 62,
+      "sourceImage": "mau-xa-199/anh-062.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 63,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121540.png",
+    "image": "mau-xa-199/anh-063.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-063",
+    "question": {
+      "type": "fill",
+      "prompt": "Mum will buy a new ____ for Dad on his birthday.",
+      "answer": "tie",
+      "explain": "Tie: cà vạt.",
+      "sourceIllustration": "mau-xa-199/hinh-063.webp",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-063",
+      "sourceIndex": 63,
+      "sourceImage": "mau-xa-199/anh-063.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 64,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121603.png",
+    "image": "mau-xa-199/anh-064.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-064",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "Student B likes Nha Trang Beach best.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 0,
+      "explain": "Đối chiếu đoạn văn: A: Which natural wonder do you like best? B: I like Nha Trang Beach. A: Why do you like it? B: Because the sea is clear and I can swim all day. Đáp án: TRUE.",
+      "passage": "A: Which natural wonder do you like best? B: I like Nha Trang Beach. A: Why do you like it? B: Because the sea is clear and I can swim all day.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-064",
+      "sourceIndex": 64,
+      "sourceImage": "mau-xa-199/anh-064.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 65,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121614.png",
+    "image": "mau-xa-199/anh-065.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-065",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "It's",
+        "a",
+        "new",
+        "year. Let's",
+        "celebrate!"
+      ],
+      "answer": "It's a new year. Let's celebrate!",
+      "explain": "Câu đúng: It's a new year. Let's celebrate! Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-065",
+      "sourceIndex": 65,
+      "sourceImage": "mau-xa-199/anh-065.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 66,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121624.png",
+    "image": "mau-xa-199/anh-066.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-066",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "You",
+        "mustn't",
+        "drink",
+        "wine",
+        "or beer."
+      ],
+      "answer": "You mustn't drink wine or beer.",
+      "explain": "Câu đúng: You mustn't drink wine or beer. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-066",
+      "sourceIndex": 66,
+      "sourceImage": "mau-xa-199/anh-066.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 67,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121632.png",
+    "image": "mau-xa-199/anh-067.png",
+    "status": "reconstructed_audio",
+    "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+    "bankId": "TAT-XA6-GOC-067",
+    "question": {
+      "type": "listen",
+      "prompt": "____",
+      "answer": "island",
+      "explain": "Lời nghe: island Điền “island”.",
+      "speech": "island",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-067",
+      "sourceIndex": 67,
+      "sourceImage": "mau-xa-199/anh-067.png",
+      "sourceStatus": "reconstructed_audio",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+    }
+  },
+  {
+    "imageIndex": 68,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121639.png",
+    "image": "mau-xa-199/anh-068.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-068",
+    "question": {
+      "type": "choice",
+      "prompt": "You shouldn't ____ in front of the children.",
+      "options": [
+        "smoke",
+        "smokes",
+        "to smoke",
+        "smoking"
+      ],
+      "answer": 0,
+      "explain": "Shouldn't + động từ nguyên mẫu.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-068",
+      "sourceIndex": 68,
+      "sourceImage": "mau-xa-199/anh-068.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 69,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121648.png",
+    "image": "mau-xa-199/anh-069.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về Fansipan.",
+    "bankId": "TAT-XA6-GOC-069",
+    "question": {
+      "type": "listen_tf",
+      "prompt": "Fansipan is the lowest mountain in Viet Nam.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 1,
+      "explain": "Lời nghe: Fansipan is the highest mountain in Viet Nam. Đáp án: FALSE.",
+      "speech": "Fansipan is the highest mountain in Viet Nam.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-069",
+      "sourceIndex": 69,
+      "sourceImage": "mau-xa-199/anh-069.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về Fansipan."
+    }
+  },
+  {
+    "imageIndex": 70,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121657.png",
+    "image": "mau-xa-199/anh-070.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-070",
+    "question": {
+      "type": "choice",
+      "prompt": "Find the word that differs from the rest in the position of the main stress.",
+      "options": [
+        "suncream",
+        "workshop",
+        "modern",
+        "invite"
+      ],
+      "answer": 3,
+      "explain": "Invite (động từ) nhấn âm hai.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-070",
+      "sourceIndex": 70,
+      "sourceImage": "mau-xa-199/anh-070.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 71,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121705.png",
+    "image": "mau-xa-199/anh-071.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-071",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "Outside food is allowed inside the cinema.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: CINEMA: Please turn off your phone before the film starts. No outside food or drink permitted. Đáp án: FALSE.",
+      "passage": "CINEMA: Please turn off your phone before the film starts. No outside food or drink permitted.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-071",
+      "sourceIndex": 71,
+      "sourceImage": "mau-xa-199/anh-071.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 72,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121712.png",
+    "image": "mau-xa-199/anh-072.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-072",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the part that needs correction in the following sentence.",
+      "options": [
+        "have",
+        "on",
+        "aren't",
+        "but"
+      ],
+      "answer": 2,
+      "explain": "Sửa aren't thành don't.",
+      "markedSentence": "Today we have math but we aren't have it on Sunday.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-072",
+      "sourceIndex": 72,
+      "sourceImage": "mau-xa-199/anh-072.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 73,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121721.png",
+    "image": "mau-xa-199/anh-073.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-073",
+    "question": {
+      "type": "choice",
+      "prompt": "____ is it from Lai Chau Province to Ha Nam Province?",
+      "options": [
+        "How far",
+        "How long",
+        "How deep",
+        "How high"
+      ],
+      "answer": 0,
+      "explain": "How far hỏi khoảng cách.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-073",
+      "sourceIndex": 73,
+      "sourceImage": "mau-xa-199/anh-073.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 74,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121732.png",
+    "image": "mau-xa-199/anh-074.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-074",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "I'm",
+        "going to",
+        "live in",
+        "Ho Chi Minh City",
+        "for two years."
+      ],
+      "answer": "I'm going to live in Ho Chi Minh City for two years.",
+      "explain": "Câu đúng: I'm going to live in Ho Chi Minh City for two years. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-074",
+      "sourceIndex": 74,
+      "sourceImage": "mau-xa-199/anh-074.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 75,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121748.png",
+    "image": "mau-xa-199/anh-075.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-075",
+    "question": {
+      "type": "picture",
+      "prompt": "What colour are the Minions in the 'Despicable Me' series?",
+      "options": [
+        "blue",
+        "red",
+        "black",
+        "yellow"
+      ],
+      "answer": 3,
+      "explain": "Các Minion có màu vàng.",
+      "sourceIllustration": "mau-xa-199/hinh-075.webp",
+      "emoji": "",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-075",
+      "sourceIndex": 75,
+      "sourceImage": "mau-xa-199/anh-075.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 76,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121759.png",
+    "image": "mau-xa-199/anh-076.png",
+    "status": "adapted",
+    "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+    "bankId": "TAT-XA6-GOC-076",
+    "question": {
+      "type": "pronunciation",
+      "prompt": "Find the word with a different underlined sound.",
+      "options": [
+        "cross",
+        "knock",
+        "hot",
+        "home"
+      ],
+      "answer": 3,
+      "explain": "Home có âm /əʊ/, các từ còn lại /ɒ/.",
+      "underline": [
+        "o",
+        "o",
+        "o",
+        "o"
+      ],
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-076",
+      "sourceIndex": 76,
+      "sourceImage": "mau-xa-199/anh-076.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+    }
+  },
+  {
+    "imageIndex": 77,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121808.png",
+    "image": "mau-xa-199/anh-077.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-077",
+    "question": {
+      "type": "fill",
+      "prompt": "They love gardening and doing mo____ exercise.",
+      "answer": "re",
+      "explain": "More exercise: tập thể dục nhiều hơn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-077",
+      "sourceIndex": 77,
+      "sourceImage": "mau-xa-199/anh-077.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 78,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121816.png",
+    "image": "mau-xa-199/anh-078.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-078",
+    "question": {
+      "type": "choice",
+      "prompt": "You should ____ the bus. It's the easiest way to get there.",
+      "options": [
+        "takes",
+        "take",
+        "taking",
+        "to take"
+      ],
+      "answer": 1,
+      "explain": "Should + động từ nguyên mẫu.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-078",
+      "sourceIndex": 78,
+      "sourceImage": "mau-xa-199/anh-078.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 79,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121823.png",
+    "image": "mau-xa-199/anh-079.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-079",
+    "question": {
+      "type": "choice",
+      "prompt": "Choose the word whose main stress is placed differently from the others.",
+      "options": [
+        "careful",
+        "control",
+        "correct",
+        "invite"
+      ],
+      "answer": 0,
+      "explain": "Careful nhấn âm một, các từ còn lại âm hai.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-079",
+      "sourceIndex": 79,
+      "sourceImage": "mau-xa-199/anh-079.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 80,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121830.png",
+    "image": "mau-xa-199/anh-080.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-080",
+    "question": {
+      "type": "choice",
+      "prompt": "At Tet, they usually cook special ____ like banh chung.",
+      "options": [
+        "dessert",
+        "candies",
+        "food",
+        "drink"
+      ],
+      "answer": 2,
+      "explain": "Special food: món ăn đặc biệt.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-080",
+      "sourceIndex": 80,
+      "sourceImage": "mau-xa-199/anh-080.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 81,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121838.png",
+    "image": "mau-xa-199/anh-081.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về thiết bị giặt quần áo.",
+    "bankId": "TAT-XA6-GOC-081",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "It's not hard to wash the clothes because they have ____.",
+      "options": [
+        "a dishwasher",
+        "a sink",
+        "water",
+        "a washing machine"
+      ],
+      "answer": 3,
+      "explain": "Lời nghe: They use a washing machine to wash their clothes. Đáp án: a washing machine.",
+      "speech": "They use a washing machine to wash their clothes.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-081",
+      "sourceIndex": 81,
+      "sourceImage": "mau-xa-199/anh-081.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về thiết bị giặt quần áo."
+    }
+  },
+  {
+    "imageIndex": 82,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121845.png",
+    "image": "mau-xa-199/anh-082.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-082",
+    "question": {
+      "type": "fill",
+      "prompt": "It's cold. Sh____ I turn on the heating?",
+      "answer": "all",
+      "explain": "Shall I dùng đề nghị.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-082",
+      "sourceIndex": 82,
+      "sourceImage": "mau-xa-199/anh-082.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 83,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121852.png",
+    "image": "mau-xa-199/anh-083.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-083",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "Student A goes swimming every summer.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: A: Do you like swimming? B: Yes, I go swimming every summer. A: Where do you swim? B: In the swimming pool near my house. Đáp án: FALSE.",
+      "passage": "A: Do you like swimming? B: Yes, I go swimming every summer. A: Where do you swim? B: In the swimming pool near my house.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-083",
+      "sourceIndex": 83,
+      "sourceImage": "mau-xa-199/anh-083.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 84,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121901.png",
+    "image": "mau-xa-199/anh-084.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-084",
+    "question": {
+      "type": "choice",
+      "prompt": "Banh chung is made of ____ rice, pork, and mung beans.",
+      "options": [
+        "sticked",
+        "sticky",
+        "sticking",
+        "stick"
+      ],
+      "answer": 1,
+      "explain": "Sticky rice: gạo nếp.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-084",
+      "sourceIndex": 84,
+      "sourceImage": "mau-xa-199/anh-084.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 85,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121910.png",
+    "image": "mau-xa-199/anh-085.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-085",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the part that needs correction in the following sentence.",
+      "options": [
+        "takes",
+        "with",
+        "plays",
+        "football"
+      ],
+      "answer": 3,
+      "explain": "Racket dùng chơi môn như badminton, không phải football.",
+      "markedSentence": "She takes the racket and plays football with her sister.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-085",
+      "sourceIndex": 85,
+      "sourceImage": "mau-xa-199/anh-085.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 86,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121918.png",
+    "image": "mau-xa-199/anh-086.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-086",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "To change platforms, you must use the bridge or tunnel.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 0,
+      "explain": "Đối chiếu đoạn văn: TRAIN STATION: Do not cross the tracks. Use the bridge or the tunnel to change platforms. Đáp án: TRUE.",
+      "passage": "TRAIN STATION: Do not cross the tracks. Use the bridge or the tunnel to change platforms.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-086",
+      "sourceIndex": 86,
+      "sourceImage": "mau-xa-199/anh-086.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 87,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121928.png",
+    "image": "mau-xa-199/anh-087.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-087",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Students",
+        "have to",
+        "do",
+        "experiments",
+        "in Science lessons."
+      ],
+      "answer": "Students have to do experiments in Science lessons.",
+      "explain": "Câu đúng: Students have to do experiments in Science lessons. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-087",
+      "sourceIndex": 87,
+      "sourceImage": "mau-xa-199/anh-087.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 88,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 121949.png",
+    "image": "mau-xa-199/anh-088.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-088",
+    "question": {
+      "type": "fill",
+      "prompt": "The person is very kind. You met him yesterday. → The person ____ met yesterday is very kind.",
+      "answer": "whom you",
+      "explain": "Whom là tân ngữ trong mệnh đề quan hệ. Có thể dùng who/that trong ngữ cảnh không trang trọng.",
+      "acceptedAnswers": [
+        "who you",
+        "that you"
+      ],
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-088",
+      "sourceIndex": 88,
+      "sourceImage": "mau-xa-199/anh-088.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 89,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122011.png",
+    "image": "mau-xa-199/anh-089.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-089",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "It's",
+        "amazing",
+        "to watch",
+        "the sunrise",
+        "with you."
+      ],
+      "answer": "It's amazing to watch the sunrise with you.",
+      "explain": "Câu đúng: It's amazing to watch the sunrise with you. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-089",
+      "sourceIndex": 89,
+      "sourceImage": "mau-xa-199/anh-089.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 90,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122025.png",
+    "image": "mau-xa-199/anh-090.png",
+    "status": "reconstructed_audio",
+    "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+    "bankId": "TAT-XA6-GOC-090",
+    "question": {
+      "type": "listen",
+      "prompt": "Go str____ to the roundabout.",
+      "answer": "aight",
+      "explain": "Lời nghe: Go straight to the roundabout. Điền “aight”.",
+      "speech": "Go straight to the roundabout.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-090",
+      "sourceIndex": 90,
+      "sourceImage": "mau-xa-199/anh-090.png",
+      "sourceStatus": "reconstructed_audio",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+    }
+  },
+  {
+    "imageIndex": 91,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122037.png",
+    "image": "mau-xa-199/anh-091.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-091",
+    "question": {
+      "type": "fill",
+      "prompt": "She enjoys watching cooking sh____s to know more about cuisine.",
+      "answer": "ow",
+      "explain": "Cooking shows: chương trình nấu ăn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-091",
+      "sourceIndex": 91,
+      "sourceImage": "mau-xa-199/anh-091.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 92,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122055.png",
+    "image": "mau-xa-199/anh-092.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-092",
+    "question": {
+      "type": "fill",
+      "prompt": "The car is red. Its owner is my friend. → The car ____ is my friend is red.",
+      "answer": "whose owner",
+      "explain": "Whose chỉ sở hữu.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-092",
+      "sourceIndex": 92,
+      "sourceImage": "mau-xa-199/anh-092.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 93,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122107.png",
+    "image": "mau-xa-199/anh-093.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-093",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the part that needs correction in the following sentence.",
+      "options": [
+        "lucky",
+        "in",
+        "receives",
+        "envelopes"
+      ],
+      "answer": 2,
+      "explain": "Children số nhiều dùng receive.",
+      "markedSentence": "The children receives lucky money in the red envelopes.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-093",
+      "sourceIndex": 93,
+      "sourceImage": "mau-xa-199/anh-093.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 94,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122115.png",
+    "image": "mau-xa-199/anh-094.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-094",
+    "question": {
+      "type": "choice",
+      "prompt": "You shouldn't drink too cold water to avoid ____.",
+      "options": [
+        "backache",
+        "headache",
+        "sore throat",
+        "eyesore"
+      ],
+      "answer": 2,
+      "explain": "Sore throat: đau họng (theo ngữ cảnh bài).",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-094",
+      "sourceIndex": 94,
+      "sourceImage": "mau-xa-199/anh-094.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 95,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122123.png",
+    "image": "mau-xa-199/anh-095.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-095",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Can I",
+        "borrow a pen,",
+        "Hoa? I forgot",
+        "my pencil",
+        "case at home."
+      ],
+      "answer": "Can I borrow a pen, Hoa? I forgot my pencil case at home.",
+      "explain": "Câu đúng: Can I borrow a pen, Hoa? I forgot my pencil case at home. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-095",
+      "sourceIndex": 95,
+      "sourceImage": "mau-xa-199/anh-095.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 96,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122131.png",
+    "image": "mau-xa-199/anh-096.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-096",
+    "question": {
+      "type": "choice",
+      "prompt": "Look ____ that strange man! He is looking ____ Lan but she isn't here.",
+      "options": [
+        "for - at",
+        "at - after",
+        "at - on",
+        "at - for"
+      ],
+      "answer": 3,
+      "explain": "Look at: nhìn; look for: tìm.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-096",
+      "sourceIndex": 96,
+      "sourceImage": "mau-xa-199/anh-096.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 97,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122139.png",
+    "image": "mau-xa-199/anh-097.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-097",
+    "question": {
+      "type": "choice",
+      "prompt": "Look at ____ cat over there. It's eating something.",
+      "options": [
+        "some",
+        "a",
+        "the",
+        "an"
+      ],
+      "answer": 2,
+      "explain": "The chỉ con mèo xác định.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-097",
+      "sourceIndex": 97,
+      "sourceImage": "mau-xa-199/anh-097.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 98,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122147.png",
+    "image": "mau-xa-199/anh-098.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-098",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "How",
+        "about",
+        "cooking",
+        "some",
+        "traditional",
+        "food?"
+      ],
+      "answer": "How about cooking some traditional food?",
+      "explain": "Câu đúng: How about cooking some traditional food? Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-098",
+      "sourceIndex": 98,
+      "sourceImage": "mau-xa-199/anh-098.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 99,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122156.png",
+    "image": "mau-xa-199/anh-099.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-099",
+    "question": {
+      "type": "choice",
+      "prompt": "Students bring flowers and cards to their teachers. They say thank you for the teachers' hard work. This day is ____.",
+      "options": [
+        "Vietnamese Teachers' Day.",
+        "Tet.",
+        "International Women's Day.",
+        "Hung King's Day."
+      ],
+      "answer": 0,
+      "explain": "Ngày Nhà giáo Việt Nam.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-099",
+      "sourceIndex": 99,
+      "sourceImage": "mau-xa-199/anh-099.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 100,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122203.png",
+    "image": "mau-xa-199/anh-100.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-100",
+    "question": {
+      "type": "choice",
+      "prompt": "I ____ a lot of presents from my family and friends on my birthday last weekend.",
+      "options": [
+        "received",
+        "receive",
+        "am receiving",
+        "will receive"
+      ],
+      "answer": 0,
+      "explain": "Last weekend dùng quá khứ đơn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-100",
+      "sourceIndex": 100,
+      "sourceImage": "mau-xa-199/anh-100.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 101,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122211.png",
+    "image": "mau-xa-199/anh-101.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-101",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Mr. Nguyen",
+        "has a",
+        "bike but he",
+        "never cycles",
+        "to work."
+      ],
+      "answer": "Mr. Nguyen has a bike but he never cycles to work.",
+      "explain": "Câu đúng: Mr. Nguyen has a bike but he never cycles to work. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-101",
+      "sourceIndex": 101,
+      "sourceImage": "mau-xa-199/anh-101.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 102,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 122223.png",
+    "image": "mau-xa-199/anh-102.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-102",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Her sister",
+        "learns",
+        "to dance",
+        "in the club",
+        "on weekends."
+      ],
+      "answer": "Her sister learns to dance in the club on weekends.",
+      "explain": "Câu đúng: Her sister learns to dance in the club on weekends. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-102",
+      "sourceIndex": 102,
+      "sourceImage": "mau-xa-199/anh-102.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 103,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132740.png",
+    "image": "mau-xa-199/anh-103.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-103",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the part that needs correction in the following sentence.",
+      "options": [
+        "should",
+        "to",
+        "corner",
+        "tea"
+      ],
+      "answer": 1,
+      "explain": "In the corner: ở góc phòng.",
+      "markedSentence": "We should put the tea table to the corner of the living room.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-103",
+      "sourceIndex": 103,
+      "sourceImage": "mau-xa-199/anh-103.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 104,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132749.png",
+    "image": "mau-xa-199/anh-104.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-104",
+    "question": {
+      "type": "reading",
+      "prompt": "Choose the INCORRECT answer.",
+      "options": [
+        "David doesn't like wearing new shoes.",
+        "David wrote this email.",
+        "Jack gave David a new pair of shoes.",
+        "It was a New Year gift."
+      ],
+      "answer": 0,
+      "explain": "Đối chiếu đoạn văn: Hi Jack, Thank you very much for the New Year present. I really want to have a new pair of shoes, so it is amazing. Wish you and your family good luck and health in a new year. Speak soon! David Đáp án: David doesn't like wearing new shoes..",
+      "passage": "Hi Jack, Thank you very much for the New Year present. I really want to have a new pair of shoes, so it is amazing. Wish you and your family good luck and health in a new year. Speak soon! David",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-104",
+      "sourceIndex": 104,
+      "sourceImage": "mau-xa-199/anh-104.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 105,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132800.png",
+    "image": "mau-xa-199/anh-105.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-105",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the part that needs correction in the following sentence.",
+      "options": [
+        "plays",
+        "takes",
+        "with",
+        "badminton"
+      ],
+      "answer": 3,
+      "explain": "Ball không dùng để chơi badminton.",
+      "markedSentence": "He takes the ball and plays badminton with his friend.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-105",
+      "sourceIndex": 105,
+      "sourceImage": "mau-xa-199/anh-105.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 106,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132808.png",
+    "image": "mau-xa-199/anh-106.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về món ăn tối.",
+    "bankId": "TAT-XA6-GOC-106",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "She wants to have ____ for dinner.",
+      "options": [
+        "pizza",
+        "beef",
+        "chicken",
+        "noodles"
+      ],
+      "answer": 3,
+      "explain": "Lời nghe: She would like noodles for dinner. Đáp án: noodles.",
+      "speech": "She would like noodles for dinner.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-106",
+      "sourceIndex": 106,
+      "sourceImage": "mau-xa-199/anh-106.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về món ăn tối."
+    }
+  },
+  {
+    "imageIndex": 107,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132821.png",
+    "image": "mau-xa-199/anh-107.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-107",
+    "question": {
+      "type": "choice",
+      "prompt": "We / rarely / eat out / the weekend.",
+      "options": [
+        "We rarely eat out at the weekend.",
+        "We rarely ate out in the weekend.",
+        "We rarely eating out in the weekend.",
+        "We rarely eats out at the weekend."
+      ],
+      "answer": 0,
+      "explain": "Rarely đứng trước động từ; at the weekend.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-107",
+      "sourceIndex": 107,
+      "sourceImage": "mau-xa-199/anh-107.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 108,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132831.png",
+    "image": "mau-xa-199/anh-108.png",
+    "status": "adapted",
+    "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+    "bankId": "TAT-XA6-GOC-108",
+    "question": {
+      "type": "choice",
+      "prompt": "There is a little ____ left in the sugar bowl.",
+      "options": [
+        "hamburger",
+        "biscuit",
+        "apple",
+        "sugar"
+      ],
+      "answer": 3,
+      "explain": "Sugar không đếm được.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-108",
+      "sourceIndex": 108,
+      "sourceImage": "mau-xa-199/anh-108.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+    }
+  },
+  {
+    "imageIndex": 109,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132853.png",
+    "image": "mau-xa-199/anh-109.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-109",
+    "question": {
+      "type": "picture",
+      "prompt": "Look at the picture and choose the best answer.",
+      "options": [
+        "Wrestling",
+        "Weightlifting",
+        "Aerobics",
+        "Gymnastics"
+      ],
+      "answer": 1,
+      "explain": "Weightlifting: cử tạ.",
+      "sourceIllustration": "mau-xa-199/hinh-109.webp",
+      "emoji": "",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-109",
+      "sourceIndex": 109,
+      "sourceImage": "mau-xa-199/anh-109.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 110,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132906.png",
+    "image": "mau-xa-199/anh-110.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-110",
+    "question": {
+      "type": "reading",
+      "prompt": "What is the shape of 'Banh Chung'?",
+      "options": [
+        "round",
+        "triangle",
+        "square",
+        "long"
+      ],
+      "answer": 2,
+      "explain": "Đối chiếu đoạn văn: In Viet Nam, people always make 'Banh Chung' for Tet. The cake is square and green. It has rice, meat, and beans. Families eat it together. Đáp án: square.",
+      "passage": "In Viet Nam, people always make 'Banh Chung' for Tet. The cake is square and green. It has rice, meat, and beans. Families eat it together.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-110",
+      "sourceIndex": 110,
+      "sourceImage": "mau-xa-199/anh-110.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 111,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132916.png",
+    "image": "mau-xa-199/anh-111.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-111",
+    "question": {
+      "type": "choice",
+      "prompt": "Make the question for the underlined word(s): Kimmerly is from [New Zealand].",
+      "options": [
+        "Whose country is Kimmerly?",
+        "Where is Kimmerly from?",
+        "Where is she comes from?",
+        "Which nation does Kimmerly is?"
+      ],
+      "answer": 1,
+      "explain": "Where ... from hỏi xuất xứ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-111",
+      "sourceIndex": 111,
+      "sourceImage": "mau-xa-199/anh-111.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 112,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132926.png",
+    "image": "mau-xa-199/anh-112.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-112",
+    "question": {
+      "type": "choice",
+      "prompt": "There is a little ____ left. I need to buy more.",
+      "options": [
+        "snack",
+        "hamburger",
+        "biscuit",
+        "cheese"
+      ],
+      "answer": 3,
+      "explain": "A little + danh từ không đếm được: cheese.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-112",
+      "sourceIndex": 112,
+      "sourceImage": "mau-xa-199/anh-112.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 113,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132935.png",
+    "image": "mau-xa-199/anh-113.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-113",
+    "question": {
+      "type": "picture",
+      "prompt": "Look at the picture and choose the best answer.",
+      "options": [
+        "Finger",
+        "Elbow",
+        "Toe",
+        "Armpit"
+      ],
+      "answer": 1,
+      "explain": "Elbow: khuỷu tay.",
+      "sourceIllustration": "mau-xa-199/hinh-113.webp",
+      "emoji": "",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-113",
+      "sourceIndex": 113,
+      "sourceImage": "mau-xa-199/anh-113.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 114,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132943.png",
+    "image": "mau-xa-199/anh-114.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về việc xem TV.",
+    "bankId": "TAT-XA6-GOC-114",
+    "question": {
+      "type": "listen_tf",
+      "prompt": "Watching too much TV is not good.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 0,
+      "explain": "Lời nghe: Watching too much television is not good for your eyes. Đáp án: TRUE.",
+      "speech": "Watching too much television is not good for your eyes.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-114",
+      "sourceIndex": 114,
+      "sourceImage": "mau-xa-199/anh-114.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về việc xem TV."
+    }
+  },
+  {
+    "imageIndex": 115,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 132953.png",
+    "image": "mau-xa-199/anh-115.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-115",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "People go shopping before Tet.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 0,
+      "explain": "Đối chiếu đoạn văn: Before Tet, people go shopping. They buy fruit, flowers, and food. The markets are always crowded. Đáp án: TRUE.",
+      "passage": "Before Tet, people go shopping. They buy fruit, flowers, and food. The markets are always crowded.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-115",
+      "sourceIndex": 115,
+      "sourceImage": "mau-xa-199/anh-115.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 116,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133001.png",
+    "image": "mau-xa-199/anh-116.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-116",
+    "question": {
+      "type": "choice",
+      "prompt": "Which is NOT a nationality?",
+      "options": [
+        "German",
+        "Italian",
+        "France",
+        "Spanish"
+      ],
+      "answer": 2,
+      "explain": "France là tên nước, French là quốc tịch.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-116",
+      "sourceIndex": 116,
+      "sourceImage": "mau-xa-199/anh-116.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 117,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133010.png",
+    "image": "mau-xa-199/anh-117.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-117",
+    "question": {
+      "type": "reading",
+      "prompt": "What does the writer like watching?",
+      "options": [
+        "sports",
+        "cartoon",
+        "news",
+        "documentary"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: I like watching cartoons on TV. The characters are funny. The stories are simple. They make me laugh. Đáp án: cartoon.",
+      "passage": "I like watching cartoons on TV. The characters are funny. The stories are simple. They make me laugh.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-117",
+      "sourceIndex": 117,
+      "sourceImage": "mau-xa-199/anh-117.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 118,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133017.png",
+    "image": "mau-xa-199/anh-118.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-118",
+    "question": {
+      "type": "choice",
+      "prompt": "The children are ____ because they are going to the zoo.",
+      "options": [
+        "difficult",
+        "excited",
+        "friendly",
+        "intelligent"
+      ],
+      "answer": 1,
+      "explain": "Excited: háo hức.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-118",
+      "sourceIndex": 118,
+      "sourceImage": "mau-xa-199/anh-118.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 119,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133030.png",
+    "image": "mau-xa-199/anh-119.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-119",
+    "question": {
+      "type": "choice",
+      "prompt": "You should eat more fruit and vegetables to be ____.",
+      "options": [
+        "high",
+        "careful",
+        "healthy",
+        "creative"
+      ],
+      "answer": 2,
+      "explain": "Healthy: khỏe mạnh.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-119",
+      "sourceIndex": 119,
+      "sourceImage": "mau-xa-199/anh-119.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 120,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133044.png",
+    "image": "mau-xa-199/anh-120.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-120",
+    "question": {
+      "type": "fill",
+      "prompt": "There are four main compass directions: north, east, ____, and west.",
+      "answer": "south",
+      "explain": "South: hướng nam.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-120",
+      "sourceIndex": 120,
+      "sourceImage": "mau-xa-199/anh-120.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 121,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133059.png",
+    "image": "mau-xa-199/anh-121.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-121",
+    "question": {
+      "type": "fill",
+      "prompt": "____'t touch the stove. It's hot.",
+      "answer": "Don",
+      "explain": "Don't + động từ nguyên mẫu.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-121",
+      "sourceIndex": 121,
+      "sourceImage": "mau-xa-199/anh-121.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 122,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133111.png",
+    "image": "mau-xa-199/anh-122.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-122",
+    "question": {
+      "type": "fill",
+      "prompt": "People, plants, and animals use water to live and to g____.",
+      "answer": "row",
+      "explain": "Grow: phát triển.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-122",
+      "sourceIndex": 122,
+      "sourceImage": "mau-xa-199/anh-122.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 123,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133124.png",
+    "image": "mau-xa-199/anh-123.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-123",
+    "question": {
+      "type": "choice",
+      "prompt": "Binh's father drives the school bus. He is a ____.",
+      "options": [
+        "bus driver",
+        "driver buses",
+        "bus driving",
+        "drives bus"
+      ],
+      "answer": 0,
+      "explain": "Bus driver: tài xế xe buýt.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-123",
+      "sourceIndex": 123,
+      "sourceImage": "mau-xa-199/anh-123.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 124,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133133.png",
+    "image": "mau-xa-199/anh-124.png",
+    "status": "adapted",
+    "reason": "Giữ bài về so sánh hơn nhưng thay ví dụ để tránh khái quát giới tính.",
+    "bankId": "TAT-XA6-GOC-124",
+    "question": {
+      "type": "sentence_choice",
+      "prompt": "Choose the CORRECT sentence.",
+      "options": [
+        "This box is heavier than that one.",
+        "This box is more heavy than that one.",
+        "This box is heavy than that one.",
+        "This box is more heavier than that one."
+      ],
+      "answer": 0,
+      "explain": "Heavy → heavier; không thêm more.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-124",
+      "sourceIndex": 124,
+      "sourceImage": "mau-xa-199/anh-124.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Giữ bài về so sánh hơn nhưng thay ví dụ để tránh khái quát giới tính."
+    }
+  },
+  {
+    "imageIndex": 125,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133141.png",
+    "image": "mau-xa-199/anh-125.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-125",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The computer",
+        "is",
+        "between",
+        "the small shelf",
+        "and the lamp."
+      ],
+      "answer": "The computer is between the small shelf and the lamp.",
+      "explain": "Câu đúng: The computer is between the small shelf and the lamp. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-125",
+      "sourceIndex": 125,
+      "sourceImage": "mau-xa-199/anh-125.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 126,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133210.png",
+    "image": "mau-xa-199/anh-126.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-126",
+    "question": {
+      "type": "fill",
+      "prompt": "Give the correct form of the word in brackets: Ba Be National Park is famous for its natural b____. (BEAUTIFUL)",
+      "answer": "eauty",
+      "explain": "Beauty là danh từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-126",
+      "sourceIndex": 126,
+      "sourceImage": "mau-xa-199/anh-126.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 127,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133218.png",
+    "image": "mau-xa-199/anh-127.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-127",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Drugstore",
+        "is a place",
+        "where we",
+        "can buy",
+        "medicines."
+      ],
+      "answer": "Drugstore is a place where we can buy medicines.",
+      "explain": "Câu đúng: Drugstore is a place where we can buy medicines. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-127",
+      "sourceIndex": 127,
+      "sourceImage": "mau-xa-199/anh-127.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 128,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133225.png",
+    "image": "mau-xa-199/anh-128.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-128",
+    "question": {
+      "type": "fill",
+      "prompt": "Is Professor Cook teaching that course this sem____?",
+      "answer": "ester",
+      "explain": "Semester: học kỳ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-128",
+      "sourceIndex": 128,
+      "sourceImage": "mau-xa-199/anh-128.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 129,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133232.png",
+    "image": "mau-xa-199/anh-129.png",
+    "status": "adapted",
+    "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+    "bankId": "TAT-XA6-GOC-129",
+    "question": {
+      "type": "choice",
+      "prompt": "Children ____ go out without asking for their parents' permission.",
+      "options": [
+        "should",
+        "should not",
+        "are",
+        "does"
+      ],
+      "answer": 1,
+      "explain": "Should not dùng để khuyên không nên.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-129",
+      "sourceIndex": 129,
+      "sourceImage": "mau-xa-199/anh-129.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+    }
+  },
+  {
+    "imageIndex": 130,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133241.png",
+    "image": "mau-xa-199/anh-130.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-130",
+    "question": {
+      "type": "choice",
+      "prompt": "They ____ bottles and cans in the park after the concert.",
+      "options": [
+        "litter",
+        "catch",
+        "keep",
+        "lose"
+      ],
+      "answer": 0,
+      "explain": "Litter: vứt rác bừa bãi.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-130",
+      "sourceIndex": 130,
+      "sourceImage": "mau-xa-199/anh-130.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 131,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133251.png",
+    "image": "mau-xa-199/anh-131.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-131",
+    "question": {
+      "type": "choice",
+      "prompt": "She doesn't have any confidence ____ herself.",
+      "options": [
+        "from",
+        "by",
+        "to",
+        "in"
+      ],
+      "answer": 3,
+      "explain": "Confidence in: sự tự tin vào.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-131",
+      "sourceIndex": 131,
+      "sourceImage": "mau-xa-199/anh-131.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 132,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133304.png",
+    "image": "mau-xa-199/anh-132.png",
+    "status": "reconstructed_audio",
+    "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+    "bankId": "TAT-XA6-GOC-132",
+    "question": {
+      "type": "listen",
+      "prompt": "The girl doesn't like fireworks because she thinks they're d____.",
+      "answer": "angerous",
+      "explain": "Lời nghe: The girl doesn't like fireworks because she thinks they're dangerous. Điền “angerous”.",
+      "speech": "The girl doesn't like fireworks because she thinks they're dangerous.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-132",
+      "sourceIndex": 132,
+      "sourceImage": "mau-xa-199/anh-132.png",
+      "sourceStatus": "reconstructed_audio",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+    }
+  },
+  {
+    "imageIndex": 133,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133315.png",
+    "image": "mau-xa-199/anh-133.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-133",
+    "question": {
+      "type": "fill",
+      "prompt": "The friendly tour ____ tells us many things about the city.",
+      "answer": "guide",
+      "explain": "Tour guide: hướng dẫn viên.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-133",
+      "sourceIndex": 133,
+      "sourceImage": "mau-xa-199/anh-133.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 134,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133336.png",
+    "image": "mau-xa-199/anh-134.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe tên cô gái.",
+    "bankId": "TAT-XA6-GOC-134",
+    "question": {
+      "type": "listen",
+      "prompt": "____ is the girl's name.",
+      "answer": "Lucy",
+      "explain": "Lời nghe: The girl is called Lucy. Điền “Lucy”.",
+      "speech": "The girl is called Lucy.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-134",
+      "sourceIndex": 134,
+      "sourceImage": "mau-xa-199/anh-134.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe tên cô gái."
+    }
+  },
+  {
+    "imageIndex": 135,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133347.png",
+    "image": "mau-xa-199/anh-135.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-135",
+    "question": {
+      "type": "reading",
+      "prompt": "Choose the INCORRECT answer.",
+      "options": [
+        "This ticket is for trains to Birmingham.",
+        "This is an adult's ticket.",
+        "This is a single ticket.",
+        "This ticket costs £25.50."
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: UK TRAINS. Class STD. Ticket type SINGLE. Passenger type CHILD. Date valid 20 MAY 2024. From BRISTOL. To BIRMINGHAM. Price £25.50. Đáp án: This is an adult's ticket..",
+      "passage": "UK TRAINS. Class STD. Ticket type SINGLE. Passenger type CHILD. Date valid 20 MAY 2024. From BRISTOL. To BIRMINGHAM. Price £25.50.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-135",
+      "sourceIndex": 135,
+      "sourceImage": "mau-xa-199/anh-135.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 136,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133358.png",
+    "image": "mau-xa-199/anh-136.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-136",
+    "question": {
+      "type": "fill",
+      "prompt": "My father goes to the b____ and withdraws some money.",
+      "answer": "ank",
+      "explain": "Bank: ngân hàng.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-136",
+      "sourceIndex": 136,
+      "sourceImage": "mau-xa-199/anh-136.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 137,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133406.png",
+    "image": "mau-xa-199/anh-137.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-137",
+    "question": {
+      "type": "choice",
+      "prompt": "First, go straight. Then, take the third ____ on the right.",
+      "options": [
+        "cross",
+        "turned",
+        "handing",
+        "turning"
+      ],
+      "answer": 3,
+      "explain": "Turning: chỗ rẽ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-137",
+      "sourceIndex": 137,
+      "sourceImage": "mau-xa-199/anh-137.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 138,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133428.png",
+    "image": "mau-xa-199/anh-138.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-138",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Who likes",
+        "studying",
+        "the history",
+        "of the world",
+        "in your class?"
+      ],
+      "answer": "Who likes studying the history of the world in your class?",
+      "explain": "Câu đúng: Who likes studying the history of the world in your class? Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-138",
+      "sourceIndex": 138,
+      "sourceImage": "mau-xa-199/anh-138.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 139,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133436.png",
+    "image": "mau-xa-199/anh-139.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-139",
+    "question": {
+      "type": "fill",
+      "prompt": "Our summer vacation starts in June and l____ for almost three months.",
+      "answer": "asts",
+      "explain": "Lasts: kéo dài.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-139",
+      "sourceIndex": 139,
+      "sourceImage": "mau-xa-199/anh-139.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 140,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133444.png",
+    "image": "mau-xa-199/anh-140.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-140",
+    "question": {
+      "type": "reading",
+      "prompt": "What can the writer learn from science programs?",
+      "options": [
+        "chemicals",
+        "numbers",
+        "plants",
+        "animals"
+      ],
+      "answer": 3,
+      "explain": "Đối chiếu đoạn văn: I sometimes watch science programs. They teach about animals, space, and the world. I can learn many new things. Đáp án: animals.",
+      "passage": "I sometimes watch science programs. They teach about animals, space, and the world. I can learn many new things.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-140",
+      "sourceIndex": 140,
+      "sourceImage": "mau-xa-199/anh-140.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 141,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133453.png",
+    "image": "mau-xa-199/anh-141.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-141",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Is",
+        "the Rooster",
+        "the symbol",
+        "of",
+        "France?"
+      ],
+      "answer": "Is the Rooster the symbol of France?",
+      "explain": "Câu đúng: Is the Rooster the symbol of France? Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-141",
+      "sourceIndex": 141,
+      "sourceImage": "mau-xa-199/anh-141.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 142,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133500.png",
+    "image": "mau-xa-199/anh-142.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-142",
+    "question": {
+      "type": "choice",
+      "prompt": "I only have ____ soup. Please give me more.",
+      "options": [
+        "any",
+        "a few",
+        "much",
+        "a little"
+      ],
+      "answer": 3,
+      "explain": "A little + danh từ không đếm được.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-142",
+      "sourceIndex": 142,
+      "sourceImage": "mau-xa-199/anh-142.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 143,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133517.png",
+    "image": "mau-xa-199/anh-143.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-143",
+    "question": {
+      "type": "fill",
+      "prompt": "It has many letters and words. You use it to look up new words. It's called a di____.",
+      "answer": "ctionary",
+      "explain": "Dictionary: từ điển.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-143",
+      "sourceIndex": 143,
+      "sourceImage": "mau-xa-199/anh-143.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 144,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133535.png",
+    "image": "mau-xa-199/anh-144.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-144",
+    "question": {
+      "type": "choice",
+      "prompt": "The boy looks a little thin, ____ he is strong.",
+      "options": [
+        "for",
+        "or",
+        "and",
+        "but"
+      ],
+      "answer": 3,
+      "explain": "But thể hiện tương phản.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-144",
+      "sourceIndex": 144,
+      "sourceImage": "mau-xa-199/anh-144.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 145,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133544.png",
+    "image": "mau-xa-199/anh-145.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về động vật nơi làm việc.",
+    "bankId": "TAT-XA6-GOC-145",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "What animals does she work with every day?",
+      "options": [
+        "cats",
+        "dogs",
+        "dolphins",
+        "rabbits"
+      ],
+      "answer": 2,
+      "explain": "Lời nghe: She works at an aquarium with dolphins every day. Đáp án: dolphins.",
+      "speech": "She works at an aquarium with dolphins every day.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-145",
+      "sourceIndex": 145,
+      "sourceImage": "mau-xa-199/anh-145.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về động vật nơi làm việc."
+    }
+  },
+  {
+    "imageIndex": 146,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133558.png",
+    "image": "mau-xa-199/anh-146.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-146",
+    "question": {
+      "type": "find_error",
+      "prompt": "Choose the part that needs correction in the following sentence.",
+      "options": [
+        "have",
+        "new",
+        "gate",
+        "isn't"
+      ],
+      "answer": 3,
+      "explain": "Sửa isn't thành doesn't.",
+      "markedSentence": "My new school isn't have a big gate.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-146",
+      "sourceIndex": 146,
+      "sourceImage": "mau-xa-199/anh-146.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 147,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133615.png",
+    "image": "mau-xa-199/anh-147.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-147",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "It's",
+        "important",
+        "to follow",
+        "these",
+        "instructions."
+      ],
+      "answer": "It's important to follow these instructions.",
+      "explain": "Câu đúng: It's important to follow these instructions. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-147",
+      "sourceIndex": 147,
+      "sourceImage": "mau-xa-199/anh-147.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 148,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133622.png",
+    "image": "mau-xa-199/anh-148.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-148",
+    "question": {
+      "type": "choice",
+      "prompt": "My mother buys me ____ clothes for the festival.",
+      "options": [
+        "a",
+        "any",
+        "some",
+        "an"
+      ],
+      "answer": 2,
+      "explain": "Some + danh từ số nhiều trong câu khẳng định.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-148",
+      "sourceIndex": 148,
+      "sourceImage": "mau-xa-199/anh-148.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 149,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133631.png",
+    "image": "mau-xa-199/anh-149.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-149",
+    "question": {
+      "type": "choice",
+      "prompt": "Mary and ____ would like to join the English Speaking Club.",
+      "options": [
+        "mine",
+        "me",
+        "my",
+        "I"
+      ],
+      "answer": 3,
+      "explain": "I là đại từ chủ ngữ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-149",
+      "sourceIndex": 149,
+      "sourceImage": "mau-xa-199/anh-149.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 150,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133643.png",
+    "image": "mau-xa-199/anh-150.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-150",
+    "question": {
+      "type": "fill",
+      "prompt": "Don't f____ a kite next to electricity wires.",
+      "answer": "ly",
+      "explain": "Fly a kite: thả diều.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-150",
+      "sourceIndex": 150,
+      "sourceImage": "mau-xa-199/anh-150.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 151,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133652.png",
+    "image": "mau-xa-199/anh-151.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-151",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "She is",
+        "a little bit",
+        "shy. She",
+        "doesn't",
+        "talk a lot."
+      ],
+      "answer": "She is a little bit shy. She doesn't talk a lot.",
+      "explain": "Câu đúng: She is a little bit shy. She doesn't talk a lot. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-151",
+      "sourceIndex": 151,
+      "sourceImage": "mau-xa-199/anh-151.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 152,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133702.png",
+    "image": "mau-xa-199/anh-152.png",
+    "status": "adapted",
+    "reason": "Câu địa danh theo ảnh dùng tên tỉnh cũ; giữ ảnh và biên soạn câu kiến thức không phụ thuộc thay đổi hành chính.",
+    "bankId": "TAT-XA6-GOC-152",
+    "question": {
+      "type": "choice",
+      "prompt": "Son Doong is a famous ____.",
+      "options": [
+        "cave",
+        "river",
+        "beach",
+        "lake"
+      ],
+      "answer": 0,
+      "explain": "Son Doong là hang động.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-152",
+      "sourceIndex": 152,
+      "sourceImage": "mau-xa-199/anh-152.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Câu địa danh theo ảnh dùng tên tỉnh cũ; giữ ảnh và biên soạn câu kiến thức không phụ thuộc thay đổi hành chính."
+    }
+  },
+  {
+    "imageIndex": 153,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133712.png",
+    "image": "mau-xa-199/anh-153.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về đồ uống của ông.",
+    "bankId": "TAT-XA6-GOC-153",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "What did her grandfather drink?",
+      "options": [
+        "Banana milkshake",
+        "Orange juice",
+        "Coffee",
+        "Milk"
+      ],
+      "answer": 3,
+      "explain": "Lời nghe: Her grandfather drank a glass of milk. Đáp án: Milk.",
+      "speech": "Her grandfather drank a glass of milk.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-153",
+      "sourceIndex": 153,
+      "sourceImage": "mau-xa-199/anh-153.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về đồ uống của ông."
+    }
+  },
+  {
+    "imageIndex": 154,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133828.png",
+    "image": "mau-xa-199/anh-154.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-154",
+    "question": {
+      "type": "picture",
+      "prompt": "Choose the correct answer.",
+      "options": [
+        "He goes to Singapore with his friends.",
+        "She visits Malaysia with her family.",
+        "We have a great time in Thailand.",
+        "They have a trip to China."
+      ],
+      "answer": 0,
+      "explain": "Hình biểu tượng Merlion tại Singapore.",
+      "sourceIllustration": "mau-xa-199/hinh-154.webp",
+      "emoji": "",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-154",
+      "sourceIndex": 154,
+      "sourceImage": "mau-xa-199/anh-154.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 155,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133836.png",
+    "image": "mau-xa-199/anh-155.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-155",
+    "question": {
+      "type": "choice",
+      "prompt": "I stay ____ bed until 9 o'clock on Sunday mornings.",
+      "options": [
+        "on",
+        "at",
+        "by",
+        "in"
+      ],
+      "answer": 3,
+      "explain": "Stay in bed: nằm trên giường.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-155",
+      "sourceIndex": 155,
+      "sourceImage": "mau-xa-199/anh-155.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 156,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133911.png",
+    "image": "mau-xa-199/anh-156.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-156",
+    "question": {
+      "type": "fill",
+      "prompt": "Nick is very s____. He likes all the sports and is really good at them.",
+      "answer": "porty",
+      "explain": "Sporty: thích thể thao.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-156",
+      "sourceIndex": 156,
+      "sourceImage": "mau-xa-199/anh-156.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 157,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133941.png",
+    "image": "mau-xa-199/anh-157.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-157",
+    "question": {
+      "type": "fill",
+      "prompt": "Yellowstone Nati____ Park is famous for its hot springs and its grizzly bears.",
+      "answer": "onal",
+      "explain": "National Park: vườn quốc gia.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-157",
+      "sourceIndex": 157,
+      "sourceImage": "mau-xa-199/anh-157.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 158,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133950.png",
+    "image": "mau-xa-199/anh-158.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-158",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The best",
+        "season",
+        "to visit",
+        "Korea",
+        "is autumn."
+      ],
+      "answer": "The best season to visit Korea is autumn.",
+      "explain": "Câu đúng: The best season to visit Korea is autumn. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-158",
+      "sourceIndex": 158,
+      "sourceImage": "mau-xa-199/anh-158.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 159,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 133959.png",
+    "image": "mau-xa-199/anh-159.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-159",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Peter",
+        "has",
+        "curly",
+        "hair",
+        "and blue",
+        "eyes."
+      ],
+      "answer": "Peter has curly hair and blue eyes.",
+      "explain": "Câu đúng: Peter has curly hair and blue eyes. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-159",
+      "sourceIndex": 159,
+      "sourceImage": "mau-xa-199/anh-159.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 160,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134008.png",
+    "image": "mau-xa-199/anh-160.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về động vật ở trang trại.",
+    "bankId": "TAT-XA6-GOC-160",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "What animal did she see at the farm?",
+      "options": [
+        "Horses",
+        "Chickens",
+        "Ducks",
+        "Sheep"
+      ],
+      "answer": 3,
+      "explain": "Lời nghe: At the farm, she saw some sheep. Đáp án: Sheep.",
+      "speech": "At the farm, she saw some sheep.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-160",
+      "sourceIndex": 160,
+      "sourceImage": "mau-xa-199/anh-160.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về động vật ở trang trại."
+    }
+  },
+  {
+    "imageIndex": 161,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134017.png",
+    "image": "mau-xa-199/anh-161.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về bộ phận đau khi ngã xe.",
+    "bankId": "TAT-XA6-GOC-161",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "Pat's ____ hurt when she fell off her bike.",
+      "options": [
+        "legs",
+        "arm",
+        "head",
+        "feet"
+      ],
+      "answer": 1,
+      "explain": "Lời nghe: Pat fell off her bike and hurt her arm. Đáp án: arm.",
+      "speech": "Pat fell off her bike and hurt her arm.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-161",
+      "sourceIndex": 161,
+      "sourceImage": "mau-xa-199/anh-161.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về bộ phận đau khi ngã xe."
+    }
+  },
+  {
+    "imageIndex": 162,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134026.png",
+    "image": "mau-xa-199/anh-162.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-162",
+    "question": {
+      "type": "choice",
+      "prompt": "Emily comes from Britain, so she speaks ____.",
+      "options": [
+        "French",
+        "English",
+        "Japanese",
+        "British"
+      ],
+      "answer": 1,
+      "explain": "English là tên ngôn ngữ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-162",
+      "sourceIndex": 162,
+      "sourceImage": "mau-xa-199/anh-162.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 163,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134112.png",
+    "image": "mau-xa-199/anh-163.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-163",
+    "question": {
+      "type": "fill",
+      "prompt": "The opposite of KIND is M____.",
+      "answer": "ean",
+      "explain": "Mean: không tử tế.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-163",
+      "sourceIndex": 163,
+      "sourceImage": "mau-xa-199/anh-163.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 164,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134120.png",
+    "image": "mau-xa-199/anh-164.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-164",
+    "question": {
+      "type": "choice",
+      "prompt": "The weather ____ beautiful today. You should ____ camping.",
+      "options": [
+        "is - going",
+        "is - to go",
+        "are - go",
+        "is - go"
+      ],
+      "answer": 3,
+      "explain": "Weather số ít; should + go.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-164",
+      "sourceIndex": 164,
+      "sourceImage": "mau-xa-199/anh-164.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 165,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134129.png",
+    "image": "mau-xa-199/anh-165.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-165",
+    "question": {
+      "type": "reading",
+      "prompt": "What sport do boys play?",
+      "options": [
+        "badminton",
+        "basketball",
+        "volleyball",
+        "football"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: In the park, boys play basketball. They throw the ball into the hoop. They jump very high. Đáp án: basketball.",
+      "passage": "In the park, boys play basketball. They throw the ball into the hoop. They jump very high.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-165",
+      "sourceIndex": 165,
+      "sourceImage": "mau-xa-199/anh-165.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 166,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134141.png",
+    "image": "mau-xa-199/anh-166.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-166",
+    "question": {
+      "type": "choice",
+      "prompt": "I'm so thirsty. I want a ____ orange juice.",
+      "options": [
+        "glass of",
+        "can to",
+        "bottle by",
+        "pair of"
+      ],
+      "answer": 0,
+      "explain": "A glass of: một ly.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-166",
+      "sourceIndex": 166,
+      "sourceImage": "mau-xa-199/anh-166.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 167,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134153.png",
+    "image": "mau-xa-199/anh-167.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-167",
+    "question": {
+      "type": "fill",
+      "prompt": "Last weekend, they s____ a beautiful rainbow after the rain.",
+      "answer": "aw",
+      "explain": "See → saw trong quá khứ đơn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-167",
+      "sourceIndex": 167,
+      "sourceImage": "mau-xa-199/anh-167.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 168,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134202.png",
+    "image": "mau-xa-199/anh-168.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-168",
+    "question": {
+      "type": "fill",
+      "prompt": "The opposite of INDOOR is O____.",
+      "answer": "utdoor",
+      "explain": "Outdoor: ngoài trời.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-168",
+      "sourceIndex": 168,
+      "sourceImage": "mau-xa-199/anh-168.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 169,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134211.png",
+    "image": "mau-xa-199/anh-169.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về giờ tan trường.",
+    "bankId": "TAT-XA6-GOC-169",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "What time does she leave school?",
+      "options": [
+        "4:30 p.m.",
+        "5:00 a.m.",
+        "4:45 p.m.",
+        "5:15 p.m."
+      ],
+      "answer": 2,
+      "explain": "Lời nghe: She leaves school at four forty-five in the afternoon. Đáp án: 4:45 p.m..",
+      "speech": "She leaves school at four forty-five in the afternoon.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-169",
+      "sourceIndex": 169,
+      "sourceImage": "mau-xa-199/anh-169.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về giờ tan trường."
+    }
+  },
+  {
+    "imageIndex": 170,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134227.png",
+    "image": "mau-xa-199/anh-170.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-170",
+    "question": {
+      "type": "choice",
+      "prompt": "Vietnamese ____ is delicious and healthy.",
+      "options": [
+        "traffic",
+        "nature",
+        "people",
+        "cuisine"
+      ],
+      "answer": 3,
+      "explain": "Cuisine: ẩm thực.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-170",
+      "sourceIndex": 170,
+      "sourceImage": "mau-xa-199/anh-170.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 171,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134234.png",
+    "image": "mau-xa-199/anh-171.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-171",
+    "question": {
+      "type": "choice",
+      "prompt": "They ____ in line to wait for the bus one hour ago.",
+      "options": [
+        "stands",
+        "are standing",
+        "stood",
+        "standed"
+      ],
+      "answer": 2,
+      "explain": "Stand → stood; ago dùng quá khứ đơn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-171",
+      "sourceIndex": 171,
+      "sourceImage": "mau-xa-199/anh-171.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 172,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134244.png",
+    "image": "mau-xa-199/anh-172.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-172",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "Students can play anytime they want.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: SPORTS FIELD: No play is allowed when the ground is wet. Respect the timetable for different teams. Đáp án: FALSE.",
+      "passage": "SPORTS FIELD: No play is allowed when the ground is wet. Respect the timetable for different teams.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-172",
+      "sourceIndex": 172,
+      "sourceImage": "mau-xa-199/anh-172.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 173,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134253.png",
+    "image": "mau-xa-199/anh-173.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-173",
+    "question": {
+      "type": "fill",
+      "prompt": "The opposite of LIKE is Di____.",
+      "answer": "slike",
+      "explain": "Dislike: không thích.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-173",
+      "sourceIndex": 173,
+      "sourceImage": "mau-xa-199/anh-173.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 174,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134302.png",
+    "image": "mau-xa-199/anh-174.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-174",
+    "question": {
+      "type": "choice",
+      "prompt": "He usually ____ a car to work, but he ____ a bike now.",
+      "options": [
+        "is driving - rides",
+        "driving - ride",
+        "drives - rides",
+        "drives - is riding"
+      ],
+      "answer": 3,
+      "explain": "Usually: hiện tại đơn; now: hiện tại tiếp diễn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-174",
+      "sourceIndex": 174,
+      "sourceImage": "mau-xa-199/anh-174.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 175,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134311.png",
+    "image": "mau-xa-199/anh-175.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-175",
+    "question": {
+      "type": "fill",
+      "prompt": "Give the correct form of the word CARE in the following sentence: We must be ca____ when we cross the road.",
+      "answer": "reful",
+      "explain": "Careful là tính từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-175",
+      "sourceIndex": 175,
+      "sourceImage": "mau-xa-199/anh-175.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 176,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134320.png",
+    "image": "mau-xa-199/anh-176.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về việc đạp xe trên bãi biển.",
+    "bankId": "TAT-XA6-GOC-176",
+    "question": {
+      "type": "listen_tf",
+      "prompt": "Many people ride bicycles on the beach.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 1,
+      "explain": "Lời nghe: People walk along the beach. They do not ride bicycles there. Đáp án: FALSE.",
+      "speech": "People walk along the beach. They do not ride bicycles there.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-176",
+      "sourceIndex": 176,
+      "sourceImage": "mau-xa-199/anh-176.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về việc đạp xe trên bãi biển."
+    }
+  },
+  {
+    "imageIndex": 177,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134329.png",
+    "image": "mau-xa-199/anh-177.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-177",
+    "question": {
+      "type": "fill",
+      "prompt": "The word BAD has the same meaning with AWF____.",
+      "answer": "ul",
+      "explain": "Awful: rất tệ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-177",
+      "sourceIndex": 177,
+      "sourceImage": "mau-xa-199/anh-177.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 178,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134339.png",
+    "image": "mau-xa-199/anh-178.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-178",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "The dogs",
+        "are better than",
+        "the cats",
+        "because",
+        "they are",
+        "luckier."
+      ],
+      "answer": "The dogs are better than the cats because they are luckier.",
+      "explain": "Câu đúng: The dogs are better than the cats because they are luckier. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-178",
+      "sourceIndex": 178,
+      "sourceImage": "mau-xa-199/anh-178.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 179,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134349.png",
+    "image": "mau-xa-199/anh-179.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-179",
+    "question": {
+      "type": "choice",
+      "prompt": "We use a ____ to erase the pencil mark.",
+      "options": [
+        "compass",
+        "pencil case",
+        "crayon",
+        "rubber"
+      ],
+      "answer": 3,
+      "explain": "Rubber: cục tẩy.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-179",
+      "sourceIndex": 179,
+      "sourceImage": "mau-xa-199/anh-179.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 180,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134357.png",
+    "image": "mau-xa-199/anh-180.png",
+    "status": "adapted",
+    "reason": "Thiếu lời nghe về Jane.",
+    "bankId": "TAT-XA6-GOC-180",
+    "question": {
+      "type": "listen_choice",
+      "prompt": "What is NOT true about Jane?",
+      "options": [
+        "She is wearing a purple skirt.",
+        "She is having a picnic.",
+        "She is wearing a purple shirt.",
+        "She is reading."
+      ],
+      "answer": 2,
+      "explain": "Lời nghe: Jane is wearing a purple skirt and a white shirt. She is reading at a picnic. Đáp án: She is wearing a purple shirt..",
+      "speech": "Jane is wearing a purple skirt and a white shirt. She is reading at a picnic.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-180",
+      "sourceIndex": 180,
+      "sourceImage": "mau-xa-199/anh-180.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Thiếu lời nghe về Jane."
+    }
+  },
+  {
+    "imageIndex": 181,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134409.png",
+    "image": "mau-xa-199/anh-181.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-181",
+    "question": {
+      "type": "fill",
+      "prompt": "You should have a ____ at home.",
+      "answer": "dishwasher",
+      "explain": "Dishwasher: máy rửa bát.",
+      "sourceIllustration": "mau-xa-199/hinh-181.webp",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-181",
+      "sourceIndex": 181,
+      "sourceImage": "mau-xa-199/anh-181.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 182,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134419.png",
+    "image": "mau-xa-199/anh-182.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-182",
+    "question": {
+      "type": "fill",
+      "prompt": "Wa____g your hands regularly can prevent the spread of illness.",
+      "answer": "shin",
+      "explain": "Washing: rửa.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-182",
+      "sourceIndex": 182,
+      "sourceImage": "mau-xa-199/anh-182.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 183,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134427.png",
+    "image": "mau-xa-199/anh-183.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-183",
+    "question": {
+      "type": "fill",
+      "prompt": "The opposite of UNLUCKY is Luck____.",
+      "answer": "y",
+      "explain": "Lucky: may mắn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-183",
+      "sourceIndex": 183,
+      "sourceImage": "mau-xa-199/anh-183.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 184,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134437.png",
+    "image": "mau-xa-199/anh-184.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-184",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Do you",
+        "know",
+        "what",
+        "the name",
+        "of the dish",
+        "is?"
+      ],
+      "answer": "Do you know what the name of the dish is?",
+      "explain": "Câu đúng: Do you know what the name of the dish is? Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-184",
+      "sourceIndex": 184,
+      "sourceImage": "mau-xa-199/anh-184.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 185,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134447.png",
+    "image": "mau-xa-199/anh-185.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-185",
+    "question": {
+      "type": "fill",
+      "prompt": "The opposite of BUSY is F____.",
+      "answer": "ree",
+      "explain": "Free: rảnh.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-185",
+      "sourceIndex": 185,
+      "sourceImage": "mau-xa-199/anh-185.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 186,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134454.png",
+    "image": "mau-xa-199/anh-186.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-186",
+    "question": {
+      "type": "choice",
+      "prompt": "What is the opposite of 'strong'?",
+      "options": [
+        "weak",
+        "special",
+        "wrong",
+        "smooth"
+      ],
+      "answer": 0,
+      "explain": "Weak: yếu.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-186",
+      "sourceIndex": 186,
+      "sourceImage": "mau-xa-199/anh-186.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 187,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134502.png",
+    "image": "mau-xa-199/anh-187.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-187",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "He washes",
+        "his face",
+        "and brushes",
+        "his teeth after",
+        "waking up."
+      ],
+      "answer": "He washes his face and brushes his teeth after waking up.",
+      "explain": "Câu đúng: He washes his face and brushes his teeth after waking up. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-187",
+      "sourceIndex": 187,
+      "sourceImage": "mau-xa-199/anh-187.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 188,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134511.png",
+    "image": "mau-xa-199/anh-188.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-188",
+    "question": {
+      "type": "choice",
+      "prompt": "We ____ an amazing movie at the theatre last night.",
+      "options": [
+        "saw",
+        "are seeing",
+        "seed",
+        "see"
+      ],
+      "answer": 0,
+      "explain": "See → saw trong quá khứ đơn.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-188",
+      "sourceIndex": 188,
+      "sourceImage": "mau-xa-199/anh-188.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 189,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134518.png",
+    "image": "mau-xa-199/anh-189.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-189",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "Some plants",
+        "can live",
+        "very high",
+        "in the mountains,",
+        "but they are small."
+      ],
+      "answer": "Some plants can live very high in the mountains, but they are small.",
+      "explain": "Câu đúng: Some plants can live very high in the mountains, but they are small. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-189",
+      "sourceIndex": 189,
+      "sourceImage": "mau-xa-199/anh-189.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 190,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134527.png",
+    "image": "mau-xa-199/anh-190.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-190",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "I want",
+        "to know",
+        "the height",
+        "of the skyscraper",
+        "in the city centre."
+      ],
+      "answer": "I want to know the height of the skyscraper in the city centre.",
+      "explain": "Câu đúng: I want to know the height of the skyscraper in the city centre. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-190",
+      "sourceIndex": 190,
+      "sourceImage": "mau-xa-199/anh-190.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 191,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134535.png",
+    "image": "mau-xa-199/anh-191.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-191",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "Sports programmes show football and volleyball.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: I sometimes watch sports programmes. They show football and basketball matches. They are very exciting. Đáp án: FALSE.",
+      "passage": "I sometimes watch sports programmes. They show football and basketball matches. They are very exciting.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-191",
+      "sourceIndex": 191,
+      "sourceImage": "mau-xa-199/anh-191.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 192,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134543.png",
+    "image": "mau-xa-199/anh-192.png",
+    "status": "adapted",
+    "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+    "bankId": "TAT-XA6-GOC-192",
+    "question": {
+      "type": "choice",
+      "prompt": "Which flower is widely used as a symbol of Viet Nam?",
+      "options": [
+        "Daisy",
+        "Lotus",
+        "Rose",
+        "Daffodil"
+      ],
+      "answer": 1,
+      "explain": "Hoa sen là biểu tượng văn hóa phổ biến.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-192",
+      "sourceIndex": 192,
+      "sourceImage": "mau-xa-199/anh-192.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+    }
+  },
+  {
+    "imageIndex": 193,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134606.png",
+    "image": "mau-xa-199/anh-193.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-193",
+    "question": {
+      "type": "choice",
+      "prompt": "My younger sister studies and lives in a ____ school.",
+      "options": [
+        "boarding",
+        "second",
+        "primary",
+        "nursery"
+      ],
+      "answer": 0,
+      "explain": "Boarding school: trường nội trú.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-193",
+      "sourceIndex": 193,
+      "sourceImage": "mau-xa-199/anh-193.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 194,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134614.png",
+    "image": "mau-xa-199/anh-194.png",
+    "status": "adapted",
+    "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+    "bankId": "TAT-XA6-GOC-194",
+    "question": {
+      "type": "choice",
+      "prompt": "Which flower is commonly associated with Vietnamese culture?",
+      "options": [
+        "lotus",
+        "tuberose",
+        "rose",
+        "water lily"
+      ],
+      "answer": 0,
+      "explain": "Hoa sen là biểu tượng văn hóa phổ biến.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-194",
+      "sourceIndex": 194,
+      "sourceImage": "mau-xa-199/anh-194.png",
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+    }
+  },
+  {
+    "imageIndex": 195,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134622.png",
+    "image": "mau-xa-199/anh-195.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-195",
+    "question": {
+      "type": "reading_tf",
+      "prompt": "The car park guarantees safety for all vehicles.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "answer": 1,
+      "explain": "Đối chiếu đoạn văn: CAR PARK: Cars are parked at the owner's risk. Please do not leave valuables inside. Đáp án: FALSE.",
+      "passage": "CAR PARK: Cars are parked at the owner's risk. Please do not leave valuables inside.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-195",
+      "sourceIndex": 195,
+      "sourceImage": "mau-xa-199/anh-195.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 196,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134630.png",
+    "image": "mau-xa-199/anh-196.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-196",
+    "question": {
+      "type": "choice",
+      "prompt": "Buildings are ____.",
+      "options": [
+        "man-made",
+        "nature",
+        "man-make",
+        "natural"
+      ],
+      "answer": 0,
+      "explain": "Man-made: nhân tạo.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-196",
+      "sourceIndex": 196,
+      "sourceImage": "mau-xa-199/anh-196.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 197,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134644.png",
+    "image": "mau-xa-199/anh-197.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-197",
+    "question": {
+      "type": "order",
+      "prompt": "Arrange the words or phrases into a correct sentence.",
+      "parts": [
+        "We are",
+        "looking",
+        "forward to",
+        "hearing from",
+        "you soon."
+      ],
+      "answer": "We are looking forward to hearing from you soon.",
+      "explain": "Câu đúng: We are looking forward to hearing from you soon. Chú ý trật tự từ và cụm từ.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-197",
+      "sourceIndex": 197,
+      "sourceImage": "mau-xa-199/anh-197.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 198,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134650.png",
+    "image": "mau-xa-199/anh-198.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-198",
+    "question": {
+      "type": "choice",
+      "prompt": "Does your room have a window?",
+      "options": [
+        "Are there a window in your room?",
+        "Is there any room in your house?",
+        "Has your room included any window?",
+        "Is there any window in your room?"
+      ],
+      "answer": 3,
+      "explain": "Is there ...? tương đương Does ... have ...?",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-198",
+      "sourceIndex": 198,
+      "sourceImage": "mau-xa-199/anh-198.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  },
+  {
+    "imageIndex": 199,
+    "file": "thi thu cap xa lop 6/Annotation 2026-11-29 134703.png",
+    "image": "mau-xa-199/anh-199.png",
+    "status": "transcribed",
+    "reason": "",
+    "bankId": "TAT-XA6-GOC-199",
+    "question": {
+      "type": "fill",
+      "prompt": "Give the correct form of the word WELCOME in the following sentence: We feel ____ when we come to his house.",
+      "answer": "welcome",
+      "explain": "Feel welcome: cảm thấy được chào đón.",
+      "grade": 6,
+      "examLevel": "cap-xa-phuong",
+      "bankId": "TAT-XA6-GOC-199",
+      "sourceIndex": 199,
+      "sourceImage": "mau-xa-199/anh-199.png",
+      "sourceStatus": "transcribed",
+      "origin": "TAT – chuyển từ ảnh mẫu"
+    }
+  }
+]
