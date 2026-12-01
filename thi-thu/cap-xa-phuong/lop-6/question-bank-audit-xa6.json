@@ -1,199 +1,107 @@
 {
+  "version": "XA6-V4-20261202",
   "total": 6199,
   "sourceImages": 199,
   "sourceLinked": 199,
   "generated": 6000,
-  "statuses": {
-    "transcribed": 170,
-    "reconstructed_audio": 6,
-    "adapted": 23
+  "sourceSha256": "8e55aefe34f54dfe8cfaa671d77772cddeb39f742480683a37159cc9b6008889",
+  "sourceByteMatches": 199,
+  "oldGrade3ExactOverlap": 0,
+  "generatedCounts": {
+    "choice": 1950,
+    "fill": 1350,
+    "order": 960,
+    "reading": 240,
+    "reading_tf": 300,
+    "listen_choice": 240,
+    "listen": 240,
+    "listen_tf": 240,
+    "find_error": 210,
+    "pronunciation": 120,
+    "picture": 120,
+    "sentence_choice": 30
+  },
+  "sourceTypes": {
+    "order": 33,
+    "choice": 66,
+    "pronunciation": 4,
+    "fill": 46,
+    "listen": 7,
+    "listen_tf": 4,
+    "reading": 8,
+    "reading_tf": 10,
+    "listen_choice": 9,
+    "find_error": 7,
+    "picture": 4,
+    "sentence_choice": 1
   },
   "types": {
-    "inline_word": 408,
-    "pronunciation": 194,
-    "order": 988,
-    "preposition_choice": 146,
-    "question_start": 146,
-    "context_choice": 97,
-    "reading": 306,
-    "fill": 606,
-    "sound_match": 117,
-    "dialogue_choice": 136,
-    "choice": 849,
-    "knowledge": 97,
-    "reading_tf": 257,
-    "listen": 223,
-    "picture": 117,
-    "phrase_gap": 184,
-    "listen_choice": 223,
-    "reply_choice": 136,
-    "odd_one_out": 136,
-    "listen_tf": 223,
-    "incorrect_sentence": 145,
-    "find_error": 194,
-    "picture_inline": 96,
-    "sentence_choice": 175
+    "find_error": 217,
+    "picture": 124,
+    "choice": 2016,
+    "order": 993,
+    "reading_tf": 310,
+    "reading": 248,
+    "listen_choice": 249,
+    "listen": 247,
+    "fill": 1396,
+    "listen_tf": 244,
+    "pronunciation": 124,
+    "sentence_choice": 31
   },
-  "uniqueContentKeys": 6199,
-  "notes": "Tái sử dụng phần chuyển nội dung và 5.801 câu biên soạn từ bản trước do 199 ảnh nguồn khớp từng byte. Thêm 199 câu mới. 199 ảnh PNG nguyên bản; câu chuyển thể/tái tạo được đánh dấu. Chưa thẩm định giáo viên từng câu.",
-  "sourceExceptions": [
-    {
-      "imageIndex": 14,
-      "status": "reconstructed_audio",
-      "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
-    },
-    {
-      "imageIndex": 15,
-      "status": "reconstructed_audio",
-      "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
-    },
-    {
-      "imageIndex": 18,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe đúng/sai về hoa và cây ngày Tết."
-    },
-    {
-      "imageIndex": 24,
-      "status": "adapted",
-      "reason": "Ảnh trùng nội dung với ảnh 23."
-    },
-    {
-      "imageIndex": 45,
-      "status": "adapted",
-      "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
-    },
-    {
-      "imageIndex": 50,
-      "status": "reconstructed_audio",
-      "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
-    },
-    {
-      "imageIndex": 51,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về chương trình TV yêu thích."
-    },
-    {
-      "imageIndex": 67,
-      "status": "reconstructed_audio",
-      "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
-    },
-    {
-      "imageIndex": 69,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về Fansipan."
-    },
-    {
-      "imageIndex": 76,
-      "status": "adapted",
-      "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
-    },
-    {
-      "imageIndex": 81,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về thiết bị giặt quần áo."
-    },
-    {
-      "imageIndex": 90,
-      "status": "reconstructed_audio",
-      "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
-    },
-    {
-      "imageIndex": 106,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về món ăn tối."
-    },
-    {
-      "imageIndex": 108,
-      "status": "adapted",
-      "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
-    },
-    {
-      "imageIndex": 114,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về việc xem TV."
-    },
-    {
-      "imageIndex": 124,
-      "status": "adapted",
-      "reason": "Giữ bài về so sánh hơn nhưng thay ví dụ để tránh khái quát giới tính."
-    },
-    {
-      "imageIndex": 129,
-      "status": "adapted",
-      "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
-    },
-    {
-      "imageIndex": 132,
-      "status": "reconstructed_audio",
-      "reason": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
-    },
-    {
-      "imageIndex": 134,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe tên cô gái."
-    },
-    {
-      "imageIndex": 145,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về động vật nơi làm việc."
-    },
-    {
-      "imageIndex": 152,
-      "status": "adapted",
-      "reason": "Câu địa danh theo ảnh dùng tên tỉnh cũ; giữ ảnh và biên soạn câu kiến thức không phụ thuộc thay đổi hành chính."
-    },
-    {
-      "imageIndex": 153,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về đồ uống của ông."
-    },
-    {
-      "imageIndex": 160,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về động vật ở trang trại."
-    },
-    {
-      "imageIndex": 161,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về bộ phận đau khi ngã xe."
-    },
-    {
-      "imageIndex": 169,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về giờ tan trường."
-    },
-    {
-      "imageIndex": 176,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về việc đạp xe trên bãi biển."
-    },
-    {
-      "imageIndex": 180,
-      "status": "adapted",
-      "reason": "Thiếu lời nghe về Jane."
-    },
-    {
-      "imageIndex": 192,
-      "status": "adapted",
-      "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
-    },
-    {
-      "imageIndex": 194,
-      "status": "adapted",
-      "reason": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
-    }
+  "skills": {
+    "tense": 375,
+    "stress": 102,
+    "quantity": 204,
+    "relative": 374,
+    "conjunction": 102,
+    "vocab": 230,
+    "compare": 197,
+    "preposition": 187,
+    "question": 579,
+    "wordform": 221,
+    "modal": 586,
+    "opposite": 173,
+    "order": 960,
+    "read": 240,
+    "notice": 300,
+    "listen": 720,
+    "error": 210,
+    "pronunciation": 120,
+    "picture": 120
+  },
+  "statuses": {
+    "transcribed": 169,
+    "adapted": 24,
+    "reconstructed_audio": 6
+  },
+  "examQuota": {
+    "choice": 65,
+    "fill": 45,
+    "order": 32,
+    "reading": 8,
+    "reading_tf": 10,
+    "listen_choice": 8,
+    "listen": 8,
+    "listen_tf": 8,
+    "find_error": 7,
+    "pronunciation": 4,
+    "picture": 4,
+    "sentence_choice": 1
+  },
+  "notes": [
+    "199 ảnh nguồn khớp từng byte với ZIP tải lên.",
+    "199 câu liên kết ảnh từ bản chuyển trước; chưa đối chiếu thủ công tất cả ảnh, audio gốc không có.",
+    "6.000 câu biên soạn lại bằng khung nội dung; chưa giáo viên thẩm định từng câu.",
+    "Chọn đề theo tỷ lệ ảnh gốc, giữ 24 câu nghe; sửa liên kết quay về lớp 6.",
+    "Không tái sử dụng ngân hàng mở rộng cũ; các câu cùng cấu trúc vẫn có thể xuất hiện."
   ],
-  "tests": {
-    "randomExamSetsPassed": 100,
-    "questionsPerSet": 200,
-    "listeningPerSet": 24,
-    "uniqueIdsPerSet": 200,
-    "renderCasesPassed": 398,
-    "javascriptErrors": 0,
-    "allThreeBankCopiesIdentical": true,
-    "otherOriginalFilesUnchangedExceptHomepageAndTarget": true,
-    "firebaseOnlineTested": false
-  },
-  "addedInV3": 199,
-  "sourceImagesByteVerified": 199
+  "grade3ImageHashOverlap": 0,
+  "examSamplingTests": {
+    "iterations": 100,
+    "passed": 100,
+    "questionCount": 200,
+    "listeningCount": 24,
+    "method": "Node.js: tatReview200 extracted from final page; no browser/Firebase test"
+  }
 }

@@ -25,7 +25,8 @@
       "sourceIndex": 1,
       "sourceImage": "mau-xa-199/anh-001.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -52,7 +53,8 @@
       "sourceIndex": 2,
       "sourceImage": "mau-xa-199/anh-002.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -79,15 +81,16 @@
       "sourceIndex": 3,
       "sourceImage": "mau-xa-199/anh-003.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
     "imageIndex": 4,
     "file": "thi thu cap xa lop 6/Annotation 2026-11-29 120216.png",
     "image": "mau-xa-199/anh-004.png",
-    "status": "transcribed",
-    "reason": "",
+    "status": "adapted",
+    "reason": "Thay distractor cycle bằng sail để chỉ có một đáp án tự nhiên; ảnh gốc giữ nguyên.",
     "bankId": "TAT-XA6-GOC-004",
     "question": {
       "type": "choice",
@@ -96,7 +99,7 @@
         "drive",
         "go",
         "ride",
-        "cycle"
+        "sail"
       ],
       "answer": 2,
       "explain": "Ride a bike: đi xe đạp.",
@@ -105,8 +108,10 @@
       "bankId": "TAT-XA6-GOC-004",
       "sourceIndex": 4,
       "sourceImage": "mau-xa-199/anh-004.png",
-      "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "sourceStatus": "adapted",
+      "origin": "TAT – câu chuyển thể từ ảnh mẫu",
+      "sourceNote": "Thay distractor cycle bằng sail để chỉ có một đáp án tự nhiên; ảnh gốc giữ nguyên.",
+      "skill": "vocab"
     }
   },
   {
@@ -133,7 +138,8 @@
       "sourceIndex": 5,
       "sourceImage": "mau-xa-199/anh-005.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "stress"
     }
   },
   {
@@ -160,7 +166,8 @@
       "sourceIndex": 6,
       "sourceImage": "mau-xa-199/anh-006.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "quantity"
     }
   },
   {
@@ -187,7 +194,8 @@
       "sourceIndex": 7,
       "sourceImage": "mau-xa-199/anh-007.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -220,7 +228,8 @@
       "sourceIndex": 8,
       "sourceImage": "mau-xa-199/anh-008.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "pronunciation"
     }
   },
   {
@@ -247,7 +256,8 @@
       "sourceIndex": 9,
       "sourceImage": "mau-xa-199/anh-009.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "conjunction"
     }
   },
   {
@@ -274,7 +284,8 @@
       "sourceIndex": 10,
       "sourceImage": "mau-xa-199/anh-010.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "question"
     }
   },
   {
@@ -301,7 +312,8 @@
       "sourceIndex": 11,
       "sourceImage": "mau-xa-199/anh-011.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "stress"
     }
   },
   {
@@ -322,7 +334,8 @@
       "sourceIndex": 12,
       "sourceImage": "mau-xa-199/anh-012.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "relative"
     }
   },
   {
@@ -349,7 +362,8 @@
       "sourceIndex": 13,
       "sourceImage": "mau-xa-199/anh-013.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "conjunction"
     }
   },
   {
@@ -372,7 +386,8 @@
       "sourceImage": "mau-xa-199/anh-014.png",
       "sourceStatus": "reconstructed_audio",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+      "skill": "listen"
     }
   },
   {
@@ -395,7 +410,8 @@
       "sourceImage": "mau-xa-199/anh-015.png",
       "sourceStatus": "reconstructed_audio",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+      "skill": "listen"
     }
   },
   {
@@ -422,7 +438,8 @@
       "sourceIndex": 16,
       "sourceImage": "mau-xa-199/anh-016.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "modal"
     }
   },
   {
@@ -443,7 +460,8 @@
       "sourceIndex": 17,
       "sourceImage": "mau-xa-199/anh-017.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -470,7 +488,8 @@
       "sourceImage": "mau-xa-199/anh-018.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe đúng/sai về hoa và cây ngày Tết."
+      "sourceNote": "Thiếu lời nghe đúng/sai về hoa và cây ngày Tết.",
+      "skill": "listen"
     }
   },
   {
@@ -498,7 +517,8 @@
       "sourceIndex": 19,
       "sourceImage": "mau-xa-199/anh-019.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -525,7 +545,8 @@
       "sourceIndex": 20,
       "sourceImage": "mau-xa-199/anh-020.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -547,7 +568,8 @@
       "sourceIndex": 21,
       "sourceImage": "mau-xa-199/anh-021.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -575,7 +597,8 @@
       "sourceIndex": 22,
       "sourceImage": "mau-xa-199/anh-022.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -602,7 +625,8 @@
       "sourceIndex": 23,
       "sourceImage": "mau-xa-199/anh-023.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "question"
     }
   },
   {
@@ -630,7 +654,8 @@
       "sourceImage": "mau-xa-199/anh-024.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Ảnh trùng nội dung với ảnh 23."
+      "sourceNote": "Ảnh trùng nội dung với ảnh 23.",
+      "skill": "vocab"
     }
   },
   {
@@ -651,7 +676,8 @@
       "sourceIndex": 25,
       "sourceImage": "mau-xa-199/anh-025.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -672,7 +698,8 @@
       "sourceIndex": 26,
       "sourceImage": "mau-xa-199/anh-026.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -700,7 +727,8 @@
       "sourceIndex": 27,
       "sourceImage": "mau-xa-199/anh-027.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -728,7 +756,8 @@
       "sourceIndex": 28,
       "sourceImage": "mau-xa-199/anh-028.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -749,7 +778,8 @@
       "sourceIndex": 29,
       "sourceImage": "mau-xa-199/anh-029.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "question"
     }
   },
   {
@@ -777,7 +807,8 @@
       "sourceIndex": 30,
       "sourceImage": "mau-xa-199/anh-030.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -805,7 +836,8 @@
       "sourceIndex": 31,
       "sourceImage": "mau-xa-199/anh-031.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -826,7 +858,8 @@
       "sourceIndex": 32,
       "sourceImage": "mau-xa-199/anh-032.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "preposition"
     }
   },
   {
@@ -853,7 +886,8 @@
       "sourceIndex": 33,
       "sourceImage": "mau-xa-199/anh-033.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -874,7 +908,8 @@
       "sourceIndex": 34,
       "sourceImage": "mau-xa-199/anh-034.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -895,7 +930,8 @@
       "sourceIndex": 35,
       "sourceImage": "mau-xa-199/anh-035.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -923,7 +959,8 @@
       "sourceIndex": 36,
       "sourceImage": "mau-xa-199/anh-036.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -949,7 +986,8 @@
       "sourceIndex": 37,
       "sourceImage": "mau-xa-199/anh-037.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -975,7 +1013,8 @@
       "sourceIndex": 38,
       "sourceImage": "mau-xa-199/anh-038.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -1008,7 +1047,8 @@
       "sourceIndex": 39,
       "sourceImage": "mau-xa-199/anh-039.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "pronunciation"
     }
   },
   {
@@ -1036,7 +1076,8 @@
       "sourceIndex": 40,
       "sourceImage": "mau-xa-199/anh-040.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -1057,7 +1098,8 @@
       "sourceIndex": 41,
       "sourceImage": "mau-xa-199/anh-041.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "conjunction"
     }
   },
   {
@@ -1084,7 +1126,8 @@
       "sourceIndex": 42,
       "sourceImage": "mau-xa-199/anh-042.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1106,7 +1149,8 @@
       "sourceIndex": 43,
       "sourceImage": "mau-xa-199/anh-043.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1127,7 +1171,8 @@
       "sourceIndex": 44,
       "sourceImage": "mau-xa-199/anh-044.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1155,7 +1200,8 @@
       "sourceImage": "mau-xa-199/anh-045.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+      "skill": "conjunction"
     }
   },
   {
@@ -1176,7 +1222,8 @@
       "sourceIndex": 46,
       "sourceImage": "mau-xa-199/anh-046.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1197,7 +1244,8 @@
       "sourceIndex": 47,
       "sourceImage": "mau-xa-199/anh-047.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1225,7 +1273,8 @@
       "sourceIndex": 48,
       "sourceImage": "mau-xa-199/anh-048.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -1252,7 +1301,8 @@
       "sourceIndex": 49,
       "sourceImage": "mau-xa-199/anh-049.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "question"
     }
   },
   {
@@ -1275,7 +1325,8 @@
       "sourceImage": "mau-xa-199/anh-050.png",
       "sourceStatus": "reconstructed_audio",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+      "skill": "listen"
     }
   },
   {
@@ -1304,7 +1355,8 @@
       "sourceImage": "mau-xa-199/anh-051.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về chương trình TV yêu thích."
+      "sourceNote": "Thiếu lời nghe về chương trình TV yêu thích.",
+      "skill": "listen"
     }
   },
   {
@@ -1331,7 +1383,8 @@
       "sourceIndex": 52,
       "sourceImage": "mau-xa-199/anh-052.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -1358,7 +1411,8 @@
       "sourceIndex": 53,
       "sourceImage": "mau-xa-199/anh-053.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -1379,7 +1433,8 @@
       "sourceIndex": 54,
       "sourceImage": "mau-xa-199/anh-054.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "compare"
     }
   },
   {
@@ -1400,7 +1455,8 @@
       "sourceIndex": 55,
       "sourceImage": "mau-xa-199/anh-055.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "relative"
     }
   },
   {
@@ -1421,14 +1477,15 @@
       ],
       "answer": 2,
       "explain": "In his parents phải sửa thành with his parents.",
-      "markedSentence": "Minh lives in the city in his parents.",
+      "markedSentence": "Minh [[lives]] [[in the]] city [[in]] his [[parents]].",
       "grade": 6,
       "examLevel": "cap-xa-phuong",
       "bankId": "TAT-XA6-GOC-056",
       "sourceIndex": 56,
       "sourceImage": "mau-xa-199/anh-056.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "error"
     }
   },
   {
@@ -1449,7 +1506,8 @@
       "sourceIndex": 57,
       "sourceImage": "mau-xa-199/anh-057.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "modal"
     }
   },
   {
@@ -1482,7 +1540,8 @@
       "sourceIndex": 58,
       "sourceImage": "mau-xa-199/anh-058.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "pronunciation"
     }
   },
   {
@@ -1510,7 +1569,8 @@
       "sourceIndex": 59,
       "sourceImage": "mau-xa-199/anh-059.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -1537,7 +1597,8 @@
       "sourceIndex": 60,
       "sourceImage": "mau-xa-199/anh-060.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1564,7 +1625,8 @@
       "sourceIndex": 61,
       "sourceImage": "mau-xa-199/anh-061.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1591,7 +1653,8 @@
       "sourceIndex": 62,
       "sourceImage": "mau-xa-199/anh-062.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "preposition"
     }
   },
   {
@@ -1613,7 +1676,8 @@
       "sourceIndex": 63,
       "sourceImage": "mau-xa-199/anh-063.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -1639,7 +1703,8 @@
       "sourceIndex": 64,
       "sourceImage": "mau-xa-199/anh-064.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -1667,7 +1732,8 @@
       "sourceIndex": 65,
       "sourceImage": "mau-xa-199/anh-065.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -1695,7 +1761,8 @@
       "sourceIndex": 66,
       "sourceImage": "mau-xa-199/anh-066.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -1718,7 +1785,8 @@
       "sourceImage": "mau-xa-199/anh-067.png",
       "sourceStatus": "reconstructed_audio",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+      "skill": "listen"
     }
   },
   {
@@ -1745,7 +1813,8 @@
       "sourceIndex": 68,
       "sourceImage": "mau-xa-199/anh-068.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "modal"
     }
   },
   {
@@ -1772,7 +1841,8 @@
       "sourceImage": "mau-xa-199/anh-069.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về Fansipan."
+      "sourceNote": "Thiếu lời nghe về Fansipan.",
+      "skill": "listen"
     }
   },
   {
@@ -1799,7 +1869,8 @@
       "sourceIndex": 70,
       "sourceImage": "mau-xa-199/anh-070.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "stress"
     }
   },
   {
@@ -1825,7 +1896,8 @@
       "sourceIndex": 71,
       "sourceImage": "mau-xa-199/anh-071.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -1846,14 +1918,15 @@
       ],
       "answer": 2,
       "explain": "Sửa aren't thành don't.",
-      "markedSentence": "Today we have math but we aren't have it on Sunday.",
+      "markedSentence": "Today we have math [[but]] we [[aren't]] [[have]] it [[on]] Sunday.",
       "grade": 6,
       "examLevel": "cap-xa-phuong",
       "bankId": "TAT-XA6-GOC-072",
       "sourceIndex": 72,
       "sourceImage": "mau-xa-199/anh-072.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "error"
     }
   },
   {
@@ -1880,7 +1953,8 @@
       "sourceIndex": 73,
       "sourceImage": "mau-xa-199/anh-073.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "question"
     }
   },
   {
@@ -1908,7 +1982,8 @@
       "sourceIndex": 74,
       "sourceImage": "mau-xa-199/anh-074.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -1937,7 +2012,8 @@
       "sourceIndex": 75,
       "sourceImage": "mau-xa-199/anh-075.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "picture"
     }
   },
   {
@@ -1971,7 +2047,8 @@
       "sourceImage": "mau-xa-199/anh-076.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+      "skill": "pronunciation"
     }
   },
   {
@@ -1992,7 +2069,8 @@
       "sourceIndex": 77,
       "sourceImage": "mau-xa-199/anh-077.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2019,7 +2097,8 @@
       "sourceIndex": 78,
       "sourceImage": "mau-xa-199/anh-078.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "modal"
     }
   },
   {
@@ -2046,7 +2125,8 @@
       "sourceIndex": 79,
       "sourceImage": "mau-xa-199/anh-079.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "stress"
     }
   },
   {
@@ -2073,7 +2153,8 @@
       "sourceIndex": 80,
       "sourceImage": "mau-xa-199/anh-080.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2102,7 +2183,8 @@
       "sourceImage": "mau-xa-199/anh-081.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về thiết bị giặt quần áo."
+      "sourceNote": "Thiếu lời nghe về thiết bị giặt quần áo.",
+      "skill": "listen"
     }
   },
   {
@@ -2123,7 +2205,8 @@
       "sourceIndex": 82,
       "sourceImage": "mau-xa-199/anh-082.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2149,7 +2232,8 @@
       "sourceIndex": 83,
       "sourceImage": "mau-xa-199/anh-083.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -2176,7 +2260,8 @@
       "sourceIndex": 84,
       "sourceImage": "mau-xa-199/anh-084.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2197,14 +2282,15 @@
       ],
       "answer": 3,
       "explain": "Racket dùng chơi môn như badminton, không phải football.",
-      "markedSentence": "She takes the racket and plays football with her sister.",
+      "markedSentence": "She [[takes]] the racket and [[plays]] [[football]] [[with]] her sister.",
       "grade": 6,
       "examLevel": "cap-xa-phuong",
       "bankId": "TAT-XA6-GOC-085",
       "sourceIndex": 85,
       "sourceImage": "mau-xa-199/anh-085.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "error"
     }
   },
   {
@@ -2230,7 +2316,8 @@
       "sourceIndex": 86,
       "sourceImage": "mau-xa-199/anh-086.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -2258,7 +2345,8 @@
       "sourceIndex": 87,
       "sourceImage": "mau-xa-199/anh-087.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -2283,7 +2371,8 @@
       "sourceIndex": 88,
       "sourceImage": "mau-xa-199/anh-088.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "relative"
     }
   },
   {
@@ -2311,7 +2400,8 @@
       "sourceIndex": 89,
       "sourceImage": "mau-xa-199/anh-089.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -2334,7 +2424,8 @@
       "sourceImage": "mau-xa-199/anh-090.png",
       "sourceStatus": "reconstructed_audio",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+      "skill": "listen"
     }
   },
   {
@@ -2355,7 +2446,8 @@
       "sourceIndex": 91,
       "sourceImage": "mau-xa-199/anh-091.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2376,7 +2468,8 @@
       "sourceIndex": 92,
       "sourceImage": "mau-xa-199/anh-092.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "relative"
     }
   },
   {
@@ -2397,14 +2490,15 @@
       ],
       "answer": 2,
       "explain": "Children số nhiều dùng receive.",
-      "markedSentence": "The children receives lucky money in the red envelopes.",
+      "markedSentence": "The children [[receives]] [[lucky]] money [[in]] the red [[envelopes]].",
       "grade": 6,
       "examLevel": "cap-xa-phuong",
       "bankId": "TAT-XA6-GOC-093",
       "sourceIndex": 93,
       "sourceImage": "mau-xa-199/anh-093.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "error"
     }
   },
   {
@@ -2431,7 +2525,8 @@
       "sourceIndex": 94,
       "sourceImage": "mau-xa-199/anh-094.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2459,7 +2554,8 @@
       "sourceIndex": 95,
       "sourceImage": "mau-xa-199/anh-095.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -2486,7 +2582,8 @@
       "sourceIndex": 96,
       "sourceImage": "mau-xa-199/anh-096.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "preposition"
     }
   },
   {
@@ -2513,7 +2610,8 @@
       "sourceIndex": 97,
       "sourceImage": "mau-xa-199/anh-097.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2542,7 +2640,8 @@
       "sourceIndex": 98,
       "sourceImage": "mau-xa-199/anh-098.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -2569,7 +2668,8 @@
       "sourceIndex": 99,
       "sourceImage": "mau-xa-199/anh-099.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2596,7 +2696,8 @@
       "sourceIndex": 100,
       "sourceImage": "mau-xa-199/anh-100.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -2624,7 +2725,8 @@
       "sourceIndex": 101,
       "sourceImage": "mau-xa-199/anh-101.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -2652,7 +2754,8 @@
       "sourceIndex": 102,
       "sourceImage": "mau-xa-199/anh-102.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -2673,14 +2776,15 @@
       ],
       "answer": 1,
       "explain": "In the corner: ở góc phòng.",
-      "markedSentence": "We should put the tea table to the corner of the living room.",
+      "markedSentence": "We [[should]] put the [[tea]] table [[to]] the [[corner]] of the living room.",
       "grade": 6,
       "examLevel": "cap-xa-phuong",
       "bankId": "TAT-XA6-GOC-103",
       "sourceIndex": 103,
       "sourceImage": "mau-xa-199/anh-103.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "error"
     }
   },
   {
@@ -2708,7 +2812,8 @@
       "sourceIndex": 104,
       "sourceImage": "mau-xa-199/anh-104.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -2729,14 +2834,15 @@
       ],
       "answer": 3,
       "explain": "Ball không dùng để chơi badminton.",
-      "markedSentence": "He takes the ball and plays badminton with his friend.",
+      "markedSentence": "He [[takes]] the ball and [[plays]] [[badminton]] [[with]] his friend.",
       "grade": 6,
       "examLevel": "cap-xa-phuong",
       "bankId": "TAT-XA6-GOC-105",
       "sourceIndex": 105,
       "sourceImage": "mau-xa-199/anh-105.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "error"
     }
   },
   {
@@ -2765,7 +2871,8 @@
       "sourceImage": "mau-xa-199/anh-106.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về món ăn tối."
+      "sourceNote": "Thiếu lời nghe về món ăn tối.",
+      "skill": "listen"
     }
   },
   {
@@ -2792,7 +2899,8 @@
       "sourceIndex": 107,
       "sourceImage": "mau-xa-199/anh-107.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -2820,7 +2928,8 @@
       "sourceImage": "mau-xa-199/anh-108.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+      "skill": "quantity"
     }
   },
   {
@@ -2849,7 +2958,8 @@
       "sourceIndex": 109,
       "sourceImage": "mau-xa-199/anh-109.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "picture"
     }
   },
   {
@@ -2877,7 +2987,8 @@
       "sourceIndex": 110,
       "sourceImage": "mau-xa-199/anh-110.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -2904,7 +3015,8 @@
       "sourceIndex": 111,
       "sourceImage": "mau-xa-199/anh-111.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "question"
     }
   },
   {
@@ -2931,7 +3043,8 @@
       "sourceIndex": 112,
       "sourceImage": "mau-xa-199/anh-112.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "quantity"
     }
   },
   {
@@ -2960,7 +3073,8 @@
       "sourceIndex": 113,
       "sourceImage": "mau-xa-199/anh-113.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "picture"
     }
   },
   {
@@ -2987,7 +3101,8 @@
       "sourceImage": "mau-xa-199/anh-114.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về việc xem TV."
+      "sourceNote": "Thiếu lời nghe về việc xem TV.",
+      "skill": "listen"
     }
   },
   {
@@ -3013,7 +3128,8 @@
       "sourceIndex": 115,
       "sourceImage": "mau-xa-199/anh-115.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -3040,7 +3156,8 @@
       "sourceIndex": 116,
       "sourceImage": "mau-xa-199/anh-116.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3068,7 +3185,8 @@
       "sourceIndex": 117,
       "sourceImage": "mau-xa-199/anh-117.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -3095,7 +3213,8 @@
       "sourceIndex": 118,
       "sourceImage": "mau-xa-199/anh-118.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3122,7 +3241,8 @@
       "sourceIndex": 119,
       "sourceImage": "mau-xa-199/anh-119.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3143,7 +3263,8 @@
       "sourceIndex": 120,
       "sourceImage": "mau-xa-199/anh-120.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3164,7 +3285,8 @@
       "sourceIndex": 121,
       "sourceImage": "mau-xa-199/anh-121.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3185,7 +3307,8 @@
       "sourceIndex": 122,
       "sourceImage": "mau-xa-199/anh-122.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3212,7 +3335,8 @@
       "sourceIndex": 123,
       "sourceImage": "mau-xa-199/anh-123.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3240,7 +3364,8 @@
       "sourceImage": "mau-xa-199/anh-124.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Giữ bài về so sánh hơn nhưng thay ví dụ để tránh khái quát giới tính."
+      "sourceNote": "Giữ bài về so sánh hơn nhưng thay ví dụ để tránh khái quát giới tính.",
+      "skill": "compare"
     }
   },
   {
@@ -3268,7 +3393,8 @@
       "sourceIndex": 125,
       "sourceImage": "mau-xa-199/anh-125.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -3289,7 +3415,8 @@
       "sourceIndex": 126,
       "sourceImage": "mau-xa-199/anh-126.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "wordform"
     }
   },
   {
@@ -3317,7 +3444,8 @@
       "sourceIndex": 127,
       "sourceImage": "mau-xa-199/anh-127.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -3338,7 +3466,8 @@
       "sourceIndex": 128,
       "sourceImage": "mau-xa-199/anh-128.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3366,7 +3495,8 @@
       "sourceImage": "mau-xa-199/anh-129.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+      "skill": "modal"
     }
   },
   {
@@ -3393,7 +3523,8 @@
       "sourceIndex": 130,
       "sourceImage": "mau-xa-199/anh-130.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3420,7 +3551,8 @@
       "sourceIndex": 131,
       "sourceImage": "mau-xa-199/anh-131.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "preposition"
     }
   },
   {
@@ -3443,7 +3575,8 @@
       "sourceImage": "mau-xa-199/anh-132.png",
       "sourceStatus": "reconstructed_audio",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy."
+      "sourceNote": "Ảnh không có audio; lời đọc TTS tái tạo từ chữ/ngữ cảnh nhìn thấy.",
+      "skill": "listen"
     }
   },
   {
@@ -3464,7 +3597,8 @@
       "sourceIndex": 133,
       "sourceImage": "mau-xa-199/anh-133.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3487,7 +3621,8 @@
       "sourceImage": "mau-xa-199/anh-134.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe tên cô gái."
+      "sourceNote": "Thiếu lời nghe tên cô gái.",
+      "skill": "listen"
     }
   },
   {
@@ -3515,7 +3650,8 @@
       "sourceIndex": 135,
       "sourceImage": "mau-xa-199/anh-135.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -3536,7 +3672,8 @@
       "sourceIndex": 136,
       "sourceImage": "mau-xa-199/anh-136.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3563,7 +3700,8 @@
       "sourceIndex": 137,
       "sourceImage": "mau-xa-199/anh-137.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3591,7 +3729,8 @@
       "sourceIndex": 138,
       "sourceImage": "mau-xa-199/anh-138.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -3612,7 +3751,8 @@
       "sourceIndex": 139,
       "sourceImage": "mau-xa-199/anh-139.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3640,7 +3780,8 @@
       "sourceIndex": 140,
       "sourceImage": "mau-xa-199/anh-140.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -3668,7 +3809,8 @@
       "sourceIndex": 141,
       "sourceImage": "mau-xa-199/anh-141.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -3695,7 +3837,8 @@
       "sourceIndex": 142,
       "sourceImage": "mau-xa-199/anh-142.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "quantity"
     }
   },
   {
@@ -3716,7 +3859,8 @@
       "sourceIndex": 143,
       "sourceImage": "mau-xa-199/anh-143.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3743,7 +3887,8 @@
       "sourceIndex": 144,
       "sourceImage": "mau-xa-199/anh-144.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "conjunction"
     }
   },
   {
@@ -3772,7 +3917,8 @@
       "sourceImage": "mau-xa-199/anh-145.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về động vật nơi làm việc."
+      "sourceNote": "Thiếu lời nghe về động vật nơi làm việc.",
+      "skill": "listen"
     }
   },
   {
@@ -3793,14 +3939,15 @@
       ],
       "answer": 3,
       "explain": "Sửa isn't thành doesn't.",
-      "markedSentence": "My new school isn't have a big gate.",
+      "markedSentence": "My [[new]] school [[isn't]] [[have]] a big [[gate]].",
       "grade": 6,
       "examLevel": "cap-xa-phuong",
       "bankId": "TAT-XA6-GOC-146",
       "sourceIndex": 146,
       "sourceImage": "mau-xa-199/anh-146.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "error"
     }
   },
   {
@@ -3828,7 +3975,8 @@
       "sourceIndex": 147,
       "sourceImage": "mau-xa-199/anh-147.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -3855,7 +4003,8 @@
       "sourceIndex": 148,
       "sourceImage": "mau-xa-199/anh-148.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "quantity"
     }
   },
   {
@@ -3882,7 +4031,8 @@
       "sourceIndex": 149,
       "sourceImage": "mau-xa-199/anh-149.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3903,7 +4053,8 @@
       "sourceIndex": 150,
       "sourceImage": "mau-xa-199/anh-150.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -3931,7 +4082,8 @@
       "sourceIndex": 151,
       "sourceImage": "mau-xa-199/anh-151.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -3959,7 +4111,8 @@
       "sourceImage": "mau-xa-199/anh-152.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Câu địa danh theo ảnh dùng tên tỉnh cũ; giữ ảnh và biên soạn câu kiến thức không phụ thuộc thay đổi hành chính."
+      "sourceNote": "Câu địa danh theo ảnh dùng tên tỉnh cũ; giữ ảnh và biên soạn câu kiến thức không phụ thuộc thay đổi hành chính.",
+      "skill": "vocab"
     }
   },
   {
@@ -3988,7 +4141,8 @@
       "sourceImage": "mau-xa-199/anh-153.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về đồ uống của ông."
+      "sourceNote": "Thiếu lời nghe về đồ uống của ông.",
+      "skill": "listen"
     }
   },
   {
@@ -4017,7 +4171,8 @@
       "sourceIndex": 154,
       "sourceImage": "mau-xa-199/anh-154.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "picture"
     }
   },
   {
@@ -4044,7 +4199,8 @@
       "sourceIndex": 155,
       "sourceImage": "mau-xa-199/anh-155.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "preposition"
     }
   },
   {
@@ -4065,7 +4221,8 @@
       "sourceIndex": 156,
       "sourceImage": "mau-xa-199/anh-156.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4086,7 +4243,8 @@
       "sourceIndex": 157,
       "sourceImage": "mau-xa-199/anh-157.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4114,7 +4272,8 @@
       "sourceIndex": 158,
       "sourceImage": "mau-xa-199/anh-158.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -4143,7 +4302,8 @@
       "sourceIndex": 159,
       "sourceImage": "mau-xa-199/anh-159.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -4172,7 +4332,8 @@
       "sourceImage": "mau-xa-199/anh-160.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về động vật ở trang trại."
+      "sourceNote": "Thiếu lời nghe về động vật ở trang trại.",
+      "skill": "listen"
     }
   },
   {
@@ -4201,7 +4362,8 @@
       "sourceImage": "mau-xa-199/anh-161.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về bộ phận đau khi ngã xe."
+      "sourceNote": "Thiếu lời nghe về bộ phận đau khi ngã xe.",
+      "skill": "listen"
     }
   },
   {
@@ -4228,7 +4390,8 @@
       "sourceIndex": 162,
       "sourceImage": "mau-xa-199/anh-162.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4249,7 +4412,8 @@
       "sourceIndex": 163,
       "sourceImage": "mau-xa-199/anh-163.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "opposite"
     }
   },
   {
@@ -4276,7 +4440,8 @@
       "sourceIndex": 164,
       "sourceImage": "mau-xa-199/anh-164.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "modal"
     }
   },
   {
@@ -4304,7 +4469,8 @@
       "sourceIndex": 165,
       "sourceImage": "mau-xa-199/anh-165.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "read"
     }
   },
   {
@@ -4331,7 +4497,8 @@
       "sourceIndex": 166,
       "sourceImage": "mau-xa-199/anh-166.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "quantity"
     }
   },
   {
@@ -4352,7 +4519,8 @@
       "sourceIndex": 167,
       "sourceImage": "mau-xa-199/anh-167.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4373,7 +4541,8 @@
       "sourceIndex": 168,
       "sourceImage": "mau-xa-199/anh-168.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "opposite"
     }
   },
   {
@@ -4402,7 +4571,8 @@
       "sourceImage": "mau-xa-199/anh-169.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về giờ tan trường."
+      "sourceNote": "Thiếu lời nghe về giờ tan trường.",
+      "skill": "listen"
     }
   },
   {
@@ -4429,7 +4599,8 @@
       "sourceIndex": 170,
       "sourceImage": "mau-xa-199/anh-170.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4456,7 +4627,8 @@
       "sourceIndex": 171,
       "sourceImage": "mau-xa-199/anh-171.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -4482,7 +4654,8 @@
       "sourceIndex": 172,
       "sourceImage": "mau-xa-199/anh-172.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -4503,7 +4676,8 @@
       "sourceIndex": 173,
       "sourceImage": "mau-xa-199/anh-173.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "opposite"
     }
   },
   {
@@ -4530,7 +4704,8 @@
       "sourceIndex": 174,
       "sourceImage": "mau-xa-199/anh-174.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -4551,7 +4726,8 @@
       "sourceIndex": 175,
       "sourceImage": "mau-xa-199/anh-175.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "wordform"
     }
   },
   {
@@ -4578,7 +4754,8 @@
       "sourceImage": "mau-xa-199/anh-176.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về việc đạp xe trên bãi biển."
+      "sourceNote": "Thiếu lời nghe về việc đạp xe trên bãi biển.",
+      "skill": "listen"
     }
   },
   {
@@ -4599,7 +4776,8 @@
       "sourceIndex": 177,
       "sourceImage": "mau-xa-199/anh-177.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "opposite"
     }
   },
   {
@@ -4628,7 +4806,8 @@
       "sourceIndex": 178,
       "sourceImage": "mau-xa-199/anh-178.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -4655,7 +4834,8 @@
       "sourceIndex": 179,
       "sourceImage": "mau-xa-199/anh-179.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4684,7 +4864,8 @@
       "sourceImage": "mau-xa-199/anh-180.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Thiếu lời nghe về Jane."
+      "sourceNote": "Thiếu lời nghe về Jane.",
+      "skill": "listen"
     }
   },
   {
@@ -4706,7 +4887,8 @@
       "sourceIndex": 181,
       "sourceImage": "mau-xa-199/anh-181.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4727,7 +4909,8 @@
       "sourceIndex": 182,
       "sourceImage": "mau-xa-199/anh-182.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -4748,7 +4931,8 @@
       "sourceIndex": 183,
       "sourceImage": "mau-xa-199/anh-183.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "opposite"
     }
   },
   {
@@ -4777,7 +4961,8 @@
       "sourceIndex": 184,
       "sourceImage": "mau-xa-199/anh-184.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -4798,7 +4983,8 @@
       "sourceIndex": 185,
       "sourceImage": "mau-xa-199/anh-185.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "opposite"
     }
   },
   {
@@ -4825,7 +5011,8 @@
       "sourceIndex": 186,
       "sourceImage": "mau-xa-199/anh-186.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "opposite"
     }
   },
   {
@@ -4853,7 +5040,8 @@
       "sourceIndex": 187,
       "sourceImage": "mau-xa-199/anh-187.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -4880,7 +5068,8 @@
       "sourceIndex": 188,
       "sourceImage": "mau-xa-199/anh-188.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "tense"
     }
   },
   {
@@ -4908,7 +5097,8 @@
       "sourceIndex": 189,
       "sourceImage": "mau-xa-199/anh-189.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -4936,7 +5126,8 @@
       "sourceIndex": 190,
       "sourceImage": "mau-xa-199/anh-190.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -4962,7 +5153,8 @@
       "sourceIndex": 191,
       "sourceImage": "mau-xa-199/anh-191.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -4990,7 +5182,8 @@
       "sourceImage": "mau-xa-199/anh-192.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+      "skill": "vocab"
     }
   },
   {
@@ -5017,7 +5210,8 @@
       "sourceIndex": 193,
       "sourceImage": "mau-xa-199/anh-193.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -5045,7 +5239,8 @@
       "sourceImage": "mau-xa-199/anh-194.png",
       "sourceStatus": "adapted",
       "origin": "TAT – câu chuyển thể/tái tạo từ ảnh mẫu",
-      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành."
+      "sourceNote": "Điều chỉnh để câu có đáp án rõ ràng hoặc phù hợp thông tin hiện hành.",
+      "skill": "vocab"
     }
   },
   {
@@ -5071,7 +5266,8 @@
       "sourceIndex": 195,
       "sourceImage": "mau-xa-199/anh-195.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "notice"
     }
   },
   {
@@ -5098,7 +5294,8 @@
       "sourceIndex": 196,
       "sourceImage": "mau-xa-199/anh-196.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "vocab"
     }
   },
   {
@@ -5126,7 +5323,8 @@
       "sourceIndex": 197,
       "sourceImage": "mau-xa-199/anh-197.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "order"
     }
   },
   {
@@ -5153,7 +5351,8 @@
       "sourceIndex": 198,
       "sourceImage": "mau-xa-199/anh-198.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "question"
     }
   },
   {
@@ -5174,7 +5373,8 @@
       "sourceIndex": 199,
       "sourceImage": "mau-xa-199/anh-199.png",
       "sourceStatus": "transcribed",
-      "origin": "TAT – chuyển từ ảnh mẫu"
+      "origin": "TAT – chuyển từ ảnh mẫu",
+      "skill": "wordform"
     }
   }
 ]
