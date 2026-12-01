@@ -1,139 +1,56 @@
 {
-  "total": 6000,
-  "images": 199,
+  "version": "V5-20261202",
+  "total": 6178,
+  "generated": 6000,
+  "sourceImages": 199,
   "sourcePlayable": 178,
-  "generated": 5822,
+  "referenceImages": 21,
   "sourceStatuses": {
-    "transcribed": 171,
+    "transcribed": 170,
     "reference": 21,
     "reconstructed_audio": 6,
-    "adapted": 1
+    "adapted": 2
   },
+  "sourceFilenameMatches": 199,
+  "sourceComparison": "199 ảnh trong ZIP nguồn so với WebP lưu trong TAT: khớp tên, sai khác pixel trung bình sau resize khoảng 0.60/255 do nén ảnh",
   "types": {
-    "sentence_choice": 200,
-    "dialogue_choice": 160,
-    "pronunciation": 200,
-    "order": 1200,
-    "choice": 500,
-    "reading": 100,
-    "knowledge": 350,
-    "picture": 240,
-    "fill": 350,
-    "inline_word": 260,
-    "question_start": 200,
-    "picture_inline": 180,
-    "reading_tf": 100,
-    "sound_match": 300,
-    "reply_choice": 160,
-    "listen_tf": 120,
-    "odd_one_out": 200,
-    "find_error": 220,
-    "phrase_gap": 200,
-    "preposition_choice": 180,
-    "incorrect_sentence": 150,
-    "listen": 160,
-    "listen_choice": 120,
-    "context_choice": 150
+    "listen": 246,
+    "picture": 620,
+    "sound_match": 186,
+    "listen_tf": 240,
+    "order": 1828,
+    "fill": 620,
+    "choice": 960,
+    "picture_inline": 496,
+    "find_error": 155,
+    "odd_one_out": 124,
+    "listen_choice": 240,
+    "knowledge": 279,
+    "sentence_choice": 123,
+    "incorrect_sentence": 61
   },
-  "duplicateKeys": 0,
-  "referenceImages": [
-    {
-      "index": 7,
-      "reason": "Ảnh trùng câu số 6."
-    },
-    {
-      "index": 17,
-      "reason": "Cả It's green và It's yellow đều trả lời đúng câu hỏi màu sắc; ảnh không có dữ kiện phân biệt."
-    },
-    {
-      "index": 27,
-      "reason": "Câu nghe The ____ is long; thiếu âm thanh để phân biệt table, ruler, book, pencil."
-    },
-    {
-      "index": 42,
-      "reason": "Câu nghe hỏi màu cặp sách; không có âm thanh gốc."
-    },
-    {
-      "index": 65,
-      "reason": "Con trỏ che chữ cái cần hỏi; không thể xác định chắc chắn chữ cái gốc."
-    },
-    {
-      "index": 67,
-      "reason": "Câu nghe về nghề nghiệp của bố; không có âm thanh gốc."
-    },
-    {
-      "index": 79,
-      "reason": "Thẻ gốc dùng on the sky, không đúng cách diễn đạt chuẩn in the sky."
-    },
-    {
-      "index": 91,
-      "reason": "Câu nghe chỉ có phần cuối g, không đủ dữ kiện để biết từ."
-    },
-    {
-      "index": 99,
-      "reason": "Ảnh có bàn tròn, không rõ desk hay table; đáp án a lamp và a desk có thể cùng đúng."
-    },
-    {
-      "index": 101,
-      "reason": "Câu nghe Who is Jill? thiếu âm thanh."
-    },
-    {
-      "index": 104,
-      "reason": "Câu nghe chỉ hiện bas, không đủ dữ kiện xác định từ đầy đủ."
-    },
-    {
-      "index": 112,
-      "reason": "Câu nghe I am a ____; thiếu âm thanh gốc."
-    },
-    {
-      "index": 121,
-      "reason": "Ảnh có bảy trẻ em; phương án C và D có thể cùng đúng (bốn bé gái, ba bé trai)."
-    },
-    {
-      "index": 126,
-      "reason": "Câu nghe tên chú chó; không có âm thanh gốc."
-    },
-    {
-      "index": 151,
-      "reason": "Câu nghe Who are in the photo? thiếu âm thanh."
-    },
-    {
-      "index": 154,
-      "reason": "Câu nghe chỉ thấy phần đã nhập wher; không có âm thanh để xác nhận."
-    },
-    {
-      "index": 156,
-      "reason": "Any là đáp án thường gặp, nhưng some cũng có thể dùng trong câu hỏi với ngữ cảnh phù hợp."
-    },
-    {
-      "index": 164,
-      "reason": "Câu hỏi biểu tượng động vật quốc gia không xác định duy nhất giữa rồng và trâu nước."
-    },
-    {
-      "index": 173,
-      "reason": "Câu nghe Where is Mai? thiếu âm thanh."
-    },
-    {
-      "index": 187,
-      "reason": "Câu nghe Are you here with your pa...?, thiếu âm thanh để xác nhận phần còn thiếu."
-    },
-    {
-      "index": 193,
-      "reason": "Câu nghe What are in her room? thiếu âm thanh gốc."
-    }
-  ],
-  "tests": {
-    "randomDraws": 100,
-    "questionsPerDraw": 200,
-    "listeningPerDraw": 24,
-    "renderCases": 202,
-    "renderErrors": 0,
-    "answerFlow": [
-      "choice",
-      "fill",
-      "order"
-    ],
-    "browserNote": "Kiểm thử Chromium bằng HTML nội tuyến; môi trường chặn điều hướng file:// và localhost. Firebase, phát âm thực tế và tải ảnh qua GitHub Pages chưa kiểm thử."
+  "examQuota": {
+    "order": 59,
+    "choice": 31,
+    "picture": 20,
+    "fill": 20,
+    "picture_inline": 16,
+    "knowledge": 9,
+    "sound_match": 6,
+    "find_error": 5,
+    "odd_one_out": 4,
+    "sentence_choice": 4,
+    "incorrect_sentence": 2,
+    "listen": 8,
+    "listen_choice": 8,
+    "listen_tf": 8
   },
-  "verifiedImageFiles": 455
+  "listeningPerExam": 24,
+  "limitations": "Câu mở rộng tạo bằng nhóm mẫu có biến thể; chưa giáo viên thẩm định từng câu; nguồn nghe dùng TTS, không có audio gốc. 21 ảnh chỉ tham khảo.",
+  "selectorTestsPassed": 100,
+  "selectorTestsTotal": 100,
+  "syntaxCheck": "passed",
+  "embeddedJsonMatchesBothFiles": true,
+  "generatedImageFilesUsed": 587,
+  "browserTest": "blocked by local browser policy (ERR_BLOCKED_BY_ADMINISTRATOR); no live Firebase test"
 }
