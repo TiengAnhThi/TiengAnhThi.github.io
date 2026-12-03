@@ -2085,7 +2085,7 @@
     "type": "order",
     "prompt": "Sắp xếp các thẻ thành câu đúng.",
     "answer": "Those are photos and maps.",
-    "explain": "Đọc kỹ đề bài và kiểm tra cấu trúc câu, từ vựng hoặc chính tả.",
+    "explain": "Those là đại từ chỉ định số nhiều; are là động từ to be. Maps (bản đồ) và photos (ảnh) là hai danh từ nối bằng and, có thể đổi thứ tự mà không đổi nghĩa.",
     "sampleImageNo": 76,
     "bankId": "TAT3GOC-076",
     "origin": "Câu gốc từ 199 ảnh lớp 3 cấp trường do người dùng cung cấp; đáp án TAT đối chiếu ảnh, chưa xác minh chính thức.",
@@ -2108,17 +2108,25 @@
         "are",
         "and",
         "maps",
-        "photos."
-      ]
+        "photos"
+      ],
+      "alternatives": [
+        "Those are maps and photos."
+      ],
+      "explain": "Those là đại từ chỉ định số nhiều; are là động từ to be. Maps (bản đồ) và photos (ảnh) là hai danh từ nối bằng and, có thể đổi thứ tự mà không đổi nghĩa.",
+      "explanation": "Those là đại từ chỉ định số nhiều; are là động từ to be. Maps (bản đồ) và photos (ảnh) là hai danh từ nối bằng and, có thể đổi thứ tự mà không đổi nghĩa."
     },
     "parts": [
       "Those",
       "are",
       "and",
-      "maps.",
+      "maps",
       "photos"
     ],
-    "originalTileNote": "Ảnh mẫu có dấu chấm ở thẻ “photos.” khiến không thể xếp đúng câu; TAT chuyển dấu chấm sang thẻ “maps.” để học sinh có thể làm bài theo đáp án."
+    "originalTileNote": "TAT bỏ dấu chấm trên thẻ cuối để chấp nhận cả hai thứ tự danh từ đúng; ảnh mẫu giữ nguyên.",
+    "acceptedAnswers": [
+      "Those are maps and photos."
+    ]
   },
   {
     "type": "fill",

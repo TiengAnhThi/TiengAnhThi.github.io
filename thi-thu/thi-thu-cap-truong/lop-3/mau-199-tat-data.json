@@ -1050,8 +1050,13 @@
         "are",
         "and",
         "maps",
-        "photos."
-      ]
+        "photos"
+      ],
+      "alternatives": [
+        "Those are maps and photos."
+      ],
+      "explain": "Those là đại từ chỉ định số nhiều; are là động từ to be. Maps (bản đồ) và photos (ảnh) là hai danh từ nối bằng and, có thể đổi thứ tự mà không đổi nghĩa.",
+      "explanation": "Those là đại từ chỉ định số nhiều; are là động từ to be. Maps (bản đồ) và photos (ảnh) là hai danh từ nối bằng and, có thể đổi thứ tự mà không đổi nghĩa."
     },
     {
       "number": 77,

@@ -15,7 +15,7 @@ const currentQ=()=>questions[cur];
 const currentA=()=>answers[cur];
 function countLocked(){return answers.filter(a=>a.locked).length;}
 function response(i){const q=questions[i],a=answers[i];return q.mode==='order'?a.picked.map(j=>q.tiles[j]).join(' '):a.value;}
-function correct(i){const q=questions[i];if(!answers[i].locked)return null;const v=response(i);return [q.answer,...(q.alternatives||[])].some(expected=>normalize(v)===normalize(expected));}
+function correct(i){const q=questions[i];if(!answers[i].locked)return null;const v=response(i);return [q.answer,...(q.alternatives||[]),...(q.acceptedAnswers||[])].some(expected=>normalize(v)===normalize(expected));}
 function tally(){let answered=0,correctCount=0;for(let i=0;i<questions.length;i++){if(answers[i].locked){answered++;if(correct(i))correctCount++;}}return {answered,correct:correctCount,wrong:answered-correctCount,unanswered:questions.length-answered,reference:references.length};}
 function save(){try{localStorage.setItem(STORAGE,JSON.stringify({version:3,answers,updatedAt:new Date().toISOString(),finished}));}catch(_){}}
 function setStatus(s,warn=false){const el=$('answerStatus');el.textContent=s;el.className='answer-status'+(warn?' warn':'');}

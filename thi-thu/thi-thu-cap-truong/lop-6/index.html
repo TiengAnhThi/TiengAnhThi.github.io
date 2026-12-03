@@ -351,109 +351,47 @@ img.emoji{height:1em;width:1em;margin:0 .04em;vertical-align:-0.12em}
 'use strict';
 
 /* TAT: Phần phân tích BỔ SUNG; không thay thế lời giải hiện có. */
-function tatPhanTichBoSung(q){
- if(!q||q.type!=='order')return '';
- const sentence=String(q.answer||'').trim().replace(/[.!?]+$/,'');
- const words=sentence.split(/\s+/).filter(Boolean);
- if(words.length<2)return '';
- const low=words.map(x=>x.toLowerCase());
- const be=['am','is','are','was','were'];
- const aux=['do','does','did','can','could','will','would','should','must','have','has'];
- const verbs=['ride','rides','play','plays','go','goes','study','studies','read','reads','wash','washes','watch','watches','like','likes','eat','eats','drink','drinks','have','has','live','lives','visit','visits','help','helps','walk','walks','run','runs','get','gets','make','makes','take','takes','see','sees','want','wants','love','loves','speak','speaks','learn','learns','listen','listens','write','writes','buy','buys','work','works','clean','cleans','cook','cooks','sleep','sleeps','sit','sits','stand','stands','open','opens','close','closes','draw','draws','sing','sings','dance','dances','swim','swims'];
- const times=['right now','at the moment','on sundays','on mondays','on tuesdays','on wednesdays','on thursdays','on fridays','on saturdays','after school','before school','every day','every morning','every afternoon','every evening','every night','last night','last week','next week','in the morning','in the afternoon','in the evening','today','tomorrow','yesterday','now'];
- let time='';let core=sentence;
- for(const t of times.sort((a,b)=>b.length-a.length))if(core.toLowerCase().endsWith(' '+t)){time=core.slice(-t.length);core=core.slice(0,-t.length).trim();break;}
- let w=core.split(/\s+/);let l=w.map(x=>x.toLowerCase());
- let question=/\?$/.test(String(q.answer||''));
- let wh=/^(what|where|when|why|who|how|which|whose)$/i.test(w[0]||'');
- let start=0, subject='',helper='',verb='',object='',freq='';
- if(question && (wh||aux.includes(l[0])||be.includes(l[0]))){
-   let lead=wh?1:0;let h=l[lead];
-   if(aux.includes(h)||be.includes(h)){
-     helper=w[lead];subject=w[lead+1]||'';start=lead+2;
-     if(wh)helper=w[0]+' + '+helper;
-   }else return '';
- }else{
-   let vi=l.findIndex((x,i)=>i>0&&(be.includes(x)||aux.includes(x)||verbs.includes(x)||/ing$/.test(x)||/ed$/.test(x)));
-   if(vi<1)return '';
-   subject=w.slice(0,vi).join(' ');start=vi;
+function tatExpected(q){return [q.answer,...(Array.isArray(q.acceptedAnswers)?q.acceptedAnswers:[]),...(Array.isArray(q.alternatives)?q.alternatives:[])];}
+function tatAnswerMatches(q,value){return tatExpected(q).some(a=>norm(value)===norm(a));}
+function tatGrammarLines(q){
+ const a=String(q.answer||'').trim(), lines=[];
+ const add=(s)=>lines.push(s);
+ // Explicit, high-confidence patterns; do not parse unknown structures by guessing.
+ if(/^Where are your mom and dad\?\s*[-–—]\s*They are in the living room\.?$/i.test(a)){
+  add('Câu hỏi: Where + are + your mom and dad?');add('Where – từ để hỏi nơi chốn; are – động từ to be; your mom and dad – chủ ngữ. Your là từ hạn định sở hữu, không phải động từ.');add('Câu trả lời: They (chủ ngữ) + are (to be) + in the living room (cụm giới từ chỉ nơi chốn).');return lines;
  }
- if(!subject)return '';
- if(!question){
-   if(be.includes(l[start])||aux.includes(l[start])){helper=w[start++];if(['not',"n't"].includes(l[start]))helper+=' '+w[start++];}
- }
- if(['always','usually','often','sometimes','never'].includes(l[start]))freq=w[start++];
- if(!question && helper && ['always','usually','often','sometimes','never'].includes(l[start]))freq=w[start++];
- if(w[start])verb=w[start++];
- if(verb.toLowerCase()==='not'&&w[start]){helper+=' not';verb=w[start++];}
- if(!verb && helper && be.includes(helper.toLowerCase()))verb=helper,helper='';
- if(!verb)return '';
- object=w.slice(start).join(' ');
- let form='S + V + (O) + (thời gian)';
- if(/\b(am|is|are)\b/i.test(helper)&&/ing$/i.test(verb))form='S + am/is/are + V-ing + (O) + (thời gian)';
- else if(/\b(do|does|did)\s+not\b/i.test(helper))form='S + do/does/did not + V nguyên mẫu + (O) + (thời gian)';
- else if(question)form=wh?'Từ để hỏi + trợ động từ/to be + S + V + (phần còn lại)?':'Trợ động từ/to be + S + V + (phần còn lại)?';
- else if(be.includes(verb.toLowerCase()))form='S + am/is/are + bổ ngữ + (thời gian)';
- else if(freq)form='S + trạng từ tần suất + V + (O) + (thời gian)';
- const lines=['📘 PHÂN TÍCH BỔ SUNG','Công thức tổng quát: '+form,'S – Chủ ngữ: '+subject+' (người/vật được nói đến).'];
- if(helper)lines.push('Trợ động từ / to be: '+helper+'.');
- if(freq)lines.push('Trạng từ tần suất: '+freq+'.');
- lines.push('V – Động từ: '+verb+'.');
- if(object)lines.push((be.includes(verb.toLowerCase())?'Bổ ngữ: ':'O / phần bổ sung: ')+object+'.');
- if(time)lines.push('Cụm từ chỉ thời gian: '+time+'.');
- lines.push('Áp dụng: '+[subject,helper,freq,verb,object,time].filter(Boolean).join(' + ')+'.');
- lines.push('Ghi nhớ: S = chủ ngữ; V = động từ; O = tân ngữ. Không phải câu nào cũng có tân ngữ.');
- return lines.join('\n');
+ let m=a.match(/^(My [a-z ]+) (is|are) (new|old|big|small|long|short|clean) and (new|old|big|small|long|short|clean)\.?$/i);
+ if(m){add('Cấu trúc: S + to be + tính từ + and + tính từ.');add('S – Chủ ngữ: '+m[1]+'.');add('V – Động từ to be: '+m[2]+'.');add('Bổ ngữ: '+m[3]+' and '+m[4]+'. Cả hai là tính từ miêu tả chủ ngữ; không phải động từ hay tân ngữ.');return lines;}
+ m=a.match(/^((?:This is|Meet) [A-Z][a-z]+)\. (He|She) is my (father|mother|brother|sister|grandfather|grandmother|cousin|friend|uncle|aunt)\.$/);
+ if(m){add(m[1].startsWith('Meet ')?'Meet + tên: câu giới thiệu người, động từ meet ở dạng nguyên mẫu.':'This is + tên: giới thiệu người.');add(m[2]+' – chủ ngữ; is – động từ to be; my '+m[3]+' – cụm danh từ làm bổ ngữ. My là từ hạn định sở hữu.');return lines;}
+ m=a.match(/^(Those|These) are (maps and photos|photos and maps|my pens and pencils|my pencils and pens)\.?$/i);
+ if(m){add(m[1]+' – đại từ chỉ định số nhiều, làm chủ ngữ; are – động từ to be; '+m[2]+' – cụm danh từ làm bổ ngữ.');return lines;}
+ m=a.match(/^(He|She|I|[A-Z][a-z]+|The little boy) (am|is|are) (\w+) years old\.?$/);
+ if(m){add('Cấu trúc hỏi/giới thiệu tuổi: S + to be + số tuổi + years old.');add('Chủ ngữ: '+m[1]+'; động từ to be: '+m[2]+'; bổ ngữ chỉ tuổi: '+m[3]+' years old.');return lines;}
+ m=a.match(/^(Is|Are) (your [a-z ]+?) (in|on|under|near|behind|next to) (the [a-z ]+)\?$/i);
+ if(m){add('Câu hỏi Yes/No với to be: '+m[1]+' + '+m[2]+' + '+m[3]+' '+m[4]+'?');add(m[2]+' – chủ ngữ; '+m[1]+' – động từ to be; '+m[3]+' '+m[4]+' – cụm giới từ chỉ vị trí.');return lines;}
+ m=a.match(/^(Do|Does) (I|you|we|they|he|she|[A-Z][a-z]+) like ([a-z]+)\?$/);
+ if(m){add('Câu hỏi hiện tại đơn: '+m[1]+' (trợ động từ) + '+m[2]+' (chủ ngữ) + like (động từ nguyên mẫu) + '+m[3]+'?');return lines;}
+ m=a.match(/^There (is|are) (.+?) (in|on|under|next to) (the [a-z ]+)\.?$/i);
+ if(m&&!/\band\b/.test(m[2])){add('Cấu trúc chỉ sự tồn tại: There + '+m[1]+' + '+m[2]+' + '+m[3]+' '+m[4]+'.');add('There is dùng với danh từ số ít hoặc không đếm được; there are dùng với danh từ số nhiều.');return lines;}
+ return lines;
 }
-
+function tatPhanTichBoSung(q){if(!q||q.type!=='order')return '';const lines=tatGrammarLines(q);return lines.length?['📘 PHÂN TÍCH BỔ SUNG',...lines].join('\n'):'';}
+function tatOrderNote(q){const a=String(q.answer||'').trim();const variants=tatExpected(q).slice(1).filter(x=>typeof x==='string'&&x.trim()&&x!==a);return variants.length?' Cách xếp khác cũng được chấp nhận: '+[...new Set(variants)].join(' / '):'';}
 function ioeGiaiThichSapXep(q){
- const a=String(q.answer||'').trim();
- if(!a)return 'Ghép các từ thành một câu hoàn chỉnh, đặt chủ ngữ trước động từ và kiểm tra dấu câu.';
- const low=a.toLowerCase();
- const parts=[];
- const add=(x)=>{if(!parts.includes(x))parts.push(x)};
- const isQuestion=/\?$/.test(a);
- const who=/^(what|where|when|why|who|whose|which|how)\b/i.test(a);
- if(who)add('Từ để hỏi đứng đầu câu; tiếp theo là trợ động từ hoặc động từ to be, rồi đến chủ ngữ và phần còn lại.');
- else if(/^(do|does|did|is|are|am|can|could|will|would|should|have|has)\b/i.test(a)&&isQuestion)add('Đây là câu hỏi: đưa trợ động từ hoặc động từ to be lên trước chủ ngữ.');
- else if(/^(please |don't |do not |let's |open |close |look |listen |put |stand |sit )/i.test(a))add('Đây là câu yêu cầu hoặc mệnh lệnh: bắt đầu bằng động từ hoặc từ chỉ dẫn.');
- else add('Đặt chủ ngữ (người hoặc vật được nói đến) trước cụm động từ.');
- if(/\b(always|usually|often|sometimes|never)\b/i.test(a))add('Trạng từ chỉ tần suất như usually (thường) đứng trước động từ thường, nhưng đứng sau am/is/are.');
- if(/\b(am|is|are)\s+\w+ing\b/i.test(a))add('Thì hiện tại tiếp diễn: am/is/are + động từ thêm -ing, diễn tả hành động đang xảy ra.');
- else if(/\b(don't|doesn't|do not|does not)\b/i.test(a))add('Câu phủ định hiện tại đơn dùng do not/does not + động từ nguyên mẫu.');
- else if(/\b(he|she|it|my brother|my sister|my mother|my father|lan|nam|mai)\b/i.test(a)&&/\b(plays|washes|watches|reads|goes|does|has|likes|studies)\b/i.test(a))add('Chủ ngữ ngôi thứ ba số ít ở hiện tại đơn thường làm động từ thêm -s hoặc -es.');
- if(/\b(taller|shorter|bigger|smaller|older|younger|better|more\s+\w+)\s+than\b/i.test(a))add('Cấu trúc so sánh hơn: tính từ so sánh + than (hơn).');
- if(/\b(after school|before dinner|every day|every morning|every evening|on sundays|at the moment|right now|tomorrow|yesterday)\b/i.test(a))add('Cụm từ chỉ thời gian thường đặt ở cuối câu để cho biết khi nào hành động diễn ra.');
- if(/\b(in|on|under|behind|between|next to|near|at)\b/i.test(a))add('Giữ giới từ chỉ nơi chốn hoặc thời gian đi cùng cụm danh từ phía sau nó.');
- const dict={
-  'my brother':'anh trai tôi','my sister':'chị/em gái tôi','my mother':'mẹ tôi','my father':'bố tôi','my best friend':'bạn thân nhất của tôi','i':'tôi','we':'chúng tôi','they':'họ','he':'cậu ấy','she':'cô ấy',
-  'usually':'thường','always':'luôn luôn','often':'thường xuyên','sometimes':'đôi khi','never':'không bao giờ',
-  'washes the dishes':'rửa bát','does my homework':'làm bài tập về nhà','do my homework':'làm bài tập về nhà','plays badminton':'chơi cầu lông','reads comics':'đọc truyện tranh','watches cartoons':'xem phim hoạt hình','goes to school':'đi học','after school':'sau giờ học','before dinner':'trước bữa tối','every day':'mỗi ngày','tomorrow':'ngày mai','right now':'ngay lúc này','at the moment':'lúc này','on sundays':'vào các ngày Chủ nhật',
-  'is playing badminton':'đang chơi cầu lông','is reading comics':'đang đọc truyện tranh','is studying english':'đang học tiếng Anh','wants to':'muốn','does not':'không','do not':'không','my house':'nhà tôi','the library':'thư viện','the park':'công viên','near':'gần','between':'ở giữa','and':'và','is':'là/ở','are':'là/ở','the computer room':'phòng máy tính'};
- let translated='';
- let rest=low.replace(/[.!?]+$/,'').trim();
- const keys=Object.keys(dict).sort((x,y)=>y.length-x.length);
- const tokens=[];
- while(rest){let match=keys.find(k=>rest===k||rest.startsWith(k+' '));if(match){tokens.push(dict[match]);rest=rest.slice(match.length).trim()}else{const m=rest.match(/^\S+/);if(!m)break;tokens.push(null);rest=rest.slice(m[0].length).trim()}}
- if(tokens.length&&tokens.every(Boolean))translated=' Nghĩa gần đúng: '+tokens.join(' ')+'.';
- const old=String(q.explain||'').trim();
- const specific=old&& !/^(sắp xếp đúng|trật tự câu đúng|xếp từ theo thứ tự|sắp xếp các từ)/i.test(old) && old!==a ? ' Ghi nhớ thêm: '+old : '';
- return 'Câu đúng: '+a+'. '+parts.join(' ')+translated+specific;
+ const a=String(q.answer||'').trim();let note=String(q.explain||q.explanation||'').trim();
+ if(note.includes('Câu đúng: '+a))note=note.replace('Câu đúng: '+a,'').replace(/^\s*\.?\s*/,'').trim();
+ if(/^(Đọc kỹ đề bài|Sắp xếp đúng|Trật tự câu đúng|Xếp từ theo thứ tự|Sắp xếp các từ|Chú ý thứ tự từ|Chú ý trật tự từ và cụm từ|Giữ các cụm từ có nghĩa)/i.test(note))note='';
+ // Prefer explicit bank explanation; do not manufacture an analysis for an unknown pattern.
+ return 'Câu đúng: '+a+(/[.!?]$/.test(a)?'':'.')+(note?' '+note:'')+tatOrderNote(q)+(note||tatGrammarLines(q).length?'':' Chưa có phân tích ngữ pháp riêng đã được kiểm chứng cho câu này.');
 }
 
 function ioeGiaiThichTiengViet(q){
- if(q && q.type==='order') return ioeGiaiThichSapXep(q);
- const t=String(q.explain||'');
- if (/[À-ỹ]/.test(t)) return t;
- const s=t.toLowerCase();
- if(s.includes('present simple'))return 'Thì hiện tại đơn: chú ý chủ ngữ và dạng động từ phù hợp.';
- if(s.includes('present continuous'))return 'Thì hiện tại tiếp diễn: am/is/are + động từ thêm -ing.';
- if(s.includes('past simple'))return 'Thì quá khứ đơn: dùng dạng quá khứ của động từ.';
- if(q.type==='order')return 'Xếp từ theo thứ tự đúng trong câu tiếng Anh: chủ ngữ, động từ và phần bổ sung.';
- if(q.type==='listen')return 'Nghe từ khóa trong câu và viết đúng chính tả.';
- if(q.type==='picture')return 'Quan sát hình và chọn từ tiếng Anh có nghĩa tương ứng.';
- if(q.type==='fill')return 'Dựa vào nghĩa và ngữ pháp của câu để chọn từ phù hợp.';
- return 'Dựa vào nghĩa của câu và quy tắc ngữ pháp để xác định đáp án đúng.';
+ if(q.type==='order')return ioeGiaiThichSapXep(q);
+ const t=String(q.explain||q.explanation||'').trim();
+ if(t&&!/^(Đọc kỹ đề bài và kiểm tra|Dựa vào nghĩa của câu và quy tắc ngữ pháp)/i.test(t))return t;
+ if(['picture_inline','cartoon_fill','animal_spelling','inline_word','phrase_gap','context_spelling','age_picture_gap'].includes(q.type)&&typeof q.before==='string')return 'Câu hoàn chỉnh: '+q.before+q.answer+(q.after||'')+' Phần cần điền: '+q.answer+'.';
+ return 'Chưa có lời giải chi tiết đã được kiểm chứng cho câu này. Đối chiếu đáp án hiển thị và dữ kiện đề bài.';
 }
 
 // Năm học tại Việt Nam bắt đầu từ tháng 9 và kết thúc vào tháng 8.
@@ -857,7 +795,7 @@ function tatUsesPromptBlankInput(q){
  return !!q && (q.type==='fill' || q.type==='listen') && /_{2,}/.test(String(q.prompt||''));
 }
 // Limit the editable portion to the answer length (including spaces in phrases).
-function tatEntryMaxLength(q){return String(q.answer).length;}
+function tatEntryMaxLength(q){return Math.max(...tatExpected(q).map(a=>String(a).length));}
 function tatPromptBlankSize(q){return tatEntryMaxLength(q);}
 function tatRenderPromptBlank(q,value){
  const m=String(q?.prompt||'').match(/^(.*?)(_{2,})(.*)$/s);
@@ -958,7 +896,7 @@ function speak(){let q=questions[current];if(q?.restoredAudio){tatPlayRestoredAu
 function norm(s){return String(s).normalize('NFKC').trim().toLowerCase().replace(/[‘’‛`´＇ʼ]/g,"'").replace(/\s+([,;:.!?])/g,'$1').replace(/\s+/g,' ').replace(/[.!?]+$/,'').trim()}function answerText(q){return isChoice(q)?`${'ABCD'[q.answer]}. ${tatOptionText(q,q.answer)}`:q.type==='inline_word'?`${q.answer.toUpperCase()} — ${q.word}`:(q.type==='picture_inline'||q.type==='cartoon_fill'||q.type==='animal_spelling')?`${q.answer.toUpperCase()} — ${q.before}${q.answer}${q.after}`:tatUsesPromptBlankInput(q)?String(q.prompt||'').replace(/_{2,}/,String(q.answer||'')):q.answer}
 function tatSentenceEdit(input){
  const q=questions[current];if(!q||!['inline_word','picture_inline','cartoon_fill','phrase_gap','animal_spelling','age_picture_gap','context_spelling'].includes(q.type)||q.submitted)return;
- const clean=String(input.value||'').replace(/[^A-Za-z]/g,'').toUpperCase().slice(0,q.missing);
+ const clean=String(input.value||'').replace(q.type==='phrase_gap'?/[^A-Za-z ]/g:/[^A-Za-z]/g,'').toUpperCase().slice(0,q.missing);
  input.value=clean;typed=clean;q.draft=clean;
 }
 function tatOpenReadingZoom(){
@@ -973,7 +911,7 @@ function tatUnscrambleEdit(input){
  if(input.value!==clean)input.value=clean;
  typed=clean;q.draft=clean;
 }
-function saveCurrent(){if(finished)return;let q=questions[current];if(q.submitted)return;let value=q.type==='order'?[...selection]:isChoice(q)?chosen:typed;let complete=q.type==='order'?selection.length===q.parts.length:isChoice(q)?chosen!==null:(['unscramble','inline_word','picture_inline','cartoon_fill','phrase_gap','animal_spelling','age_picture_gap','context_spelling'].includes(q.type))?String(value).length===q.missing:String(value).trim()!=='';if(['unscramble','inline_word','picture_inline','cartoon_fill','phrase_gap','animal_spelling','age_picture_gap','context_spelling'].includes(q.type)||tatUsesPromptBlankInput(q))q.draft=complete?'':String(value||'');q.user=complete?value:null;q.submitted=complete;q.correct=complete&&(isChoice(q)?value===q.answer:q.type==='order'?norm(selection.map(i=>q.tiles[i].text).join(' '))===norm(q.answer):norm(value)===norm(q.answer));updateScore();}
+function saveCurrent(){if(finished)return;let q=questions[current];if(q.submitted)return;let value=q.type==='order'?[...selection]:isChoice(q)?chosen:typed;let complete=q.type==='order'?selection.length===q.parts.length:isChoice(q)?chosen!==null:(['unscramble','inline_word','picture_inline','cartoon_fill','phrase_gap','animal_spelling','age_picture_gap','context_spelling'].includes(q.type))?(String(value).length===q.missing||tatAnswerMatches(q,value)):String(value).trim()!=='';if(['unscramble','inline_word','picture_inline','cartoon_fill','phrase_gap','animal_spelling','age_picture_gap','context_spelling'].includes(q.type)||tatUsesPromptBlankInput(q))q.draft=complete?'':String(value||'');q.user=complete?value:null;q.submitted=complete;q.correct=complete&&(isChoice(q)?value===q.answer:q.type==='order'?tatAnswerMatches(q,selection.map(i=>q.tiles[i].text).join(' ')):tatAnswerMatches(q,value));updateScore();}
 function updateScore(){const el=$('liveScore');if(el)el.textContent=questions.filter(q=>q.correct).length*10;}
 /* ANSWER: nút xác nhận đáp án cho tất cả các cấp và lớp.
    Chuyển câu chỉ lưu bản nháp; không khóa đáp án khi rời ô nhập. */
@@ -1496,4 +1434,5 @@ function finish(auto){tatStopRestoredAudio();if(finished)return;if(!auto&&!confi
  $('wrongReview').innerHTML=wrong.length?wrong.map(entry=>itemHtml(entry,false)).join(''):'<p class="review-empty">🎉 Không có câu trả lời sai!</p>';
  $('tatCorrectCount').textContent=right.length;$('tatWrongCount').textContent=wrong.length;
  tatSwitchResultTab(wrong.length?'wrong':'correct');$('result').classList.remove('hidden');$('reviewActions').classList.remove('hidden');tatBeginResultView();if(window.ioeSaveResult)window.ioeSaveResult({score:ok*10,correct:ok,answered:done,total:questions.length,mode:tatExamMode==='original'?'grade6-original175-integrated':'grade6-trial6000',finishedAt:new Date().toISOString()})}
-</script><script type="module" src="./ioe-auth.js"></script><div id="tatReadingZoom" class="tat-reading-zoom-overlay hidden" role="dialog" aria-modal="true" aria-label="Đọc đoạn văn phóng to" onclick="if(event.target===this)tatCloseReadingZoom()"><div class="tat-reading-zoom-box"><button type="button" class="tat-reading-close" onclick="tatCloseReadingZoom()">✕ Đóng</button><p id="tatReadingZoomText" lang="en"></p></div></div><div id="tatPictureZoom" class="tat-picture-overlay hidden" role="dialog" aria-modal="true" aria-label="Phóng to hình minh họa" onclick="if(event.target===this)tatClosePictureZoom()"><div class="tat-picture-dialog"><button onclick="tatClosePictureZoom()" type="button" aria-label="Đóng phóng to">✕</button><span id="tatZoomEmoji" aria-hidden="true"></span><p>Hình phóng to</p></div></div><div id="tatSceneZoom" class="tat-zoom-overlay hidden" role="dialog" aria-modal="true" aria-label="Phóng to hình minh họa" onclick="if(event.target===this)tatCloseSceneZoom()"><div class="tat-zoom-dialog"><button type="button" class="tat-zoom-close" onclick="tatCloseSceneZoom()" aria-label="Đóng">✕</button><div id="tatSceneZoomContent"></div></div></div></body></html>
+</script><script type="module" src="./ioe-auth.js"></script><div id="tatReadingZoom" class="tat-reading-zoom-overlay hidden" role="dialog" aria-modal="true" aria-label="Đọc đoạn văn phóng to" onclick="if(event.target===this)tatCloseReadingZoom()"><div class="tat-reading-zoom-box"><button type="button" class="tat-reading-close" onclick="tatCloseReadingZoom()">✕ Đóng</button><p id="tatReadingZoomText" lang="en"></p></div></div><div id="tatPictureZoom" class="tat-picture-overlay hidden" role="dialog" aria-modal="true" aria-label="Phóng to hình minh họa" onclick="if(event.target===this)tatClosePictureZoom()"><div class="tat-picture-dialog"><button onclick="tatClosePictureZoom()" type="button" aria-label="Đóng phóng to">✕</button><span id="tatZoomEmoji" aria-hidden="true"></span><p>Hình phóng to</p></div></div><div id="tatSceneZoom" class="tat-zoom-overlay hidden" role="dialog" aria-modal="true" aria-label="Phóng to hình minh họa" onclick="if(event.target===this)tatCloseSceneZoom()"><div class="tat-zoom-dialog"><button type="button" class="tat-zoom-close" onclick="tatCloseSceneZoom()" aria-label="Đóng">✕</button><div id="tatSceneZoomContent"></div></div></div><script>document.documentElement.dataset.tatAnswerFix="20261203";</script>
+</body></html>

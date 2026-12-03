@@ -1083,7 +1083,7 @@
         "are",
         "my",
         "pens and",
-        "pencils."
+        "pencils"
       ],
       "answer": "These are my pens and pencils.",
       "explain": "Câu đúng: These are my pens and pencils. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
@@ -1095,7 +1095,10 @@
       "sourceStatus": "transcribed",
       "grade": 3,
       "examLevel": "cap-xa-phuong",
-      "isOriginal": true
+      "isOriginal": true,
+      "acceptedAnswers": [
+        "These are my pencils and pens."
+      ]
     }
   },
   {
@@ -5067,7 +5070,7 @@
         "the living room."
       ],
       "answer": "Where are your mom and dad? - They are in the living room.",
-      "explain": "Câu đúng: Where are your mom and dad? - They are in the living room. Chú ý thứ tự từ, chủ ngữ và động từ trong câu.",
+      "explain": "Where hỏi nơi chốn; are đứng trước chủ ngữ your mom and dad. Your là từ hạn định sở hữu. Câu trả lời dùng They + are + in the living room.",
       "bankId": "TAT-XA3-GOC-190",
       "sourceImage": "mau-xa-199/anh-190.webp",
       "sourceIndex": 190,

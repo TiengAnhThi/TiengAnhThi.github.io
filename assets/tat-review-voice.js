@@ -56,53 +56,20 @@ function evidence(q,a){
  return best;
 }
 function concise(q,fallback=''){
- q=q||{};const a=key(q),p=clean(q.prompt),t=clean(q.explain),type=q.type||'';
- const correct=a?`Đáp án là ${quote(a)}.`:'';
- const prep=prepRule(p,a);if(prep)return prep;
- if(type==='order'){
-  let rule=sentenceRule(a);
-  if(!rule&&/\b(?:always|usually|often|sometimes|never)\b/i.test(a)&&!a.endsWith('?'))rule='Chú ý vị trí trạng từ chỉ tần suất trong câu.';
-  if(!rule&&/\?$/.test(a))rule='Đặt các cụm từ theo trật tự của câu hỏi, giữ nguyên các cụm có nghĩa.';
-  if(!rule)rule='Giữ các cụm từ có nghĩa đi cùng nhau và sắp xếp theo câu hoàn chỉnh.';
-  return `Câu đúng: ${end(a)} ${rule}`;
+ q=q||{};const a=key(q),p=clean(q.prompt),t=clean(q.explain),type=q.type||'',f=clean(fallback);
+ if(type==='order')return f||('Câu đúng: '+end(a)+'. Chưa có phân tích cấu trúc riêng đã được kiểm chứng.');
+ // Only display the stored, question-specific explanation. Avoid guessing a grammatical rule from a keyword.
+ const note=!generic(t)?end(t):'';
+ let full='';
+ if(typeof q.answer==='string'&&typeof q.before==='string'&&typeof q.after==='string')full=q.before+q.answer+q.after;
+ else if(typeof q.answer==='string'&&['fill','listen'].includes(type)&&(p.match(/_{2,}/g)||[]).length===1)full=p.replace(/_{2,}/,()=>q.answer);
+ if(full&&!/^(?:unscramble|give the correct form|complete the comparative|complete the missing|rewrite)/i.test(full)){
+  const completed='Câu hoàn chỉnh: '+end(full);
+  return [note,completed].filter(Boolean).join(' ');
  }
- // Các mẫu lời giải tiếng Anh ngắn có sẵn trong ngân hàng.
- const translations=[
-  [/^capable of\s*\+\s*v-ing/i,'Capable of nghĩa là có khả năng làm gì. Sau of dùng động từ thêm đuôi ing.'],
-  [/^enjoy\s*\+\s*v-ing/i,'Enjoy nghĩa là thích. Sau enjoy dùng động từ thêm đuôi ing.'],
-  [/^mind\s*\+\s*v-ing/i,'Sau mind dùng động từ thêm đuôi ing.'],
-  [/^suggest\s*\+\s*v-ing/i,'Suggest nghĩa là đề nghị. Trong cấu trúc này, sau suggest dùng động từ thêm đuôi ing.'],
-  [/^aim\s*\+\s*to-infinitive/i,'Aim to nghĩa là đặt mục tiêu làm gì. Sau to dùng động từ nguyên mẫu.'],
-  [/^not only\s*\.\.\.\s*but also/i,'Not only ... but also ... nghĩa là không những ... mà còn ...'],
-  [/^yes, it is\.?$/i,'Câu hỏi với Is this hoặc Is that được trả lời khẳng định bằng Yes, it is.'],
-  [/^do you have\b.*yes, i do/i,'Câu hỏi Do you have nghĩa là bạn có không. Trả lời khẳng định bằng Yes, I do.'],
-  [/^is this\b/i,'Is this dùng để hỏi đây có phải là một người hoặc vật nào đó không.']
- ];
- for(const [re,vi] of translations)if(re.test(t))return vi;
- if(/^\d+\s*\+\s*\d+\s*=\s*\d+\.?$/.test(t))return 'Cộng hai số theo đề bài: '+end(t.replace('+',' cộng ').replace('=',' bằng ').replace(/\s+/g,' '));
- // Ưu tiên lời giải cụ thể đã có, kể cả các cụm từ tiếng Anh ngắn.
- if(!generic(t))return end(t);
- if(['reading','reading_tf','listen','listen_choice','listen_tf','listen_pair','listen_not'].includes(type)){
-  const e=evidence(q,a);const tf=/^(true|false)$/i.test(a);
-  const label=tf?(a.toLowerCase()==='true'?'Nhận định đúng.':'Nhận định sai.'):correct;
-  if(e)return `${label} Chi tiết để đối chiếu trong ${q.speech?'lời nghe':'đoạn văn'}: ${quote(e)}.`;
-  return `${label} ${q.speech||q.passage?'Đối chiếu với nội dung được cung cấp.':'Chưa có đủ dữ kiện dạng chữ để giải thích cụ thể hơn.'}`;
- }
- if(type==='dialogue_choice'||type==='reply_choice'){
-  const question=[p,a].map(x=>x.match(/\b(?:how many|how old|how often|what time|what colou?r|where|when|who|why|what)\b[^?]*\?/i)?.[0]).find(Boolean);
-  const rule=question&&sentenceRule(question);if(rule)return `${rule} ${correct}`;
- }
- if(type==='incorrect_sentence'&&q.correction){const r=sentenceRule(q.correction);return `Câu cần sửa là ${quote(a)}. Sửa thành ${quote(q.correction)}. ${r}`.trim();}
- if(type==='sentence_choice'){const r=sentenceRule(a);if(r)return `${r} Câu đúng: ${end(a)}`;}
- if(type==='incorrect_sentence'){
-  const r=a.match(/^There (is|are) (a|an|one|two|three|four|five|six|seven|eight|nine|ten)\b/i);
-  if(r){const plural=!/^(a|an|one)$/i.test(r[2]);if((r[1].toLowerCase()==='is')===plural)return `Câu sai ở ${r[1]}. Dùng ${plural?'are với danh từ số nhiều':'is với một người hoặc vật'}. Sửa thành ${quote(a.replace(/^There (is|are)/i,'There '+(plural?'are':'is')))}.`;}
- }
- if(type==='picture'||type==='picture4'||type==='command_picture')return `Hình hoặc yêu cầu trong đề tương ứng với ${quote(a)}.`;
- if(typeof q.answer==='string'&&q.before!==undefined&&q.after!==undefined){return `Điền ${quote(a)}. ${q.word?'Từ hoàn chỉnh là '+quote(q.word)+'.':'Câu hoàn chỉnh: '+end(q.before+a+q.after)}`;}
- if(typeof q.answer==='string'&&/_{2,}/.test(p))return `Điền ${quote(a)}. Câu hoàn chỉnh: ${end(p.replace(/_{2,}/,a))}`;
- const f=clean(fallback);if(!generic(f)&&f!==t)return end(f);
- return `${correct} Lời giải chi tiết cho câu này chưa có đủ dữ kiện để nêu quy tắc cụ thể.`.trim();
+ if(note)return note;
+ if(f&&!generic(f))return f;
+ return 'Chưa có lời giải chi tiết đã được kiểm chứng cho câu này. Đối chiếu đáp án và dữ kiện đề bài.';
 }
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function html(q,fallback,format){const t=concise(q,fallback);return `<div class="tat-review-voice"><p><b>Giải thích:</b> <span class="tat-review-voice-text">${format?format(t):esc(t)}</span></p></div>`;}
