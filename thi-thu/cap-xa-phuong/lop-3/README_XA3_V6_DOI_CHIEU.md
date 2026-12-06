@@ -1,0 +1,8 @@
+# TAT lớp 3 cấp xã/phường – V6 (06/12/2026)
+
+- Sửa ô nhập trực tiếp cho phép dấu cách; không cắt đáp án theo số ô thiếu. Chấm không phân biệt hoa thường, khoảng trắng lặp và dấu gạch ngang phân cách không bắt buộc. Không bỏ qua lỗi chính tả thực sự. Các câu một chữ thiếu cũng hiển thị ô nhập trong câu.
+- 199/199 ảnh trong ZIP mới khớp tên và ảnh WebP đã lưu (sai khác trung bình thumbnail 0,5836/255). Tích hợp 199 bản ghi: 170 chuyển nội dung gốc, 10 chuyển thể, 19 câu nghe mô phỏng; ảnh số 7 là ảnh trùng nên chuyển thể, không coi là câu gốc độc lập. Không có audio gốc. Trang đối chiếu giữ liên kết tới mọi ảnh.
+- 6.000 câu luyện: giữ 5.241 câu theo mẫu hiện có, loại và thay 759 câu (240 nghe đúng/sai không có mẫu, 350 mẫu đếm/điền lặp, 90 mẫu tìm lỗi, 79 mẫu đúng/sai câu). Thêm biến thể hỏi phần gạch chân, nghe nghề nghiệp, người trong ảnh, màu sắc, nơi chốn, câu đúng/sai ngữ pháp, v.v. Tổng 6.199 câu, 13 dạng, 200 câu mỗi lượt, 24 câu nghe (14 điền và 10 chọn đáp án).
+- Kiểm thử: Node kiểm cú pháp, 100/100 lần lấy đề đủ hạn mức; 1.830/1.830 câu xếp từ có thứ tự chuẩn được chấp nhận; kiểm tra EXT TO, lỗi EXTTSO, khoảng trắng, dấu gạch ngang, BEARS. JSON nhúng đồng nhất hai file dữ liệu. Kiểm tra tệp hình, chỉ số đáp án, mã câu và 199 liên kết nguồn.
+- Giới hạn: chưa thẩm định thủ công từng câu trong 6.199 câu; Chromium bị chính sách môi trường chặn mở trang, chưa kiểm thử UI/Firebase/TTS trực tiếp. Các câu mô phỏng là nội dung biên soạn, không phải bản ghi âm/đáp án gốc. Dữ liệu các lớp/cấp khác không thay đổi.
+- Cài đặt: giải nén ZIP, thay thế thư mục tương ứng `thi-thu/cap-xa-phuong/lop-3` trên GitHub hoặc cập nhật toàn bộ mã nguồn. Giữ cấu hình Firebase hiện tại nếu đã tùy chỉnh.
